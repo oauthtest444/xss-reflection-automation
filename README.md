@@ -23,9 +23,15 @@ Continuous, resumable reflected-XSS reflection scanner.
 `tools/run_scan.py` runs the whole pipeline for the next pending domain and
 keeps all inputs/progress under `data/<domain>/`.
 
-## Resume behavior
+## Resume and automation behavior
 
 - The GitHub Actions workflow runs for approximately 5h55m (`--duration-minutes 355`).
+- When the time window ends, it **automatically queues the next run** so scanning
+  continues 24/7 while pending domains remain.
+- Updating `usefull-data/all-domains.txt` (commit/push) also automatically starts
+  a new run.
+- You can always start it manually with **Actions → Continuous XSS Reflection
+  Scanner → Run workflow**; after that it keeps continuing automatically.
 - `tools/xss_reflect_checker.py` checkpoints progress after every URL start in
   `xss-progress.json` (input fingerprint + `next_index` + findings).
 - If a run stops during `[2961/52554]`, the next run starts at `[2962/52554]`.

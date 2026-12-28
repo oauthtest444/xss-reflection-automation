@@ -1,10 +1,10 @@
 # Scan Summary
 
-Last updated: 2026-12-28T08:26:17Z
+Last updated: 2026-12-28T08:40:15Z
 
 ## Overall
 
-- Pending domains: 1582
+- Pending domains: 1640
 - Completed domains: 0
 - Domains with confirmed reflections: 0
 - Subdomains/hosts with confirmed reflections: 0
@@ -13,13 +13,13 @@ Last updated: 2026-12-28T08:26:17Z
 ## Latest Run
 
 - Started: —
-- Finished: 2026-12-28T08:26:17Z
+- Finished: 2026-12-28T08:40:15Z
 - Duration: 0h 0m 0s
 - Stop reason: `not_started`
 
 ## Current Domain
 
-- Domain: `aida.de`
+- Domain: `1password.com`
 - Stage: `extract`
 - Extracted URLs: 0
 - Unique routes: 0
@@ -30,14 +30,14 @@ Last updated: 2026-12-28T08:26:17Z
 
 ## Pending Domains (first 10)
 
-- `aida.de`
-- `airbnb-aws.com`
-- `airbnb.com`
-- `airbnb.org`
-- `airbnbcitizen.com`
-- `airbnbpayments.com`
-- `airstar-finance.com`
-- `airstar.com`
-- `airstarfinance.net`
-- `airtable.com`
-- ... and 1572 more
+- `1password.com`
+- `1w.cash`
+- `1w.run`
+- `1win.com`
+- `23andme.com`
+- `23andme.org`
+- `23andmeresearchinstitute.org`
+- `37signals.com`
+- `3cx.com`
+- `3cx.net`
+- ... and 1630 more
