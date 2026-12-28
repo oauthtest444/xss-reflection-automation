@@ -1,0 +1,10 @@
+{
+  "input_sha256": "04cf00593c3b659721845fc880aee5deb5eeb2e31d117e06dccf6c69a6150114",
+  "total_urls": 1,
+  "next_index": 1,
+  "completed": true,
+  "vulnerable": [
+    "https://alphabet-emojifier.3cordguy.workers.dev?text=testtt%3Ca%3Et%22%27est&color=testtt%3Ca%3Et%22%27est&spacer=testtt%3Ca%3Et%22%27est&action=testtt%3Ca%3Et%22%27est"
+  ],
+  "updated_at": "2026-12-28T11:15:09Z"
+}
