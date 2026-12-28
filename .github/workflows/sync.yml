@@ -38,9 +38,52 @@ jobs:
       - name: Install Python packages
         run: python -m pip install -r requirements.txt
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Restore cached Chrome package
+        id: chrome-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/chrome-deb
+          key: google-chrome-stable-deb-${{ runner.os }}-v1
+
+      - name: Install headless Chrome
+        run: |
+          set -euo pipefail
+          DEB="$HOME/.cache/chrome-deb/google-chrome-stable_current_amd64.deb"
+          mkdir -p "$(dirname "$DEB")"
+          if [ ! -s "$DEB" ]; then
+            echo "Downloading Chrome package..."
+            curl -fsSL -o "$DEB" https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+          else
+            echo "Using cached Chrome package."
+          fi
+          sudo apt-get update -qq
+          if ! sudo apt-get install -y "$DEB"; then
+            echo "Cached package failed; downloading a fresh copy..."
+            rm -f "$DEB"
+            curl -fsSL -o "$DEB" https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+            sudo apt-get install -y "$DEB"
+          fi
+          google-chrome-stable --version
+
+      - name: Install Hunter Node dependencies
+        run: |
+          set -euo pipefail
+          npm ci --prefix dom-hunter/app --no-audit --no-fund
+          npm install --prefix msg-hunter --no-audit --no-fund --no-package-lock
+
       - name: Run resumable scanner (5h55m window)
         id: scan
         shell: bash
+        env:
+          DOM_HUNTER_WEBHOOK: ${{ secrets.DOM_HUNTER_WEBHOOK }}
+          MSG_HUNTER_WEBHOOK: ${{ secrets.MSG_HUNTER_WEBHOOK }}
+          DH_BROWSER_PATH: /usr/bin/google-chrome-stable
+          MH_BROWSER_PATH: /usr/bin/google-chrome-stable
         run: |
           set -Eeuo pipefail
 

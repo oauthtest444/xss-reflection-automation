@@ -1,3 +1,10 @@
 __pycache__/
 *.pyc
 *.tmp
+node_modules/
+headers.txt
+dom-hunter/hunt-reports/
+data/*/hunter/logs/
+data/*/hunter/run/
+data/*/hunter/dom-reports/
+data/*/hunter/state/.restart

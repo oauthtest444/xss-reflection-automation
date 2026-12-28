@@ -6,16 +6,19 @@ For each pending domain in usefull-data/all-domains.txt:
     1. python3 extract_all_urls.py -d {domain} -o all-urls.txt
     2. python3 unique_routes.py -l all-urls.txt -o unique_routes.txt \
            -p all-uniq-params.txt
-    3. python3 tools/xss_reflect_checker.py -l unique_routes.txt \
+    3. DOM Hunter + MSG Hunter (unauthenticated) on all-uniq-routs.txt
+    4. python3 tools/xss_reflect_checker.py -l all-uniq-routs.txt \
            -p all-uniq-params.txt -o xss-vulnerable.txt
 
 The script enforces a graceful time budget (default 5h55m), saves per-URL
-progress for the XSS checker, and removes a domain from usefull-data/
-all-domains.txt only after every URL for that domain has been scanned.
+progress for the Hunter and XSS stages, and removes a domain from
+usefull-data/all-domains.txt only after every URL for that domain has been
+scanned by both Hunters and the XSS checker.
 """
 
 import argparse
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -24,7 +27,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 TIME_LIMIT_EXIT_CODE = 75
-VALID_STAGES = ("extract", "unique", "xss", "done")
+VALID_STAGES = ("extract", "unique", "hunter", "xss", "done")
 
 
 # ============================================================
@@ -114,6 +117,33 @@ def read_urls(path):
     except OSError:
         pass
     return urls
+
+
+def wait_for_processes(procs, hard_limit):
+    """Wait for processes until completion or hard_limit; return (timed_out, rcs)."""
+    timed_out = False
+    while True:
+        if all(proc.poll() is not None for proc in procs):
+            break
+        if time.time() >= hard_limit:
+            timed_out = True
+            for proc in procs:
+                if proc.poll() is None:
+                    proc.terminate()
+            time.sleep(2)
+            for proc in procs:
+                if proc.poll() is None:
+                    proc.kill()
+            break
+        time.sleep(0.5)
+    rcs = []
+    for proc in procs:
+        try:
+            rcs.append(proc.wait(timeout=10))
+        except Exception:
+            proc.kill()
+            rcs.append(-1)
+    return timed_out, rcs
 
 
 def run_command(command, cwd, timeout):
@@ -508,11 +538,178 @@ def process_domain(
                 f"{utc_now()} [{domain}] unique: done "
                 f"({count_lines(unique_file)} routes, {count_lines(params_file)} params)"
             )
-            state = {"domain": domain, "stage": "xss"}
+            state = {"domain": domain, "stage": "hunter"}
             continue
 
+        if stage == "hunter":
+            routes_file = domain_dir / "all-uniq-routs.txt"
+            if not routes_file.exists():
+                legacy_routes = domain_dir / "unique_routes.txt"
+                if legacy_routes.exists():
+                    shutil.copyfile(legacy_routes, routes_file)
+                else:
+                    events.append(
+                        f"{utc_now()} [{domain}] hunter: input file missing, restarting unique"
+                    )
+                    state = {"domain": domain, "stage": "unique"}
+                    continue
+
+            hunter_dir = domain_dir / "hunter"
+            run_dir = hunter_dir / "run"
+            log_dir = hunter_dir / "logs"
+            state_dir = hunter_dir / "state"
+            reports_dir = hunter_dir / "dom-reports"
+            for directory in (hunter_dir, run_dir, log_dir, state_dir, reports_dir):
+                directory.mkdir(parents=True, exist_ok=True)
+
+            events.append(f"{utc_now()} [{domain}] hunter: start")
+            prep_status, prep_detail = run_command(
+                [
+                    sys.executable,
+                    str(Path(root) / "tools" / "prepare_run.py"),
+                    "--domain-dir",
+                    str(domain_dir),
+                    "--input-file",
+                    str(routes_file),
+                    "--deadline-epoch",
+                    str(int(work_deadline)),
+                ],
+                cwd=root,
+                timeout=min(60, max(1, int(remaining))),
+            )
+            if prep_status != "ok":
+                events.append(
+                    f"{utc_now()} [{domain}] hunter: prepare failed ({prep_detail})"
+                )
+                return "error"
+
+            env = os.environ.copy()
+            stamp = f"{os.getpid()}-{int(time.time())}"
+            safe_domain = "".join(
+                ch if ch.isalnum() or ch in "-._" else "_" for ch in domain
+            )
+            env.update({
+                "SCAN_RUN_DIR": str(run_dir),
+                "SCAN_LOG_DIR": str(log_dir),
+                "RUN_DEADLINE_EPOCH": str(int(work_deadline)),
+                "SCAN_HEADERS_FILE": "/dev/null",
+                "DH_AUTH_HEADERS_FILE": "/dev/null",
+                "MH_AUTH_HEADERS_FILE": "/dev/null",
+                "DH_BROWSER_PATH": env.get("DH_BROWSER_PATH", "/usr/bin/google-chrome-stable"),
+                "MH_BROWSER_PATH": env.get("MH_BROWSER_PATH", "/usr/bin/google-chrome-stable"),
+                "DH_PROFILE_DIR": f"/tmp/dom-hunter-profile-{safe_domain}-{stamp}",
+                "MH_BROWSER_PROFILE": f"/tmp/msg-hunter-profile-{safe_domain}-{stamp}",
+                "DH_REPORT_DIR": str(reports_dir),
+                "MH_DB_PATH": str(run_dir / "msg-hunter.db"),
+            })
+            dom_env = env.copy()
+            dom_env["SKIP_TESTED_FILE"] = str(state_dir / "dom-tested.txt")
+            msg_env = env.copy()
+            msg_env["SKIP_TESTED_FILE"] = str(state_dir / "msg-tested.txt")
+
+            dom_log_path = log_dir / "dom-console.log"
+            msg_log_path = log_dir / "msg-console.log"
+            dom_log = open(dom_log_path, "w", encoding="utf-8")
+            msg_log = open(msg_log_path, "w", encoding="utf-8")
+            procs = []
+            try:
+                dom_proc = subprocess.Popen(
+                    [
+                        "bash",
+                        str(Path(root) / "test-dom-hunter.sh"),
+                        "-f",
+                        str(routes_file),
+                    ],
+                    cwd=str(root),
+                    env=dom_env,
+                    stdout=dom_log,
+                    stderr=subprocess.STDOUT,
+                )
+                procs.append(dom_proc)
+                msg_proc = subprocess.Popen(
+                    [
+                        "bash",
+                        str(Path(root) / "test-msg-hunter.sh"),
+                        "-f",
+                        str(routes_file),
+                    ],
+                    cwd=str(root),
+                    env=msg_env,
+                    stdout=msg_log,
+                    stderr=subprocess.STDOUT,
+                )
+                procs.append(msg_proc)
+                timed_out, codes = wait_for_processes(
+                    procs, work_deadline + 45
+                )
+            except OSError as exc:
+                for proc in procs:
+                    if proc.poll() is None:
+                        proc.terminate()
+                time.sleep(1)
+                for proc in procs:
+                    if proc.poll() is None:
+                        proc.kill()
+                events.append(
+                    f"{utc_now()} [{domain}] hunter: launch failed ({exc})"
+                )
+                return "error"
+            finally:
+                dom_log.close()
+                msg_log.close()
+
+            dom_rc, msg_rc = codes
+            events.append(
+                f"{utc_now()} [{domain}] hunter: scanners finished "
+                f"(dom_rc={dom_rc}, msg_rc={msg_rc}, timed_out={timed_out})"
+            )
+
+            fin_status, fin_detail = run_command(
+                [
+                    sys.executable,
+                    str(Path(root) / "tools" / "finalize.py"),
+                    "--domain-dir",
+                    str(domain_dir),
+                ],
+                cwd=root,
+                timeout=120,
+            )
+            if fin_status != "ok":
+                events.append(
+                    f"{utc_now()} [{domain}] hunter: finalize failed ({fin_detail})"
+                )
+                return "error"
+
+            hunter_progress = load_json(state_dir / "progress.json") or {}
+            remaining_hunter = int(hunter_progress.get("remainingUntested", 0) or 0)
+            deadline_reached = bool(hunter_progress.get("deadlineReached", False))
+            failed_hunter = int(hunter_progress.get("failedOrErroredUrls", 0) or 0)
+            events.append(
+                f"{utc_now()} [{domain}] hunter: done "
+                f"(remaining={remaining_hunter}, failed={failed_hunter}, "
+                f"confirmed={hunter_progress.get('confirmedFindingsThisRun', 0)}, "
+                f"deadline={deadline_reached})"
+            )
+
+            if remaining_hunter == 0:
+                state = {"domain": domain, "stage": "xss"}
+                continue
+            if (
+                deadline_reached
+                or timed_out
+                or time.time() >= work_deadline - min_stage_seconds
+            ):
+                return "time"
+            events.append(
+                f"{utc_now()} [{domain}] hunter: unresolved errors with "
+                f"{remaining_hunter} URL(s) remaining"
+            )
+            return "error"
+
         if stage == "xss":
-            routes_file = domain_dir / "unique_routes.txt"
+            routes_file = domain_dir / "all-uniq-routs.txt"
+            if not routes_file.exists() and (domain_dir / "unique_routes.txt").exists():
+                shutil.copyfile(domain_dir / "unique_routes.txt", routes_file)
             params_file = domain_dir / "all-uniq-params.txt"
             if not routes_file.exists() or not params_file.exists():
                 events.append(
