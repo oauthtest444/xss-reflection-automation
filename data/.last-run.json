@@ -1,5 +1,23 @@
 {
-  "started_at": "\u2014",
-  "events": [],
-  "reason": "not_started"
+  "started_at": "2026-12-28T08:49:36Z",
+  "start_epoch": 1798447776.965743,
+  "deadline_epoch": 1798469076.965743,
+  "duration_minutes": 355.0,
+  "events": [
+    "2026-12-28T08:49:36Z [evil.com] extract: start",
+    "2026-12-28T08:50:03Z [evil.com] extract: done (5 URLs)",
+    "2026-12-28T08:50:03Z [evil.com] unique: start",
+    "2026-12-28T08:50:03Z [evil.com] unique: done (5 routes, 0 params)",
+    "2026-12-28T08:50:03Z [evil.com] xss: start",
+    "2026-12-28T08:50:03Z [evil.com] xss: done (5/5 URLs, 0 reflected)",
+    "2026-12-28T08:50:03Z [example.com] extract: start",
+    "2026-12-28T08:51:27Z [example.com] extract: done (0 URLs)",
+    "2026-12-28T08:51:27Z [example.com] unique: start",
+    "2026-12-28T08:51:27Z [example.com] unique: done (0 routes, 0 params)",
+    "2026-12-28T08:51:27Z [example.com] xss: start",
+    "2026-12-28T08:51:27Z [example.com] xss: done (0/0 URLs, 0 reflected)",
+    "2026-12-28T08:51:27Z all pending domains completed"
+  ],
+  "reason": "all_domains_completed",
+  "finished_at": "2026-12-28T08:51:27Z"
 }
