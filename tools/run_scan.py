@@ -4,7 +4,7 @@
 For each pending domain in usefull-data/all-domains.txt:
 
     1. python3 extract_all_urls.py -d {domain} -o all-urls.txt
-    2. python3 unique_routes.py -l all-urls.txt -o unique_routes.txt \
+    2. python3 unique_routes.py -l all-urls.txt -o all-uniq-routs.txt \
            -p all-uniq-params.txt
     3. DOM Hunter + MSG Hunter (unauthenticated) on all-uniq-routs.txt
     4. python3 tools/xss_reflect_checker.py -l all-uniq-routs.txt \
@@ -212,7 +212,7 @@ def domain_progress(domain_dir, domain):
         for url in progress_vulnerable:
             if isinstance(url, str) and url and url not in vulnerable:
                 vulnerable.append(url)
-    unique_routes_file = Path(domain_dir) / "unique_routes.txt"
+    unique_routes_file = Path(domain_dir) / "all-uniq-routs.txt"
     return {
         "domain": domain,
         "stage": state["stage"],
@@ -506,7 +506,7 @@ def process_domain(
                 state = {"domain": domain, "stage": "extract"}
                 continue
             events.append(f"{utc_now()} [{domain}] unique: start")
-            unique_file = domain_dir / "unique_routes.txt"
+            unique_file = domain_dir / "all-uniq-routs.txt"
             params_file = domain_dir / "all-uniq-params.txt"
             rc = run_command(
                 [
@@ -532,8 +532,6 @@ def process_domain(
                 write_atomic(unique_file, "")
             if not params_file.exists():
                 write_atomic(params_file, "")
-            # Keep legacy filename available for compatibility with old data layout.
-            shutil.copyfile(unique_file, domain_dir / "all-uniq-routs.txt")
             events.append(
                 f"{utc_now()} [{domain}] unique: done "
                 f"({count_lines(unique_file)} routes, {count_lines(params_file)} params)"
@@ -544,15 +542,11 @@ def process_domain(
         if stage == "hunter":
             routes_file = domain_dir / "all-uniq-routs.txt"
             if not routes_file.exists():
-                legacy_routes = domain_dir / "unique_routes.txt"
-                if legacy_routes.exists():
-                    shutil.copyfile(legacy_routes, routes_file)
-                else:
-                    events.append(
-                        f"{utc_now()} [{domain}] hunter: input file missing, restarting unique"
-                    )
-                    state = {"domain": domain, "stage": "unique"}
-                    continue
+                events.append(
+                    f"{utc_now()} [{domain}] hunter: input file missing, restarting unique"
+                )
+                state = {"domain": domain, "stage": "unique"}
+                continue
 
             hunter_dir = domain_dir / "hunter"
             run_dir = hunter_dir / "run"
@@ -708,8 +702,6 @@ def process_domain(
 
         if stage == "xss":
             routes_file = domain_dir / "all-uniq-routs.txt"
-            if not routes_file.exists() and (domain_dir / "unique_routes.txt").exists():
-                shutil.copyfile(domain_dir / "unique_routes.txt", routes_file)
             params_file = domain_dir / "all-uniq-params.txt"
             if not routes_file.exists() or not params_file.exists():
                 events.append(

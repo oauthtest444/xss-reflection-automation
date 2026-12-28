@@ -102,8 +102,8 @@ def main():
         "-o",
         "--output",
         dest="output_file",
-        default="unique_routes.txt",
-        help="Path to the output file (default: unique_routes.txt)",
+        default="all-uniq-routs.txt",
+        help="Path to the output file (default: all-uniq-routs.txt)",
     )
     parser.add_argument(
         "-p",

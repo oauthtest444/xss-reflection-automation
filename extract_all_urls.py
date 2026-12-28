@@ -152,7 +152,7 @@ def from_arquivo(domain, timeout):
     ]
 
 
-def from_wayback(domain, timeout, total_timeout=None):
+def from_wayback(domain, timeout, total_timeout=None, retries=4):
     query = urllib.parse.urlencode(
         [
             ("url", domain),
@@ -164,24 +164,70 @@ def from_wayback(domain, timeout, total_timeout=None):
             ("collapse", "urlkey"),
         ]
     )
-    endpoint = "https://web.archive.org/cdx/search/cdx?" + query
+    endpoints = [
+        "https://web.archive.org/cdx/search/cdx?" + query,
+        "http://web.archive.org/cdx/search/cdx?" + query,
+    ]
+    deadline = (
+        time.monotonic() + total_timeout if total_timeout is not None else None
+    )
     results = []
-    try:
-        for line in fetch_lines(endpoint, timeout, total_timeout):
-            if (
-                line.startswith(("http://", "https://"))
-                and not is_excluded_subdomain(line, domain)
-                and not has_excluded_archive_extension(line)
-            ):
-                results.append(line)
-    except Exception as error:
-        if results:
-            print(
-                f"[wayback] warning: using {len(results)} partial URLs ({error})",
-                file=sys.stderr,
-            )
+    seen = set()
+    last_error = None
+
+    for attempt in range(max(1, retries)):
+        if deadline is not None and time.monotonic() >= deadline:
+            break
+        remaining = None
+        if deadline is not None:
+            remaining = max(1.0, deadline - time.monotonic())
+        endpoint = endpoints[attempt % len(endpoints)]
+        try:
+            for line in fetch_lines(endpoint, timeout, remaining):
+                if (
+                    line not in seen
+                    and line.startswith(("http://", "https://"))
+                    and not is_excluded_subdomain(line, domain)
+                    and not has_excluded_archive_extension(line)
+                ):
+                    seen.add(line)
+                    results.append(line)
             return results
-        raise
+        except Exception as error:
+            last_error = error
+            if results:
+                print(
+                    f"[wayback] warning: using {len(results)} partial URLs ({error})",
+                    file=sys.stderr,
+                )
+                return results
+            status = getattr(error, "code", None)
+            retryable = status is None or status in (
+                403,
+                408,
+                425,
+                429,
+                500,
+                502,
+                503,
+                504,
+            )
+            if not retryable or attempt + 1 >= retries:
+                break
+            delay = min(2 ** attempt, 10)
+            if isinstance(error, urllib.error.HTTPError):
+                try:
+                    retry_after = error.headers.get("Retry-After")
+                    if retry_after:
+                        delay = max(delay, min(int(retry_after.strip()), 15))
+                except Exception:
+                    pass
+            if deadline is not None and time.monotonic() + delay >= deadline - 1:
+                break
+            time.sleep(delay)
+
+    if last_error is not None:
+        raise last_error
     return results
 
 
@@ -271,6 +317,12 @@ def search_google_http(domain, max_pages, timeout):
             break
         seen_page_urls.add(url)
         page = fetch_text(url, timeout)
+        if "/httpservice/retry/enablejs" in page or "enablejs" in page.lower():
+            print(
+                "[google] warning: HTTP search response requires JavaScript; skipping HTTP results",
+                file=sys.stderr,
+            )
+            break
         new_urls = 0
         for target in extract_html_urls(page, domain):
             if target not in seen_urls:
@@ -304,6 +356,17 @@ def search_duckduckgo_http(domain, max_pages, timeout):
         seen_pages.add(page_url)
 
         page = fetch_text(page_url, timeout)
+        lower_page = page.lower()
+        if (
+            "anomaly" in lower_page
+            or "select all squares containing a duck" in lower_page
+            or "bots use duckduckgo too" in lower_page
+        ):
+            print(
+                "[duckduckgo] warning: blocked by anti-bot challenge",
+                file=sys.stderr,
+            )
+            break
         new_urls = 0
         for target in extract_html_urls(page, domain):
             if target not in seen_urls:
@@ -444,7 +507,7 @@ def open_browser():
 
     playwright = sync_playwright().start()
     try:
-        browser = playwright.chromium.connect_over_cdp(cdp_url)
+        browser = playwright.chromium.connect_over_cdp(cdp_url, timeout=8000)
         if not browser.contexts:
             browser.close()
             playwright.stop()
@@ -670,8 +733,14 @@ def main():
     parser.add_argument(
         "--wayback-timeout",
         type=int,
-        default=20,
-        help="Total seconds allowed for Wayback streaming, 0 to disable (default: 20)",
+        default=60,
+        help="Total seconds allowed for Wayback streaming/retries, 0 to disable (default: 60)",
+    )
+    parser.add_argument(
+        "--wayback-retries",
+        type=int,
+        default=4,
+        help="Maximum Wayback attempts on transient errors (default: 4)",
     )
     args = parser.parse_args()
 
@@ -686,7 +755,12 @@ def main():
         ("arquivo", lambda: from_arquivo(domain, args.timeout)),
         (
             "wayback",
-            lambda: from_wayback(domain, args.timeout, wayback_timeout),
+            lambda: from_wayback(
+                domain,
+                args.timeout,
+                wayback_timeout,
+                max(1, args.wayback_retries),
+            ),
         ),
         ("google", lambda: search_google(domain, args.max_pages, args.timeout, browser)),
         ("bing", lambda: search_bing(domain, args.max_pages, args.timeout)),

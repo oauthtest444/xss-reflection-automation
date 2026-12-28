@@ -10,10 +10,10 @@ Continuous, resumable per-domain scanner with one 5h55m workflow window.
    ```
 2. Extract unique routes and query parameter names:
    ```bash
-   python3 unique_routes.py -l all-urls.txt -o unique_routes.txt -p all-uniq-params.txt
+   python3 unique_routes.py -l all-urls.txt -o all-uniq-routs.txt -p all-uniq-params.txt
    ```
-   `unique_routes.txt` is copied to `all-uniq-routs.txt`, which is the shared
-   immutable input for both Hunter and XSS stages.
+   `all-uniq-routs.txt` is the shared immutable input for both Hunter and XSS
+   stages.
 3. Run **DOM Hunter + MSG Hunter in parallel** (unauthenticated) against
    `data/{domain}/all-uniq-routs.txt`:
    ```bash
