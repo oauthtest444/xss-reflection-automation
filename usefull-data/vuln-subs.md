@@ -1,6 +1,6 @@
 # Vulnerable Subdomains
 
-Last updated: 2026-12-28T10:33:57Z
+Last updated: 2026-12-28T11:12:46Z
 
 Confirmed reflection findings from `xss_reflect_checker.py`.
 

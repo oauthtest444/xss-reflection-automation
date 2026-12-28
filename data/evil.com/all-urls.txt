@@ -1,5 +1,0 @@
-http://@evil.com/
-http://evil.com/
-http://not.evil.com/
-https://evil.com/
-https://test.evil.com/

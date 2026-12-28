@@ -114,17 +114,16 @@ def fetch_lines(url, timeout, total_timeout=None):
         url,
         headers={"User-Agent": USER_AGENT, "Accept": "text/plain,*/*;q=0.8"},
     )
+    # total_timeout limits how long we wait for the response to start.
+    # Once the server starts streaming, lines are read until EOF; timeout
+    # remains the per-read inactivity timeout so an active response is not
+    # cut off early.
     request_timeout = timeout
     if total_timeout is not None:
         request_timeout = max(1, min(timeout, total_timeout))
-    deadline = (
-        time.monotonic() + total_timeout if total_timeout is not None else None
-    )
     with urllib.request.urlopen(request, timeout=request_timeout) as response:
         charset = response.headers.get_content_charset() or "utf-8"
         while True:
-            if deadline is not None and time.monotonic() >= deadline:
-                raise TimeoutError(f"timed out after {total_timeout}s")
             raw_line = response.readline()
             if not raw_line:
                 break
@@ -734,7 +733,7 @@ def main():
         "--wayback-timeout",
         type=int,
         default=60,
-        help="Total seconds allowed for Wayback streaming/retries, 0 to disable (default: 60)",
+        help="Seconds allowed to establish Wayback response/retry window; streaming continues to EOF (default: 60)",
     )
     parser.add_argument(
         "--wayback-retries",
