@@ -1,10 +1,10 @@
 # Scan Summary
 
-Last updated: 2026-12-28T11:16:37Z
+Last updated: 2026-12-28T17:17:39Z
 
 ## Overall
 
-- Pending domains: 0
+- Pending domains: 1640
 - Completed domains: 2
 - Domains with confirmed reflections: 1
 - Subdomains/hosts with confirmed reflections: 1
@@ -12,18 +12,35 @@ Last updated: 2026-12-28T11:16:37Z
 
 ## Latest Run
 
-- Started: 2026-12-28T11:13:46Z
-- Finished: 2026-12-28T11:16:37Z
-- Duration: 0h 2m 50s
-- Stop reason: `all_domains_completed`
+- Started: 2026-12-28T11:23:33Z
+- Finished: 2026-12-28T17:17:39Z
+- Duration: 5h 54m 5s
+- Stop reason: `time_limit_reached`
 
 ## Current Domain
 
-_No pending domains._
+- Domain: `1password.com`
+- Stage: `hunter`
+- Extracted URLs: 53303
+- Unique routes: 7873
+- Unique parameters: 286
+- XSS URL progress: 0/0 (0.0%)
+- Next URL number: —
+- Domain reflected URLs: 0
 
 ## Pending Domains (first 10)
 
-_All domains completed._
+- `1password.com`
+- `1w.cash`
+- `1w.run`
+- `1win.com`
+- `23andme.com`
+- `23andme.org`
+- `23andmeresearchinstitute.org`
+- `37signals.com`
+- `3cx.com`
+- `3cx.net`
+- ... and 1630 more
 
 ## Latest XSS Progress By Domain
 

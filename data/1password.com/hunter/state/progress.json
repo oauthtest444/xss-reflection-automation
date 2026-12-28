@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-12-28T17:17:39Z",
+  "runId": "52284551572",
+  "runNumber": "8",
+  "resume": false,
+  "budgetSeconds": 20881,
+  "totalSubmittedThisRun": 7873,
+  "successfullyTestedThisRun": 1282,
+  "remainingUntested": 6591,
+  "confirmedFindingsThisRun": 0,
+  "domConfirmedThisRun": 0,
+  "msgConfirmedThisRun": 0,
+  "domTestedCumulative": 1284,
+  "msgTestedCumulative": 2045,
+  "deadlineReached": true,
+  "continuationScheduled": true,
+  "failedOrErroredUrls": 4,
+  "invalidInputLines": 0,
+  "workflowStatus": "Partial \u2014 time budget reached; 6591 URL(s) remaining and queued for automatic continuation"
+}
