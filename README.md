@@ -26,12 +26,12 @@ keeps all inputs/progress under `data/<domain>/`.
 ## Resume and automation behavior
 
 - The GitHub Actions workflow runs for approximately 5h55m (`--duration-minutes 355`).
-- When the time window ends, it **automatically queues the next run** so scanning
-  continues 24/7 while pending domains remain.
-- Updating `usefull-data/all-domains.txt` (commit/push) also automatically starts
-  a new run.
-- You can always start it manually with **Actions → Continuous XSS Reflection
-  Scanner → Run workflow**; after that it keeps continuing automatically.
+- Editing/pushing `usefull-data/all-domains.txt` does **not** auto-start a run.
+  You must start the first run manually via **Actions → Continuous XSS
+  Reflection Scanner → Run workflow**.
+- After that manual start, when the time window ends the workflow automatically
+  queues the next run, so scanning continues 24/7 while pending domains remain.
+  When all domains are completed it stops and waits for the next manual start.
 - `tools/xss_reflect_checker.py` checkpoints progress after every URL start in
   `xss-progress.json` (input fingerprint + `next_index` + findings).
 - If a run stops during `[2961/52554]`, the next run starts at `[2962/52554]`.

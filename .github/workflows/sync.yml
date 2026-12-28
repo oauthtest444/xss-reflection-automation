@@ -1,14 +1,10 @@
 name: Continuous XSS Reflection Scanner
 
 on:
+  # Manual start only. Editing usefull-data/all-domains.txt does NOT trigger a
+  # run. After the first manual start, the workflow re-dispatches itself when
+  # the scan window ends so scanning continues 24/7 while domains remain.
   workflow_dispatch:
-  push:
-    paths:
-      - "usefull-data/all-domains.txt"
-  schedule:
-    # Fallback schedule. The workflow also re-dispatches itself when pending
-    # domains remain so scanning continues continuously (24/7).
-    - cron: "0 */6 * * *"
 
 permissions:
   contents: write
