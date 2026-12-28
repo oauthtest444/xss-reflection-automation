@@ -1,8 +1,8 @@
 # Confirmed Findings
 
-- **Workflow run:** [#8](https://github.com/oauthtest444/xss-reflection-automation/actions/runs/52284551572)
-- **Scan started:** 2026-12-28T11:29:32Z
-- **Scan completed:** 2026-12-28T17:17:39Z
+- **Workflow run:** [#9](https://github.com/oauthtest444/xss-reflection-automation/actions/runs/52345801930)
+- **Scan started:** 2026-12-28T17:18:12Z
+- **Scan completed:** 2026-12-28T23:12:25Z
 - **Confirmed findings in this run:** 0 (DOM Hunter: 0, MSG Hunter: 0)
 
 > Only findings confirmed by the scanners' runtime verification checks are listed here. Unconfirmed flows, signal-only observations, and scanner errors are excluded and kept in `results.md`.

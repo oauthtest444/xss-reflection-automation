@@ -1,17 +1,13 @@
 {
-  "started_at": "2026-12-28T11:23:33Z",
-  "start_epoch": 1798457013.7709348,
-  "deadline_epoch": 1798478313.7709348,
+  "started_at": "2026-12-28T17:18:12Z",
+  "start_epoch": 1798478292.265123,
+  "deadline_epoch": 1798499592.265123,
   "duration_minutes": 355.0,
   "events": [
-    "2026-12-28T11:23:33Z [1password.com] extract: start",
-    "2026-12-28T11:29:32Z [1password.com] extract: done (53303 URLs)",
-    "2026-12-28T11:29:32Z [1password.com] unique: start",
-    "2026-12-28T11:29:32Z [1password.com] unique: done (7873 routes, 286 params)",
-    "2026-12-28T11:29:32Z [1password.com] hunter: start",
-    "2026-12-28T17:17:39Z [1password.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
-    "2026-12-28T17:17:39Z [1password.com] hunter: done (remaining=6591, failed=4, confirmed=0, deadline=True)"
+    "2026-12-28T17:18:12Z [1password.com] hunter: start",
+    "2026-12-28T23:12:25Z [1password.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
+    "2026-12-28T23:12:25Z [1password.com] hunter: done (remaining=5239, failed=5, confirmed=0, deadline=True)"
   ],
   "reason": "time_limit_reached",
-  "finished_at": "2026-12-28T17:17:39Z"
+  "finished_at": "2026-12-28T23:12:25Z"
 }
