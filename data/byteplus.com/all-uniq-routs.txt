@@ -1,0 +1,2 @@
+https://console.byteplus.com/auth/login/
+https://console.byteplus.com/auth/signup/

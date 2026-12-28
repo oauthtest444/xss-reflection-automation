@@ -1,37 +1,31 @@
 # Scan Summary
 
-Last updated: 2026-12-28T08:51:27Z
+Last updated: 2026-12-28T08:54:32Z
 
 ## Overall
 
 - Pending domains: 0
-- Completed domains: 2
+- Completed domains: 3
 - Domains with confirmed reflections: 0
 - Subdomains/hosts with confirmed reflections: 0
 - Reflected URLs: 0
 
 ## Latest Run
 
-- Started: 2026-12-28T08:49:36Z
-- Finished: 2026-12-28T08:51:27Z
-- Duration: 0h 1m 50s
+- Started: 2026-12-28T08:54:15Z
+- Finished: 2026-12-28T08:54:32Z
+- Duration: 0h 0m 16s
 - Stop reason: `all_domains_completed`
 
 ### Events
 
-- 2026-12-28T08:49:36Z [evil.com] extract: start
-- 2026-12-28T08:50:03Z [evil.com] extract: done (5 URLs)
-- 2026-12-28T08:50:03Z [evil.com] unique: start
-- 2026-12-28T08:50:03Z [evil.com] unique: done (5 routes, 0 params)
-- 2026-12-28T08:50:03Z [evil.com] xss: start
-- 2026-12-28T08:50:03Z [evil.com] xss: done (5/5 URLs, 0 reflected)
-- 2026-12-28T08:50:03Z [example.com] extract: start
-- 2026-12-28T08:51:27Z [example.com] extract: done (0 URLs)
-- 2026-12-28T08:51:27Z [example.com] unique: start
-- 2026-12-28T08:51:27Z [example.com] unique: done (0 routes, 0 params)
-- 2026-12-28T08:51:27Z [example.com] xss: start
-- 2026-12-28T08:51:27Z [example.com] xss: done (0/0 URLs, 0 reflected)
-- 2026-12-28T08:51:27Z all pending domains completed
+- 2026-12-28T08:54:15Z [byteplus.com] extract: start
+- 2026-12-28T08:54:26Z [byteplus.com] extract: done (12 URLs)
+- 2026-12-28T08:54:26Z [byteplus.com] unique: start
+- 2026-12-28T08:54:26Z [byteplus.com] unique: done (2 routes, 1 params)
+- 2026-12-28T08:54:26Z [byteplus.com] xss: start
+- 2026-12-28T08:54:32Z [byteplus.com] xss: done (2/2 URLs, 0 reflected)
+- 2026-12-28T08:54:32Z all pending domains completed
 
 ## Current Domain
 
@@ -45,4 +39,5 @@ _All domains completed._
 
 | Domain | Stage | URLs scanned/started | Total | Reflected |
 |---|---|---:|---:|---:|
+| `byteplus.com` | `done` | 2 | 2 | 0 |
 | `evil.com` | `done` | 5 | 5 | 0 |
