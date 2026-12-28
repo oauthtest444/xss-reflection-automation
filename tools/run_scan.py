@@ -360,13 +360,6 @@ def write_summary(data_dir, useful_dir, domains_file, run_info, last_run_path):
         "",
     ]
 
-    if run_info.get("events"):
-        lines.append("### Events")
-        lines.append("")
-        for event in run_info["events"][-20:]:
-            lines.append(f"- {event}")
-        lines.append("")
-
     if current is None:
         lines.extend([
             "## Current Domain",
