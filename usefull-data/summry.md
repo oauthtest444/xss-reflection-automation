@@ -1,31 +1,43 @@
 # Scan Summary
 
-Last updated: 2026-12-28T08:54:32Z
+Last updated: 2026-12-28T10:33:57Z
 
 ## Overall
 
 - Pending domains: 0
-- Completed domains: 3
+- Completed domains: 5
 - Domains with confirmed reflections: 0
 - Subdomains/hosts with confirmed reflections: 0
 - Reflected URLs: 0
 
 ## Latest Run
 
-- Started: 2026-12-28T08:54:15Z
-- Finished: 2026-12-28T08:54:32Z
-- Duration: 0h 0m 16s
+- Started: 2026-12-28T10:33:27Z
+- Finished: 2026-12-28T10:33:57Z
+- Duration: 0h 0m 29s
 - Stop reason: `all_domains_completed`
 
 ### Events
 
-- 2026-12-28T08:54:15Z [byteplus.com] extract: start
-- 2026-12-28T08:54:26Z [byteplus.com] extract: done (12 URLs)
-- 2026-12-28T08:54:26Z [byteplus.com] unique: start
-- 2026-12-28T08:54:26Z [byteplus.com] unique: done (2 routes, 1 params)
-- 2026-12-28T08:54:26Z [byteplus.com] xss: start
-- 2026-12-28T08:54:32Z [byteplus.com] xss: done (2/2 URLs, 0 reflected)
-- 2026-12-28T08:54:32Z all pending domains completed
+- 2026-12-28T10:33:27Z [alphabet-emojifier.3cordguy.workers.dev] extract: start
+- 2026-12-28T10:33:40Z [alphabet-emojifier.3cordguy.workers.dev] extract: done (0 URLs)
+- 2026-12-28T10:33:40Z [alphabet-emojifier.3cordguy.workers.dev] unique: start
+- 2026-12-28T10:33:40Z [alphabet-emojifier.3cordguy.workers.dev] unique: done (0 routes, 0 params)
+- 2026-12-28T10:33:40Z [alphabet-emojifier.3cordguy.workers.dev] hunter: start
+- 2026-12-28T10:33:41Z [alphabet-emojifier.3cordguy.workers.dev] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)
+- 2026-12-28T10:33:41Z [alphabet-emojifier.3cordguy.workers.dev] hunter: done (remaining=0, failed=0, confirmed=0, deadline=False)
+- 2026-12-28T10:33:41Z [alphabet-emojifier.3cordguy.workers.dev] xss: start
+- 2026-12-28T10:33:41Z [alphabet-emojifier.3cordguy.workers.dev] xss: done (0/0 URLs, 0 reflected)
+- 2026-12-28T10:33:41Z [oauthtest444.github.io] extract: start
+- 2026-12-28T10:33:56Z [oauthtest444.github.io] extract: done (0 URLs)
+- 2026-12-28T10:33:56Z [oauthtest444.github.io] unique: start
+- 2026-12-28T10:33:56Z [oauthtest444.github.io] unique: done (0 routes, 0 params)
+- 2026-12-28T10:33:56Z [oauthtest444.github.io] hunter: start
+- 2026-12-28T10:33:56Z [oauthtest444.github.io] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)
+- 2026-12-28T10:33:56Z [oauthtest444.github.io] hunter: done (remaining=0, failed=0, confirmed=0, deadline=False)
+- 2026-12-28T10:33:56Z [oauthtest444.github.io] xss: start
+- 2026-12-28T10:33:57Z [oauthtest444.github.io] xss: done (0/0 URLs, 0 reflected)
+- 2026-12-28T10:33:57Z all pending domains completed
 
 ## Current Domain
 
