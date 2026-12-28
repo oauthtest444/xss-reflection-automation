@@ -71,7 +71,7 @@ jobs:
           exit "$RC"
 
       - name: Continue scanning automatically (24/7)
-        if: always() && steps.scan.outputs.rc == '0'
+        if: always() && steps.scan.outcome == 'success' && steps.scan.outputs.rc == '0'
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
