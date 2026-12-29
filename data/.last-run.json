@@ -1,13 +1,13 @@
 {
-  "started_at": "2026-12-28T17:18:12Z",
-  "start_epoch": 1798478292.265123,
-  "deadline_epoch": 1798499592.265123,
+  "started_at": "2026-12-29T03:38:32Z",
+  "start_epoch": 1798515512.153338,
+  "deadline_epoch": 1798536812.153338,
   "duration_minutes": 355.0,
   "events": [
-    "2026-12-28T17:18:12Z [1password.com] hunter: start",
-    "2026-12-28T23:12:25Z [1password.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
-    "2026-12-28T23:12:25Z [1password.com] hunter: done (remaining=5239, failed=5, confirmed=0, deadline=True)"
+    "2026-12-29T03:38:32Z [1password.com] hunter: start",
+    "2026-12-29T09:32:42Z [1password.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
+    "2026-12-29T09:32:42Z [1password.com] hunter: done (remaining=1415, failed=3, confirmed=0, deadline=True)"
   ],
   "reason": "time_limit_reached",
-  "finished_at": "2026-12-28T23:12:25Z"
+  "finished_at": "2026-12-29T09:32:42Z"
 }

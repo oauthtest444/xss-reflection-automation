@@ -1,6 +1,6 @@
 # Scan Summary
 
-Last updated: 2026-12-28T23:12:25Z
+Last updated: 2026-12-29T09:32:42Z
 
 ## Overall
 
@@ -12,17 +12,17 @@ Last updated: 2026-12-28T23:12:25Z
 
 ## Latest Run
 
-- Started: 2026-12-28T17:18:12Z
-- Finished: 2026-12-28T23:12:25Z
-- Duration: 5h 54m 13s
+- Started: 2026-12-29T03:38:32Z
+- Finished: 2026-12-29T09:32:42Z
+- Duration: 5h 54m 10s
 - Stop reason: `time_limit_reached`
 
 ## Current Domain
 
 - Domain: `1password.com`
 - Stage: `hunter`
-- Extracted URLs: 53303
-- Unique routes: 7873
+- Extracted URLs: 47269
+- Unique routes: 2635
 - Unique parameters: 286
 - XSS URL progress: 0/0 (0.0%)
 - Next URL number: —
