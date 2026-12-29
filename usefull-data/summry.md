@@ -1,6 +1,6 @@
 # Scan Summary
 
-Last updated: 2026-12-29T09:32:42Z
+Last updated: 2026-12-29T14:37:07Z
 
 ## Overall
 
@@ -12,10 +12,10 @@ Last updated: 2026-12-29T09:32:42Z
 
 ## Latest Run
 
-- Started: 2026-12-29T03:38:32Z
-- Finished: 2026-12-29T09:32:42Z
-- Duration: 5h 54m 10s
-- Stop reason: `time_limit_reached`
+- Started: 2026-12-29T09:33:16Z
+- Finished: 2026-12-29T14:37:07Z
+- Duration: 5h 3m 51s
+- Stop reason: `error`
 
 ## Current Domain
 
