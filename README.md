@@ -12,8 +12,10 @@ Continuous, resumable per-domain scanner with one 5h55m workflow window.
    ```bash
    python3 unique_routes.py -l all-urls.txt -o all-uniq-routs.txt -p all-uniq-params.txt
    ```
-   `all-uniq-routs.txt` is the shared immutable input for both Hunter and XSS
-   stages.
+   Routes are deduplicated by segment-length fingerprints and dynamic-segment
+   patterns (`{id}`, `{uuid}`, `{num}`, `{hex}`, `{token}`, `{date}`), preferring
+   HTTPS. `all-uniq-routs.txt` is the shared immutable input for both Hunter and
+   XSS stages.
 3. Run **DOM Hunter + MSG Hunter in parallel** (unauthenticated) against
    `data/{domain}/all-uniq-routs.txt`:
    ```bash

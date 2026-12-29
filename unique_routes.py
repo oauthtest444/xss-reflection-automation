@@ -1,12 +1,34 @@
 #!/usr/bin/env python3
-"""Extract unique URL routes using segment character-length fingerprints only."""
+"""Extract unique URL routes using length and dynamic-segment fingerprints."""
 
 import argparse
+import re
 import sys
 import urllib.parse
 
 
 DEFAULT_PORTS = {"http": ":80", "https": ":443"}
+
+DYNAMIC_SEGMENT_PATTERNS = [
+    (
+        "{uuid}",
+        re.compile(
+            r"^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-"
+            r"[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+        ),
+    ),
+    ("{date}", re.compile(r"^(?:19|20)\d{2}[-_]\d{2}(?:[-_]\d{2})?$")),
+    ("{num}", re.compile(r"^\d+$")),
+    ("{hex}", re.compile(r"^[0-9a-fA-F]{8,}$")),
+    (
+        "{id}",
+        re.compile(r"^(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9]{16,}$"),
+    ),
+    (
+        "{token}",
+        re.compile(r"^(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9+/=_-]{24,}$"),
+    ),
+]
 
 
 def strip_query(url):
@@ -45,28 +67,67 @@ def length_fingerprint(url):
     return ",".join(str(len(segment)) for segment in segments)
 
 
+def normalize_dynamic_segment(segment):
+    """Replace whole dynamic path segments (IDs, tokens, dates) with placeholders."""
+    for placeholder, pattern in DYNAMIC_SEGMENT_PATTERNS:
+        if pattern.fullmatch(segment):
+            return placeholder
+    return segment
+
+
+def dynamic_fingerprint(url):
+    """Build a scheme-independent route key with dynamic segments normalized."""
+    normalized = strip_default_port(strip_query(url))
+    parsed = urllib.parse.urlsplit(normalized)
+    authority = (parsed.netloc or "").lower()
+    segments = [
+        normalize_dynamic_segment(urllib.parse.unquote(segment))
+        for segment in parsed.path.split("/")
+        if segment
+    ]
+    return authority + "/" + "/".join(segments)
+
+
+def is_preferred_url(candidate, current):
+    """Prefer URLs without explicit default ports and prefer HTTPS on ties."""
+    if default_port_suffix(current) and not default_port_suffix(candidate):
+        return True
+    if default_port_suffix(candidate) and not default_port_suffix(current):
+        return False
+    current_scheme = urllib.parse.urlsplit(current).scheme.lower()
+    candidate_scheme = urllib.parse.urlsplit(candidate).scheme.lower()
+    return current_scheme == "http" and candidate_scheme == "https"
+
+
 def extract_unique_routes(urls):
-    """Keep one URL per unique length fingerprint, preserving first-seen order."""
-    seen_fingerprints = set()
+    """Deduplicate by both length fingerprint and dynamic-segment pattern."""
+    seen_length = {}
+    seen_dynamic = {}
     unique_urls = []
-    index_by_fingerprint = {}
     total_removed = 0
 
     for url in urls:
         clean_url = strip_query(url)
-        fingerprint = length_fingerprint(clean_url)
-        if fingerprint in seen_fingerprints:
-            total_removed += 1
-            index = index_by_fingerprint[fingerprint]
-            # Prefer the URL without an explicit default port (:80 / :443).
-            if default_port_suffix(unique_urls[index]) and not default_port_suffix(clean_url):
-                unique_urls[index] = clean_url
-        else:
-            seen_fingerprints.add(fingerprint)
-            index_by_fingerprint[fingerprint] = len(unique_urls)
-            unique_urls.append(clean_url)
+        length_key = length_fingerprint(clean_url)
+        dynamic_key = dynamic_fingerprint(clean_url)
 
-    return unique_urls, seen_fingerprints, total_removed
+        index = seen_length.get(length_key)
+        if index is None:
+            index = seen_dynamic.get(dynamic_key)
+        if index is not None:
+            total_removed += 1
+            if is_preferred_url(clean_url, unique_urls[index]):
+                unique_urls[index] = clean_url
+            seen_length.setdefault(length_key, index)
+            seen_dynamic.setdefault(dynamic_key, index)
+            continue
+
+        index = len(unique_urls)
+        unique_urls.append(clean_url)
+        seen_length[length_key] = index
+        seen_dynamic[dynamic_key] = index
+
+    return unique_urls, seen_length, seen_dynamic, total_removed
 
 
 def extract_unique_params(urls):
@@ -89,7 +150,10 @@ def extract_unique_params(urls):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Extract unique URL routes by segment character-length fingerprints."
+        description=(
+            "Extract unique URL routes using segment length and "
+            "dynamic-segment ({id}, {uuid}, {num}, etc.) fingerprints."
+        )
     )
     parser.add_argument(
         "-l",
@@ -125,7 +189,7 @@ def main():
         sys.exit(1)
 
     urls = [line.strip() for line in lines if line.strip()]
-    unique_urls, seen_fingerprints, total_removed = extract_unique_routes(urls)
+    unique_urls, seen_length, seen_dynamic, total_removed = extract_unique_routes(urls)
 
     try:
         with open(args.output_file, "w", encoding="utf-8") as outfile:
@@ -146,7 +210,8 @@ def main():
             sys.exit(1)
 
     print(f"Total input URLs: {len(urls)}")
-    print(f"Total unique fingerprints: {len(seen_fingerprints)}")
+    print(f"Total unique length fingerprints: {len(seen_length)}")
+    print(f"Total unique dynamic fingerprints: {len(seen_dynamic)}")
     print(f"Total extracted URLs: {len(unique_urls)}")
     print(f"Total removed duplicates: {total_removed}")
     print(f"Total unique parameters: {len(unique_params)}")
