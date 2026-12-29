@@ -19,8 +19,8 @@ b
 version
 keyword
 keywords
-l
 a
+l
 landing-page
 email
 action
