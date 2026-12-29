@@ -114,7 +114,11 @@ jobs:
           exit "$RC"
 
       - name: Continue scanning automatically (24/7)
-        if: always() && steps.scan.outcome == 'success' && steps.scan.outputs.rc == '0'
+        # Keep the chain alive after any completed, non-cancelled scan step.
+        # Persistent per-URL errors are terminal after retries, so a normal run
+        # exits 0; a failed scan step also continues as long as `rc` was
+        # reported. Cancelled/timed-out runs do not queue another run.
+        if: always() && !cancelled() && steps.scan.outputs.rc != ''
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}

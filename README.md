@@ -46,6 +46,7 @@ data/{domain}/hunter/
 │   ├── dom-tested.txt
 │   ├── msg-tested.txt
 │   ├── progress.json
+│   ├── failed-attempts.json
 │   └── remaining-urls.txt
 ├── results.md
 ├── confirmed-findings.md
@@ -73,6 +74,12 @@ endpoints only.
   queues the next run, so scanning continues 24/7 while pending domains remain.
   When all domains are complete it stops and waits for the next manual start.
 - Cancelling a run does not queue another run.
+- Persistent per-URL errors (for example HTTP 400 responses or TLS
+  certificate failures) are retried in the current/next scan window. After
+  `HUNTER_MAX_ERROR_ATTEMPTS` attempts (default 2) they are recorded as
+  terminal in `hunter/state/failed-attempts.json` and no longer block the
+  domain from advancing to the XSS stage or the scanner from starting later
+  domains.
 - Hunter stages resume from `hunter/state/dom-tested.txt` and
   `hunter/state/msg-tested.txt`; XSS resumes from `xss-progress.json`.
 - Findings and progress are saved incrementally, and the workflow commits state

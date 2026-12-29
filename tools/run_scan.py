@@ -671,14 +671,35 @@ def process_domain(
             remaining_hunter = int(hunter_progress.get("remainingUntested", 0) or 0)
             deadline_reached = bool(hunter_progress.get("deadlineReached", False))
             failed_hunter = int(hunter_progress.get("failedOrErroredUrls", 0) or 0)
+            terminal_failed = int(hunter_progress.get("terminalFailedUrls", 0) or 0)
+            retryable_raw = hunter_progress.get("retryableFailedUrls")
+            if retryable_raw is None:
+                retryable_failed = max(0, remaining_hunter - terminal_failed)
+            else:
+                retryable_failed = int(retryable_raw or 0)
+            scanner_crashed = bool(hunter_progress.get("scannerCrashed", False))
             events.append(
                 f"{utc_now()} [{domain}] hunter: done "
                 f"(remaining={remaining_hunter}, failed={failed_hunter}, "
+                f"terminal_failed={terminal_failed}, retryable_failed={retryable_failed}, "
+                f"scanner_crashed={scanner_crashed}, "
                 f"confirmed={hunter_progress.get('confirmedFindingsThisRun', 0)}, "
                 f"deadline={deadline_reached})"
             )
 
-            if remaining_hunter == 0:
+            if scanner_crashed:
+                events.append(
+                    f"{utc_now()} [{domain}] hunter: scanner crashed; stopping for this run"
+                )
+                return "error"
+            if remaining_hunter == 0 or (
+                retryable_failed == 0 and terminal_failed > 0
+            ):
+                if remaining_hunter > 0:
+                    events.append(
+                        f"{utc_now()} [{domain}] hunter: advancing past "
+                        f"{terminal_failed} terminal failed URL(s)"
+                    )
                 state = {"domain": domain, "stage": "xss"}
                 continue
             if (
@@ -688,10 +709,10 @@ def process_domain(
             ):
                 return "time"
             events.append(
-                f"{utc_now()} [{domain}] hunter: unresolved errors with "
-                f"{remaining_hunter} URL(s) remaining"
+                f"{utc_now()} [{domain}] hunter: retrying {retryable_failed} URL(s) "
+                f"with unresolved errors"
             )
-            return "error"
+            continue
 
         if stage == "xss":
             routes_file = domain_dir / "all-uniq-routs.txt"

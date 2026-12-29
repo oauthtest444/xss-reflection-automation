@@ -18,6 +18,7 @@ RUN_DIR = None
 DOM_OK = {"CONFIRMED", "FLOW_ONLY", "NO_FINDING"}
 MSG_OK = {"CONFIRMED", "SIGNAL_ONLY", "NO_FINDING"}
 MAX_LISTED = 100
+MAX_ERROR_ATTEMPTS = max(1, int(os.environ.get("HUNTER_MAX_ERROR_ATTEMPTS", "2")))
 
 
 def iso_utc(epoch=None):
@@ -559,6 +560,7 @@ def build_results_md(ctx):
     add(f"| Total URLs submitted for scanning | {ctx['total_submitted']} |")
     add(f"| URLs successfully tested (both scanners) | {ctx['tested_ok']} |")
     add(f"| URLs remaining untested | {ctx['remaining_count']} |")
+    add(f"| URLs permanently failed after {ctx['max_error_attempts']} attempts | {len(ctx['terminal_failed'])} |")
     add(f"| Confirmed findings | {ctx['confirmed_total']} |")
     add(f"| Failed / errored URLs | {ctx['failed_count']} |")
     add(f"| Invalid input lines | {ctx['invalid_count']} |")
@@ -628,10 +630,14 @@ def build_results_md(ctx):
     add("## Failed / Errored URLs")
     add("")
     if ctx["failures"]:
-        add("| URL | Scanner | Error |")
-        add("|---|---|---|")
+        add("| URL | Scanner | Attempts | Error |")
+        add("|---|---|---:|---|")
         for f in ctx["failures"][:MAX_LISTED]:
-            add(f"| {cell(f['url'], 350)} | {cell(f['scanner'])} | {cell(f['error'], 300)} |")
+            attempts = f.get("attempts")
+            attempts_text = str(attempts) if attempts is not None else "-"
+            if f.get("terminal"):
+                attempts_text += " (terminal)"
+            add(f"| {cell(f['url'], 350)} | {cell(f['scanner'])} | {attempts_text} | {cell(f['error'], 300)} |")
         if len(ctx["failures"]) > MAX_LISTED:
             add("")
             add(f"… and {len(ctx['failures']) - MAX_LISTED} more.")
@@ -671,7 +677,8 @@ def build_results_md(ctx):
         add(f"{len(ctx['remaining'])} URL(s) remain untested (see `hunter/state/remaining-urls.txt`):")
         add("")
         for u in ctx["remaining"][:MAX_LISTED]:
-            add(f"- {code(u, 400)}")
+            terminal = " — permanently failed" if u in ctx["terminal_failed_set"] else ""
+            add(f"- {code(u, 400)}{terminal}")
         if len(ctx["remaining"]) > MAX_LISTED:
             add(f"- … and {len(ctx['remaining']) - MAX_LISTED} more")
     else:
@@ -684,6 +691,17 @@ def build_results_md(ctx):
         add(
             f"The {ctx['budget']}s time budget was reached with {ctx['remaining_count']} untested URL(s) remaining. "
             "The next scan window will resume from the remaining untested URLs."
+        )
+    elif ctx["terminal_failed"] and not ctx["retryable_failed"] and not ctx["scanner_crashed"]:
+        add(
+            f"All {len(ctx['terminal_failed'])} remaining URL(s) failed after {ctx['max_error_attempts']} attempts "
+            "and are treated as permanently failed. The pipeline will continue with the next stage/domain; "
+            "no manual intervention is required."
+        )
+    elif ctx["retryable_failed"] and not ctx["scanner_crashed"]:
+        add(
+            f"{len(ctx['retryable_failed'])} URL(s) have retryable errors and will be retried in the current "
+            "or next scan window."
         )
     elif ctx["remaining_count"]:
         add(
@@ -791,6 +809,7 @@ def main():
 
     fully_tested = dom_tested & msg_tested
     remaining = [u for u in submitted if u not in fully_tested]
+    remaining_set = set(remaining)
     tested_ok = len(submitted) - len(remaining)
 
     # Persist tested lists for continuation skip logic.
@@ -897,15 +916,18 @@ def main():
 
     # Missing results handling.
     not_reached = {"dom": 0, "msg": 0}
+    not_reached_urls = set()
     for url in submitted:
         if url not in dom_by_url and url not in dom_before and url not in dom_tested:
             if budget_reached:
                 not_reached["dom"] += 1
+                not_reached_urls.add(url)
             else:
                 failures.append({"url": url, "scanner": "DOM Hunter", "error": "no result produced (scanner stopped or crashed)"})
         if url not in msg_by_url and url not in msg_before and url not in msg_tested:
             if budget_reached:
                 not_reached["msg"] += 1
+                not_reached_urls.add(url)
             else:
                 failures.append({"url": url, "scanner": "MSG Hunter", "error": "no result produced (scanner stopped or crashed)"})
 
@@ -923,6 +945,85 @@ def main():
 
     for line in invalid:
         failures.append({"url": "(input)", "scanner": "Input validation", "error": f"invalid URL line ignored — {clean(line)}"})
+
+    # Track per-URL failure attempts across scan runs. Persistent per-URL
+    # errors (for example HTTP 400 or TLS certificate failures) must not keep
+    # the whole pipeline stuck forever; after MAX_ERROR_ATTEMPTS they become
+    # terminal and the scanner advances to the next stage/domain.
+    failed_attempts_path = STATE_DIR / "failed-attempts.json"
+    failed_attempts_raw = read_json(failed_attempts_path, {})
+    failed_attempts = {}
+    if isinstance(failed_attempts_raw, dict):
+        for key, value in failed_attempts_raw.items():
+            if not isinstance(key, str):
+                continue
+            if isinstance(value, dict):
+                try:
+                    attempts_count = int(value.get("attempts", 0) or 0)
+                except (TypeError, ValueError):
+                    attempts_count = 0
+                entry = dict(value)
+                entry["attempts"] = attempts_count
+            else:
+                try:
+                    entry = {"attempts": int(value or 0)}
+                except (TypeError, ValueError):
+                    entry = {"attempts": 0}
+            failed_attempts[key] = entry
+
+    failure_by_url = {}
+    for failure in failures:
+        url = failure.get("url")
+        if url in remaining_set and failure.get("scanner") in ("DOM Hunter", "MSG Hunter"):
+            failure_by_url.setdefault(url, []).append(failure)
+
+    budget_urls = set(not_reached_urls)
+    for kind, url, _err in dom_info["budget_interrupted"] + msg_info["budget_interrupted"]:
+        budget_urls.add(url)
+
+    if not scanner_crashed:
+        for url in list(failed_attempts):
+            if url not in remaining_set:
+                del failed_attempts[url]
+        for url in remaining:
+            if url in budget_urls:
+                continue
+            entries = failure_by_url.get(url)
+            if not entries:
+                failures.append({
+                    "url": url,
+                    "scanner": "Hunter",
+                    "error": "no terminal result after scan finished",
+                })
+                entries = [failures[-1]]
+            entry = failed_attempts.get(url)
+            if not isinstance(entry, dict):
+                entry = {"attempts": 0}
+            entry["attempts"] = int(entry.get("attempts", 0) or 0) + 1
+            entry["lastError"] = clean("; ".join(str(e.get("error") or "") for e in entries))[:500]
+            entry["updatedAt"] = completed_at
+            failed_attempts[url] = entry
+        write_json(failed_attempts_path, failed_attempts)
+
+    terminal_failed = []
+    retryable_failed = []
+    for url in remaining:
+        if not scanner_crashed and url not in budget_urls:
+            attempts_count = int((failed_attempts.get(url) or {}).get("attempts", 0) or 0)
+            if attempts_count >= MAX_ERROR_ATTEMPTS:
+                terminal_failed.append(url)
+            else:
+                retryable_failed.append(url)
+        else:
+            retryable_failed.append(url)
+    terminal_failed_set = set(terminal_failed)
+
+    for failure in failures:
+        url = failure.get("url")
+        entry = failed_attempts.get(url) if isinstance(failed_attempts.get(url), dict) else None
+        if entry:
+            failure["attempts"] = int(entry.get("attempts", 0) or 0)
+            failure["terminal"] = url in terminal_failed_set
 
     dom_confirmed = []
     seen_keys = set()
@@ -974,6 +1075,19 @@ def main():
         status_text = "Completed — all submitted URLs were successfully tested"
     elif remaining_count == 0:
         status_text = "Completed with errors — all submitted URLs were processed, but some errors occurred"
+    elif scanner_crashed:
+        status_text = (
+            f"Stopped with scanner error — {remaining_count} URL(s) remain untested; no automatic continuation scheduled"
+        )
+    elif terminal_failed and not retryable_failed:
+        status_text = (
+            f"Completed with URL errors — {len(terminal_failed)} URL(s) permanently failed after "
+            f"{MAX_ERROR_ATTEMPTS} attempts; continuing pipeline"
+        )
+    elif retryable_failed:
+        status_text = (
+            f"Retrying — {len(retryable_failed)} URL(s) have retryable errors"
+        )
     else:
         status_text = (
             f"Stopped with errors — {remaining_count} URL(s) remain untested; no automatic continuation scheduled"
@@ -1011,6 +1125,11 @@ def main():
         "continuation": continuation,
         "budget_interrupted": budget_interrupted,
         "not_reached_counts": not_reached,
+        "max_error_attempts": MAX_ERROR_ATTEMPTS,
+        "terminal_failed": terminal_failed,
+        "terminal_failed_set": terminal_failed_set,
+        "retryable_failed": retryable_failed,
+        "scanner_crashed": scanner_crashed,
     }
 
     results_md = build_results_md(ctx)
@@ -1049,6 +1168,10 @@ def main():
         "continuationScheduled": continuation,
         "failedOrErroredUrls": len(failures),
         "invalidInputLines": len(invalid),
+        "maxErrorAttempts": MAX_ERROR_ATTEMPTS,
+        "terminalFailedUrls": len(terminal_failed),
+        "retryableFailedUrls": len(retryable_failed),
+        "scannerCrashed": bool(scanner_crashed),
         "workflowStatus": status_text,
     }
     write_json(STATE_DIR / "progress.json", progress)
@@ -1079,7 +1202,8 @@ def main():
     print(
         f"Finalized: submitted={len(submitted)} tested={tested_ok} remaining={remaining_count} "
         f"confirmed={confirmed_total} failures={len(failures)} "
-        f"budget_reached={budget_reached} continuation={continuation}"
+        f"terminal_failed={len(terminal_failed)} retryable_failed={len(retryable_failed)} "
+        f"scanner_crashed={scanner_crashed} budget_reached={budget_reached} continuation={continuation}"
     )
 
 
