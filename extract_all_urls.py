@@ -88,6 +88,57 @@ def has_excluded_archive_extension(url):
     return path.endswith(ARCHIVE_EXCLUDED_EXTENSIONS)
 
 
+MAX_PATH_SEGMENTS = 12
+MAX_REPEATED_PATH_SEGMENT = 2
+OPAQUE_TOKEN_MIN_LENGTH = 40
+OPAQUE_TOKEN_RE = re.compile(r"^[A-Za-z0-9_\-+=%~.]+$")
+
+
+def _looks_like_opaque_token(segment):
+    """Detect long base64/random tokens (IDs, verify tokens, crawler seeds)."""
+    if len(segment) < OPAQUE_TOKEN_MIN_LENGTH:
+        return False
+    if not OPAQUE_TOKEN_RE.match(segment):
+        return False
+    return (
+        any(ch.islower() for ch in segment)
+        and any(ch.isupper() for ch in segment)
+        and any(ch.isdigit() for ch in segment)
+    )
+
+
+def is_junk_url(url):
+    """Reject malformed, crawler-trap, and token-only URLs."""
+    if any(ch.isspace() for ch in url):
+        return True
+    try:
+        parsed = urllib.parse.urlparse(url)
+    except ValueError:
+        return True
+    if "*" in (parsed.hostname or "") or "@" in parsed.netloc:
+        return True
+
+    segments = [
+        urllib.parse.unquote(segment)
+        for segment in parsed.path.split("/")
+        if segment
+    ]
+    if len(segments) > MAX_PATH_SEGMENTS:
+        return True
+
+    normalized = [segment.lower() for segment in segments]
+    if normalized:
+        counts = {}
+        for segment in normalized:
+            counts[segment] = counts.get(segment, 0) + 1
+            if counts[segment] >= MAX_REPEATED_PATH_SEGMENT:
+                return True
+
+    if any(_looks_like_opaque_token(segment) for segment in segments):
+        return True
+    return False
+
+
 def normalize_domain(value):
     value = value.strip()
     parsed = urllib.parse.urlparse(value if "://" in value else "//" + value)
@@ -146,8 +197,7 @@ def from_arquivo(domain, timeout):
         line
         for line in fetch_lines(endpoint, timeout)
         if line.startswith(("http://", "https://"))
-        and not is_excluded_subdomain(line, domain)
-        and not has_excluded_archive_extension(line)
+        and is_search_result_url(line, domain)
     ]
 
 
@@ -186,8 +236,7 @@ def from_wayback(domain, timeout, total_timeout=None, retries=4):
                 if (
                     line not in seen
                     and line.startswith(("http://", "https://"))
-                    and not is_excluded_subdomain(line, domain)
-                    and not has_excluded_archive_extension(line)
+                    and is_search_result_url(line, domain)
                 ):
                     seen.add(line)
                     results.append(line)
@@ -250,7 +299,12 @@ def is_excluded_subdomain(url, domain):
 
 
 def is_search_result_url(url, domain):
-    return is_in_domain(url, domain) and not is_excluded_subdomain(url, domain)
+    return (
+        is_in_domain(url, domain)
+        and not is_excluded_subdomain(url, domain)
+        and not has_excluded_archive_extension(url)
+        and not is_junk_url(url)
+    )
 
 
 def unwrap_link(href):
