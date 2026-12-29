@@ -1,0 +1,17 @@
+{
+  "https://actions.1password.com/interaction/continue": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "updatedAt": "2026-12-29T16:00:06Z"
+  },
+  "https://actions.1password.com/interaction/start": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "updatedAt": "2026-12-29T16:00:06Z"
+  },
+  "https://apis.mail.aol.coonesky.1password.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_CERT_COMMON_NAME_INVALID",
+    "updatedAt": "2026-12-29T16:00:06Z"
+  }
+}

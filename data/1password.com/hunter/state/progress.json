@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T14:37:07Z",
-  "runId": "52491996669",
-  "runNumber": "12",
+  "updatedAt": "2026-12-29T16:00:06Z",
+  "runId": "52558283202",
+  "runNumber": "13",
   "resume": true,
-  "budgetSeconds": 21240,
+  "budgetSeconds": 21223,
   "totalSubmittedThisRun": 2635,
   "successfullyTestedThisRun": 2632,
   "remainingUntested": 3,
@@ -16,5 +16,9 @@
   "continuationScheduled": false,
   "failedOrErroredUrls": 3,
   "invalidInputLines": 0,
-  "workflowStatus": "Stopped with errors \u2014 3 URL(s) remain untested; no automatic continuation scheduled"
+  "maxErrorAttempts": 2,
+  "terminalFailedUrls": 3,
+  "retryableFailedUrls": 0,
+  "scannerCrashed": false,
+  "workflowStatus": "Completed with URL errors \u2014 3 URL(s) permanently failed after 2 attempts; continuing pipeline"
 }

@@ -1,0 +1,3 @@
+https://1w.cash/
+https://1w.cash/.well-known/nodeinfo
+https://1w.cash/.well-known/openid-configuration
