@@ -1,0 +1,1607 @@
+{
+  "http://wiki.3cx.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://erp.3cx.com:80/erpx/downloads/index.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://erp.3cx.com:80/erpx/downloads/thankyou.htm": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://erp.3cx.com:80/erpx/panel/login.aspx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://erp.3cx.com:80/erpx/partnerform/thankform.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://erp.3cx.com:80/pagenotfound.aspx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://erp.3cx.com:80/phone-system/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://erp.3cx.com:80/proxy.aspx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://forums.3cx.com:80/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://forums.3cx.com:80/faq.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://forums.3cx.com:80/groupcp.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://forums.3cx.com:80/index.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://forums.3cx.com:80/memberlist.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://forums.3cx.com:80/search.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://forums.3cx.com:80/viewforum.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://googleffffffffd0e17ef4.3cx.com:80/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://googleffffffffd0e17ef4.3cx.com:80/intl/en/about.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://googleffffffffd0e17ef4.3cx.com:80/intl/en/ads/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://googleffffffffd0e17ef4.3cx.com:80/language_tools": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://mail.3cx.com:80/exchange/forms/ipm/note/frmroot.asp": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://mail.3cx.com:80/exchange/root.asp": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://mail.3cx.com:80/samples/disclaim.htm": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://newsupport.3cx.com:80/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://newsupport.3cx.com:80/index.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://newsupport.3cx.com:80/rss/index.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://support1.3cx.com:80/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/Home": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/Home/phones": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/ask-the-trainer": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/extensions": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/extensions/3cx-tunnel-protocol": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/extensions/configuring-an-external-extension": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/extensions/configuring-extensions": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/extensions/configuring-the-3cx-assistant": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/extensions/dialcodes-function-summary": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/extensions/phone-provisioning": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/general": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/general/ask-the-trainer": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/installation": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/installation/introduction-recommended-equipment-and-installation": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/installation/upgrading-or-reinstalling-3cx-phonesystem": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/other-features": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/other-features/3cx-phonesystem-and-microsoft-exchange-2007-integration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/other-features/configuring-outbound-rules": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/phones": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/phones/configuring-3cx-voip-phone": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/ring-groups-autoattendants-queues": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/ring-groups-autoattendants-queues/configuring-autoattendants-or-digital-receptionists": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/ring-groups-autoattendants-queues/configuring-ring-groups-and-queues": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/sales-training-1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/sales-training-1/3cx-hotel-module": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/sales-training-1/advantages-of-a-windows-pbx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/sales-training-1/how-an-ip-pbx-works-and-its-benefits": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/sales-training-1/sales-training": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/system/app": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/system/app/pages": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/system/app/pages/recentChanges": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/system/app/pages/reportAbuse": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/system/app/pages/sitemap": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/system/app/pages/sitemap/hierarchy": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/system/app/pages/sitemap/list": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/troubleshooting/3cx-support-and-where-to-get-help": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/troubleshooting/general-sip-rtp-overview": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/troubleshooting/internet-connectivity-and-firewall-concepts": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/troubleshooting/server-activity-log": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/troubleshooting/troubleshooting-and-logging": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/troubleshooting/troubleshooting-logging-support-procedures": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/trunks/configuring-a-bridge": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://training.3cx.com:80/trunks/configuring-pstn-gateways": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://updates.3cx.com:80/ajl6.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://w.3cx.com": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/3rdparty": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/3cx-voip-client": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/3cx-voip-client/build-history--changelog": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/3cx-voip-client/templates-tunnel-external-extension-and-voip-providers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/3cx-voip-client/v6-voip-client-ini": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/3cx-voip-client/v7-voip-client---interface-translations": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/api": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/api/3cx-crm-plug-api": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/api/callcontrolapi": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/api/crm-api": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/api/http-api": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/build-histories/3cx-assistant-build-history": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/build-histories/build-history-changelog": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/build-histories/callreporterhistory": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/build-histories/hotel-module-build-history": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/downloads": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/3cx-call-reporter": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/3cx-tunnel": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/call-history-update": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/convert-cisco": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/exchange-server-2007": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/ie-esc": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/import-extension-list": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/internal-external-call": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/media-server": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/media-server-reports-binding-failed": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/microsoft-fax-2008": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/microsoft-vista-faxclient": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/overlap-dialing": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/sip-capture": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/faq/when-and-how-to-disable-stun-on-3cx-phonesystem": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/general-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/general-configuration/creating-a-hyper-v-instance": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/general-configuration/troubleshooting-ivr-errors": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/how-to": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/how-to-report-issues": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-devices": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-devices/patton-m-ata": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-devices/thompson-st2030---http-method": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-devices/yealinkt10": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-gateways": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-gateways/avm-fritzbox": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-gateways/caller-id-info-sent-via-dtmf": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-gateways/configuring-an-audiocodes-mp114-or-mp118": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-gateways/dialogic-gateways": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-gateways/linksys-pap2t": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-gateways/linksys-spa400": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-gateways/patton-isdn-debugging": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-gateways/portech-370-gsm-gateway": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/supported-gateways/skype-to-3cx-part2": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/a-guide-to-isdn": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/analyzing-call-setup": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/analyzing-registration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/configuration/custom-call-reporting": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/configuration/faxserver08": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/configuration/v5-voip-client-ini": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/configuration/what-is-the-firewall-checker": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/dtmf": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/fax-over-ip": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/getting-call-information": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/how-can-i-localize-3x-phonesystem": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/how-can-i-translate-prompt-sets": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/import-extensions": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/introduction-to-sip": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/media-server": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/network-topology": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/phone-provisioning": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/postgres-housekeeping": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/technical-documentation-dash/voip-providers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/tested-devices--interoperability-notes": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-provider-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-provider-configuration/configuring-did-with-a-voip-provider": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-provider-configuration/empty-template": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-provider-configuration/general-voip-provider-config-guide": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-provider-configuration/how-to-adjust-the-voip-provider-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-provider-configuration/how-to-solve-source-identification-issues": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-provider-configuration/sotel-trunk---configuraton-guide": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-provider-configuration/voip-provider-templates": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers/configuring-did-with-a-voip-provider": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers/configuring-gizmo-opensky": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers/empty-template": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers/general-voip-provider-config-guide": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers/how-to-adjust-the-voip-provider-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers/how-to-solve-source-identification-issues": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers/sotel-trunk---configuraton-guide": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers/submit-voip-provider": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers/voipproviderinformation": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/Home/voip-providers/working-voip-providers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/api": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/api/3cx-crm-plug-api": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/api/callcontrolapi": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/api/crm-api": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/api/how-to-use-the-3cx-http-api-in-3cx-phonesystem-v8": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/api/http-api": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/api/pms-protocol": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/change-log": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/change-log/3cx-assistant-build-history": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/change-log/build-history-changelog": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/change-log/callreporterhistory": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/change-log/fax-sender-build-history": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/change-log/hotel-module-build-history": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/architecture": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/architecture/inbound-calls": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/architecture/internal-external-call": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/architecture/media-server": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/architecture/msexchange-2007-integration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/fax-1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/fax-1/how-to-setup-inbound-fax-routing-in-3cx-phonesystem": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/fax-1/microsoft-fax-2008": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/fax-1/microsoft-fax-services": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/fax-1/microsoft-vista-faxclient": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/fax-1/receiving-faxes-from-voip-providers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/fax-1/windows-xp-fax-client": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways/adv-dial-plan-beronet": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways/beronet-adv-dialplan": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways/beronet-berofix-callerid": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways/call-progress-tones": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways/caller-id-info-sent-via-dtmf": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways/how-do-i-configure-tonesets-for-my-country-on-a-grandstream-gxw-4104": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways/how-do-i-update-a-beronet-berofix-to-the-latest-firmware-": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways/no-ringback-tone-calling-into-sangoma-pri-card": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways/patton-discovery": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/gateways/updating-smartnode": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/cdr": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/cdr-output": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/configuration/faxserver08": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/configuration/v5-voip-client-ini": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/creating-a-hyper-v-instance": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/exchange-server-2007": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/how-can-i-increase-the-number-of-iis-connections": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/how-can-i-localize-3x-phonesystem": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/how-can-i-translate-prompt-sets": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/how-to-extend-the-inter-digit-timeout": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/ie-esc": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/import-extension-list": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/installer-error2738": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/media-server": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/general/parameters-table": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/networking": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/networking/cisco-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/networking/firewall-checker": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/networking/is-avm-fritz-box-supported-as-a-firewall": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/networking/isa-server": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/networking/linksys-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/networking/nat-firewalls": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/networking/ports-used-by-3cx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/networking/when-and-how-to-disable-stun-on-3cx-phonesystem": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/adjusting-the-built-in-phone-provisioning-templates": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/convert-cisco": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/phone-provisioning": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/provisioning": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/provisioning-template": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/secure-calls-openvpn": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/secure-sip": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/time-settings-including-dst": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/timezone-provisioning/aastra-timezone-values": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/timezone-provisioning/grandstream-timezone-values": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/timezone-provisioning/polycom-timezone-values": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/phone-configuration/timezone-provisioning/snom-timezone-values": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/troubleshooting": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/troubleshooting/analyzing-call-setup": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/troubleshooting/analyzing-registration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/troubleshooting/backup-restore": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/troubleshooting/nullweberror": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/troubleshooting/sip-capture": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/troubleshooting/stuttering-voice-quality-in-hyperv-and-vmware": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/troubleshooting/troubleshoot_sip_call": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/troubleshooting/troubleshooting-ivr-errors": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/troubleshooting/trouleshooting-cassini-issues": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-providers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-providers/configuring-and-testing-a-voip-provider-for-use-with-3cx-phonesystem": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-providers/configuring-did-with-a-voip-provider": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-providers/configuring-gizmo-opensky": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-providers/general-voip-provider-config-guide": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-providers/how-to-adjust-the-voip-provider-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-providers/how-to-solve-source-identification-issues": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-providers/overview": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-telecom/a-guide-to-isdn": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-telecom/dtmf": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-telecom/fax-over-ip": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/documentation/voip-telecom/introduction-to-sip": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/downloads": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration/vendor-supported": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration/vendor-supported/avm-fritzbox": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration/vendor-supported/configuring-an-audiocodes-m1k-m600": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration/vendor-supported/dialogic-gateways": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration/vendor-supported/gateway-templates-1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration/vendor-supported/linksys-pap2t": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration/vendor-supported/linksys-spa400": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration/vendor-supported/portech-370-gsm-gateway": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration/vendor-supported/quintum-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/gateway-configuration/vendor-supported/skype-to-3cx-part2": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/old-versions": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/old-versions/custom-call-reporting": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/old-versions/dual-ring-tone": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/phone-configuration": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/phone-configuration/firmwares-tested": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/phone-configuration/vendor-supported/aastra-1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/phone-configuration/vendor-supported/configuring-a-hanlong-unicorn-4102-with-3cx-phone-system": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/phone-configuration/vendor-supported/cortelco-2757": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/phone-configuration/vendor-supported/patton-m-ata": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/phone-configuration/vendor-supported/yealink-t28": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/phone-configuration/vendor-supported/yealinkt10": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/promptset-changes-when-upgrading-to-v8": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/system/app/pages/recentChanges": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/system/app/pages/reportAbuse": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/system/app/pages/sitemap/hierarchy": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/system/errors/InsufficientPrivileges": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/voip-phone/templates-tunnel-external-extension-and-voip-providers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/voip-phone/v6-voip-client-ini": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/voip-phone/v7-voip-client---interface-translations": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/voip-provider/3rd-party-supported/empty-template": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/voip-provider/3rd-party-supported/sotel-trunk---configuraton-guide": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/voip-provider/3rd-party-supported/voipproviderinformation": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "http://wiki.3cx.com:80/voip-provider/3rd-party-supported/working-voip-providers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://activate.3cx.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://customerbeta.3cx.com/share/certificate/R5wNkuxbXi": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://erp.3cx.com/content/3cx/wp-content/themes/MDM/includes/clients-slide2.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://erp.3cx.com/downloads/download.aspx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://erp.3cx.com/error.aspx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://erp.3cx.com/orderform/cart.aspx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://erp.3cx.com/orderform/default.aspx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://erp.3cx.com/panel/login.aspx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://erp.3cx.com/partnerform/apply.aspx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://erp.3cx.com/passwordresetter/resetpassword.aspx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://hermes.3cx.com/accounts/login/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://instancemanager-connector.3cx.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://instancemanager-portal.3cx.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://instancemanager-portal.3cx.com/login": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://instancemanager-portal.3cx.com/machines/raphaelfranzen.my3cx.de": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://instancemanager-portal.3cx.com/machines_portal": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://instancemanager-portal.3cx.com/silent-refresh.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://instancemanager.3cx.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://instancemanager.3cx.com/silent-refresh.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://login.3cx.com/connect/endsession/callback": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://pbxexpress.3cx.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://portal.3cx.com/share/certificate/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://sipcy.3cx.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://sipcy.3cx.com/livechat/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  },
+  "https://sipcy.3cx.com/webrtc/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T01:56:35Z"
+  }
+}

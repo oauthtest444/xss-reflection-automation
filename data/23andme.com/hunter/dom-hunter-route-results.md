@@ -1,8 +1,8 @@
 # dom hunter route runtime parameter results
 
-generated: 2026-12-29T21:53:35.267Z
+generated: 2026-12-29T22:43:19.079Z
 
-## route 1: https://www.23andme.org/blog/23andme-and-you/23andme-community-now-includes-user-to-user-messaging/
+## route 1: https://support.23andme.org/hc/en-us/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -15,71 +15,213 @@ generated: 2026-12-29T21:53:35.267Z
   - onload
   - render
 - full URL example:
-  - https://www.23andme.org/blog/23andme-and-you/23andme-community-now-includes-user-to-user-messaging/?__cfDebugTurnstileOutcome=testtttt&_upgrade=testtttt&compat=testtttt&cpfb=testtttt&lang=testtttt&onload=testtttt&render=testtttt
+  - https://support.23andme.org/hc/en-us/?__cfDebugTurnstileOutcome=testtttt&_upgrade=testtttt&compat=testtttt&cpfb=testtttt&lang=testtttt&onload=testtttt&render=testtttt
 - canary-tested parameters: 7
 
-## route 6: https://www.23andme.org/media-center/press-releases/
+## route 9: https://www.23andme.org/ancestry/last-names/
 
-- runtime live/active parameters tested: 19
-- runtime live/active parameters found: 19
-- new unique runtime parameters on this route (18):
+- runtime live/active parameters tested: 50
+- runtime live/active parameters found: 50
+- new unique runtime parameters on this route (49):
+  - _saasquatch
+  - _saasquatchExtra
+  - 1p
+  - admin_password2
   - age
   - age_lower
   - age_upper
+  - bfirstname
+  - birthDate
+  - blastname
+  - cio_debug_session
+  - coupon
   - dclid
   - debug
   - env
   - experience_version
+  - extole_advocate_first_name
+  - extole_shareable_code
+  - fbclid
+  - gad_campaignid
+  - gad_source
+  - gbraid
   - gclid
-  - gclsrc
+  - im_ref
   - is_preview
   - jurisdiction
   - ketch_log
   - ketch_preferences_tab
   - log
+  - mi_first_name
+  - mi_first_name_prospects
   - mobile_device
+  - msclkid
   - no_cache
+  - origin
+  - path
+  - rdt_cid
   - region
+  - ScCid
+  - schemaver
   - show
+  - slug
+  - ttclid
+  - utm_campaign
+  - utm_content
+  - utm_medium
+  - utm_source
+  - utm_term
+  - wbraid
 - full URL example:
-  - https://www.23andme.org/media-center/press-releases/?age=testtttt&age_lower=testtttt&age_upper=testtttt&dclid=testtttt&debug=testtttt&env=testtttt&experience_version=testtttt&gclid=testtttt&gclsrc=testtttt&is_preview=testtttt&jurisdiction=testtttt&ketch_log=testtttt&ketch_preferences_tab=testtttt&log=testtttt&mobile_device=testtttt&no_cache=testtttt&region=testtttt&show=testtttt
+  - https://www.23andme.org/ancestry/last-names/?_saasquatch=testtttt&_saasquatchExtra=testtttt&1p=testtttt&admin_password2=testtttt&age=testtttt&age_lower=testtttt&age_upper=testtttt&bfirstname=testtttt&birthDate=testtttt&blastname=testtttt&cio_debug_session=testtttt&coupon=testtttt&dclid=testtttt&debug=testtttt&env=testtttt&experience_version=testtttt&extole_advocate_first_name=testtttt&extole_shareable_code=testtttt&fbclid=testtttt&gad_campaignid=testtttt&gad_source=testtttt&gbraid=testtttt&gclid=testtttt&im_ref=testtttt&is_preview=testtttt&jurisdiction=testtttt&ketch_log=testtttt&ketch_preferences_tab=testtttt&log=testtttt&mi_first_name=testtttt&mi_first_name_prospects=testtttt&mobile_device=testtttt&msclkid=testtttt&no_cache=testtttt&origin=testtttt&path=testtttt&rdt_cid=testtttt&region=testtttt&ScCid=testtttt&schemaver=testtttt&show=testtttt&slug=testtttt&ttclid=testtttt&utm_campaign=testtttt&utm_content=testtttt&utm_medium=testtttt&utm_source=testtttt&utm_term=testtttt&wbraid=testtttt
 - already reported on earlier routes: 1
-- canary-tested parameters: 19
+- canary-tested parameters: 50
+
+## route 13: https://www.23andme.org/education/
+
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
+- new unique runtime parameters on this route (1):
+  - irclickid
+- full URL example:
+  - https://www.23andme.org/education/?irclickid=testtttt
+- already reported on earlier routes: 45
+- canary-tested parameters: 46
+
+## route 98: https://www.23andme.org/research/publications/
+
+- runtime live/active parameters tested: 52
+- runtime live/active parameters found: 52
+- new unique runtime parameters on this route (6):
+  - page
+  - per_page
+  - preprints
+  - q
+  - sort
+  - year
+- full URL example:
+  - https://www.23andme.org/research/publications/?page=testtttt&per_page=testtttt&preprints=testtttt&q=testtttt&sort=testtttt&year=testtttt
+- already reported on earlier routes: 46
+- canary-tested parameters: 52
+
+## route 105: https://www.23andme.org/partners/
+
+- runtime live/active parameters tested: 64
+- runtime live/active parameters found: 64
+- new unique runtime parameters on this route (18):
+  - _hsAllowUnpublished
+  - _hsBufferKey
+  - _hsDisableRedirect
+  - _hsDisableScriptloader
+  - _hsDisableSubmit
+  - _hsForceFallback
+  - _hsFormId
+  - _hsFormsRenderingTestTool_Do_Not_Use
+  - _hsHublet
+  - _hsInstanceId
+  - _hsIsPreview
+  - _hsIsQa
+  - _hsLang
+  - _hsPageTitle
+  - _hsPageUrl
+  - _hsPortalId
+  - _hsShareToken
+  - _hsUtk
+- full URL example:
+  - https://www.23andme.org/partners/?_hsAllowUnpublished=testtttt&_hsBufferKey=testtttt&_hsDisableRedirect=testtttt&_hsDisableScriptloader=testtttt&_hsDisableSubmit=testtttt&_hsForceFallback=testtttt&_hsFormId=testtttt&_hsFormsRenderingTestTool_Do_Not_Use=testtttt&_hsHublet=testtttt&_hsInstanceId=testtttt&_hsIsPreview=testtttt&_hsIsQa=testtttt&_hsLang=testtttt&_hsPageTitle=testtttt&_hsPageUrl=testtttt&_hsPortalId=testtttt&_hsShareToken=testtttt&_hsUtk=testtttt
+- already reported on earlier routes: 46
+- canary-tested parameters: 64
 
 ## summary
 
-- routes with runtime parameter data: 265
-- unique runtime parameters across all routes: 25
+- routes with runtime parameter data: 111
+- unique runtime parameters across all routes: 81
 - unique runtime parameter names:
   - __cfDebugTurnstileOutcome
+  - _hsAllowUnpublished
+  - _hsBufferKey
+  - _hsDisableRedirect
+  - _hsDisableScriptloader
+  - _hsDisableSubmit
+  - _hsForceFallback
+  - _hsFormId
+  - _hsFormsRenderingTestTool_Do_Not_Use
+  - _hsHublet
+  - _hsInstanceId
+  - _hsIsPreview
+  - _hsIsQa
+  - _hsLang
+  - _hsPageTitle
+  - _hsPageUrl
+  - _hsPortalId
+  - _hsShareToken
+  - _hsUtk
+  - _saasquatch
+  - _saasquatchExtra
   - _upgrade
+  - 1p
+  - admin_password2
   - age
   - age_lower
   - age_upper
+  - bfirstname
+  - birthDate
+  - blastname
+  - cio_debug_session
   - compat
+  - coupon
   - cpfb
   - dclid
   - debug
   - env
   - experience_version
+  - extole_advocate_first_name
+  - extole_shareable_code
+  - fbclid
+  - gad_campaignid
+  - gad_source
+  - gbraid
   - gclid
-  - gclsrc
+  - im_ref
+  - irclickid
   - is_preview
   - jurisdiction
   - ketch_log
   - ketch_preferences_tab
   - lang
   - log
+  - mi_first_name
+  - mi_first_name_prospects
   - mobile_device
+  - msclkid
   - no_cache
   - onload
+  - origin
+  - page
+  - path
+  - per_page
+  - preprints
+  - q
+  - rdt_cid
   - region
   - render
+  - ScCid
+  - schemaver
   - show
+  - slug
+  - sort
+  - ttclid
+  - utm_campaign
+  - utm_content
+  - utm_medium
+  - utm_source
+  - utm_term
+  - wbraid
+  - year
 
-## routes with no new unique runtime parameters (263)
+## routes with no new unique runtime parameters (106)
 
-### route 2: https://www.23andme.org/blog/23andme-privacy-statement/
+### route 2: https://support.23andme.org/hc/en-us/articles/42958110758039
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -88,7 +230,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 3: https://www.23andme.org/blog/articles
+### route 3: https://support.23andme.org/hc/en-us/articles/42965606867863
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -97,7 +239,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 4: https://www.23andme.org/blog/news/a-look-at-23andmes-99-dna-revolution/
+### route 4: https://support.23andme.org/hc/en-us/articles/42964760084247
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -106,7 +248,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 5: https://www.23andme.org/blog/terms-of-service/
+### route 5: https://support.23andme.org/hc/en-us/articles/42963077311895
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -115,7 +257,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 7: https://refer.23andme.com/micro/microsite20
+### route 6: https://support.23andme.org/hc/en-us/categories/42846952300695
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -124,7 +266,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 8: https://api.23andme.com/
+### route 7: https://support.23andme.org/hc/requests/new
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -133,7 +275,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 9: https://auth.23andme.com/apple_link/
+### route 8: https://support.23andme.org/hc/en-us/sections/42944170870167
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -142,1510 +284,97 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 10: https://auth.23andme.com/apple_login/
+### route 10: https://www.23andme.org/ancestry/haplogroup/)%20no-repeat%20center/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 11: https://auth.23andme.com/apple_relay_email_warning/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 12: https://auth.23andme.com/apple_signup/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 13: https://auth.23andme.com/authorize/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 14: https://auth.23andme.com/confirm_account_signin/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 15: https://auth.23andme.com/cookies_error/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 16: https://auth.23andme.com/forgot/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 17: https://auth.23andme.com/login/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 18: https://auth.23andme.com/mfa_reset_failed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 19: https://auth.23andme.com/password_reset/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 20: https://auth.23andme.com/password_reset_done/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 21: https://www.23andme.org/blog/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 22: https://www.23andme.org/blog/23andme-research/study-finds-genetic-links-vulnerability-common-infectious-diseases/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 23: https://www.23andme.org/blog/23andme-customer-stories/connecting-cousins/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 24: https://www.23andme.org/blog/23andme-customer-stories/ending-a-legacy-of-hate/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 25: https://www.23andme.org/blog/23andme-customer-stories/meant-to-be/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 26: https://www.23andme.org/blog/23andme-customer-stories/racial-equity-in-research/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 27: https://www.23andme.org/blog/23andme-customer-stories/searching-with-23andme/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 28: https://www.23andme.org/blog/23andme-customer-stories/stories-from-23andme-neil-schwartzman/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 29: https://www.23andme.org/blog/23andme-customer-stories/your-dna-in-3d/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 30: https://www.23andme.org/blog/23andme-research/23andme-finds-evidence-that-blood-type-plays-a-role-in-covid-19/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 31: https://www.23andme.org/blog/23andme-research/23andme-finds-few-negative-reactions-to-genetic-tests-for-cancer-mutations/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 32: https://www.23andme.org/blog/23andme-research/a-new-model-for-discerning-parkinsons/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 33: https://www.23andme.org/blog/23andme-research/a-new-model-for-discerning-parkinsons/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 34: https://www.23andme.org/blog/23andme-research/anxiety-depression-long-covid/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 35: https://www.23andme.org/blog/23andme-research/blood-type-and-covid-19/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 36: https://www.23andme.org/blog/23andme-research/breast-size-matters-but-not-in-the-way-you-think/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 37: https://www.23andme.org/blog/23andme-research/breast-size-matters-but-not-in-the-way-you-think/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 38: https://www.23andme.org/blog/23andme-research/chronic-pain-and-depression/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 39: https://www.23andme.org/blog/23andme-research/cilantro-love-hate-genetic-trait/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 40: https://www.23andme.org/blog/23andme-research/citizen-scientists-look-into-nearsightedness/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 41: https://www.23andme.org/blog/23andme-research/citizen-scientists-look-into-nearsightedness/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 42: https://www.23andme.org/blog/23andme-research/dna-usa-2/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 43: https://www.23andme.org/blog/23andme-research/endometriosis/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 44: https://www.23andme.org/blog/23andme-research/endometriosis/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 45: https://www.23andme.org/blog/23andme-research/first-estimates-for-uniparental-disomy-a-rare-genetic-phenomenon/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 46: https://www.23andme.org/blog/23andme-research/first-estimates-for-uniparental-disomy-a-rare-genetic-phenomenon/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 47: https://www.23andme.org/blog/23andme-research/fragile-bones-and-genetics/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 48: https://www.23andme.org/blog/23andme-research/fragile-bones-and-genetics/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 49: https://www.23andme.org/blog/23andme-research/genetic-association-found-for-the-efficacy-of-a-popular-antidepressant/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 50: https://www.23andme.org/blog/23andme-research/genetic-association-found-for-the-efficacy-of-a-popular-antidepressant/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 51: https://www.23andme.org/blog/23andme-research/genetic-study-of-impulsiveness-reveals-associations-with-drug-use/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 52: https://www.23andme.org/blog/23andme-research/genetic-study-of-impulsiveness-reveals-associations-with-drug-use/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 53: https://www.23andme.org/blog/23andme-research/genetic-study-of-nicotine-and-alcohol-use-offers-insight-into-addiction/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 54: https://www.23andme.org/blog/23andme-research/genetic-study-of-nicotine-and-alcohol-use-offers-insight-into-addiction/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 55: https://www.23andme.org/blog/23andme-research/genetic-superheroes/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 56: https://www.23andme.org/blog/23andme-research/genetic-superheroes/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 57: https://www.23andme.org/blog/23andme-research/genetics-and-that-striped-dress/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 58: https://www.23andme.org/blog/23andme-research/genetics-and-well-being/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 59: https://www.23andme.org/blog/23andme-research/genetics-associations-personality-traits/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 60: https://www.23andme.org/blog/23andme-research/genetics-associations-personality-traits/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 61: https://www.23andme.org/blog/23andme-research/genetics-of-insomnia-more-similar-to-psychiatric-conditions-than-to-other-sleep-traits/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 62: https://www.23andme.org/blog/23andme-research/genetics-of-insomnia-more-similar-to-psychiatric-conditions-than-to-other-sleep-traits/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 63: https://www.23andme.org/blog/23andme-research/genetics-of-premature-births/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 64: https://www.23andme.org/blog/23andme-research/in-a-heartbeat/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 65: https://www.23andme.org/blog/23andme-research/in-a-heartbeat/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 66: https://www.23andme.org/blog/23andme-research/is-the-vitamin-d-hype-all-its-made-out-to-be-new-bone-fractures-study-provides-some-clues/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 67: https://www.23andme.org/blog/23andme-research/is-the-vitamin-d-hype-all-its-made-out-to-be-new-bone-fractures-study-provides-some-clues/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 68: https://www.23andme.org/blog/23andme-research/largest-ever-family-study-of-migraines-provides-new-insight-into-the-disease/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 69: https://www.23andme.org/blog/23andme-research/largest-ever-family-study-of-migraines-provides-new-insight-into-the-disease/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 70: https://www.23andme.org/blog/23andme-research/love-and-science/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 71: https://www.23andme.org/blog/23andme-research/love-and-science/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 72: https://www.23andme.org/blog/23andme-research/massive-study-on-the-genetics-of-educational-attainment/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 73: https://www.23andme.org/blog/23andme-research/massive-study-on-the-genetics-of-educational-attainment/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 74: https://www.23andme.org/blog/23andme-research/mixed-race-history/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 75: https://www.23andme.org/blog/23andme-research/new-asthma-study-findings/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 76: https://www.23andme.org/blog/23andme-research/new-asthma-study-findings/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 77: https://www.23andme.org/blog/23andme-research/new-eczema-findings-published/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 78: https://www.23andme.org/blog/23andme-research/new-findings-on-female-infertility/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 79: https://www.23andme.org/blog/23andme-research/new-findings-on-female-infertility/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 80: https://www.23andme.org/blog/23andme-research/new-genetic-associations-for-rosacea-found/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 81: https://www.23andme.org/blog/23andme-research/new-genetic-associations-for-rosacea-found/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 82: https://www.23andme.org/blog/23andme-research/new-genetic-associations-found-restless-legs-syndrome/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 83: https://www.23andme.org/blog/23andme-research/new-genetic-associations-found-restless-legs-syndrome/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 84: https://www.23andme.org/blog/23andme-research/new-genetic-associations-parkinsons-disease-identified/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 85: https://www.23andme.org/blog/23andme-research/new-genetic-associations-parkinsons-disease-identified/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 86: https://www.23andme.org/blog/23andme-research/new-genetic-findings-for-rare-blood-cancers/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 87: https://www.23andme.org/blog/23andme-research/new-genetic-findings-for-rare-blood-cancers/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 88: https://www.23andme.org/blog/23andme-research/new-genetic-research-on-nearsightedness/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 89: https://www.23andme.org/blog/23andme-research/new-genetic-research-on-nearsightedness/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 90: https://www.23andme.org/blog/23andme-research/new-genetic-variants-found-influence-psoriasis-risk/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 91: https://www.23andme.org/blog/23andme-research/new-genetic-variants-found-influence-psoriasis-risk/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 92: https://www.23andme.org/blog/23andme-research/new-parkinsons-disease-research-may-offer-promise-for-early-detection/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 93: https://www.23andme.org/blog/23andme-research/new-parkinsons-findings-published/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 94: https://www.23andme.org/blog/23andme-research/new-parkinsons-findings-published/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 95: https://www.23andme.org/blog/23andme-research/new-research-identifies-hundred-immune-related-genes-associated-asthma-allergies/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 96: https://www.23andme.org/blog/23andme-research/new-research-identifies-hundred-immune-related-genes-associated-asthma-allergies/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 97: https://www.23andme.org/blog/23andme-research/new-research-on-menstrual-cramps/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 98: https://www.23andme.org/blog/23andme-research/new-research-on-risks-for-older-moms/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 99: https://www.23andme.org/blog/23andme-research/new-research-on-risks-for-older-moms/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 100: https://www.23andme.org/blog/23andme-research/new-research-shows-shared-genetic-link-between-alcohol-dependence-and-psychiatric-disorders/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 101: https://www.23andme.org/blog/23andme-research/new-research-shows-shared-genetic-link-between-alcohol-dependence-and-psychiatric-disorders/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 102: https://www.23andme.org/blog/23andme-research/new-study-finds-genetic-associations-for-neuroticism/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 103: https://www.23andme.org/blog/23andme-research/new-study-finds-genetic-associations-for-neuroticism/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 104: https://www.23andme.org/blog/23andme-research/parkinsons-discoveries/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 105: https://www.23andme.org/blog/23andme-research/research-identifies-genetic-links-between-personality-traits-and-psychological-disorders/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 106: https://www.23andme.org/blog/23andme-research/research-identifies-genetic-links-between-personality-traits-and-psychological-disorders/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 107: https://www.23andme.org/blog/23andme-research/researchers-find-genetic-associations-for-morning-sickness/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 108: https://www.23andme.org/blog/23andme-research/researchers-find-genetic-associations-for-morning-sickness/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 109: https://www.23andme.org/blog/23andme-research/researchers-studying-personality-traits-improve-method-identifying-genetic-associations/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 110: https://www.23andme.org/blog/23andme-research/researchers-studying-personality-traits-improve-method-identifying-genetic-associations/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 111: https://www.23andme.org/blog/23andme-research/snpwatch/back-to-school-the-genetics-of-learning-from-your-mistakes/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 112: https://www.23andme.org/blog/23andme-research/snpwatch/genetics-and-a-rare-bone-cancer/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 113: https://www.23andme.org/blog/23andme-research/snpwatch/genetics-and-a-rare-bone-cancer/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 114: https://www.23andme.org/blog/23andme-research/study-finds-genetic-links-vulnerability-common-infectious-diseases/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 115: https://www.23andme.org/blog/23andme-research/study-finds-new-genetic-links-melanoma/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 116: https://www.23andme.org/blog/23andme-research/study-finds-new-genetic-links-melanoma/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 117: https://www.23andme.org/blog/23andme-research/the-african-genetics-project/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 118: https://www.23andme.org/blog/23andme-research/the-genetics-of-cilantro-taste-preference/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 119: https://www.23andme.org/blog/23andme-research/the-genetics-of-cilantro-taste-preference/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 120: https://www.23andme.org/blog/23andme-research/third-publication-efficient-replication-plosone/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 121: https://www.23andme.org/blog/23andme-research/third-publication-efficient-replication-plosone/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 122: https://www.23andme.org/blog/23andme-research/trust-the-science-by-supporting-trans-health-care/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 123: https://www.23andme.org/blog/23andme-research/waiting-on-baby/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 124: https://www.23andme.org/blog/23andme-research/waiting-on-baby/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 125: https://www.23andme.org/blog/ancestry-reports/haplogroups-explained/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 126: https://www.23andme.org/blog/ancestry-resports/haplogroups-explained/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 127: https://www.23andme.org/blog/ancestry/dna-usa-2/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 128: https://www.23andme.org/blog/ancestry/haplogroups-explained/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 129: https://www.23andme.org/blog/ancestry/how-many-relatives-do-you-have/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 130: https://www.23andme.org/blog/ancestry/how-many-relatives-do-you-have/embed/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 131: https://www.23andme.org/blog/ancestry/more-fun-with-neanderthals/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 132: https://www.23andme.org/blog/ancestry/the-end-of-a-dynasty-how-inbreeding-doomed-the-house-of-habsburg/
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 133: https://www.23andme.org/blog/articles/2021-science-stories
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 134: https://www.23andme.org/blog/articles/2022-interns
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 135: https://www.23andme.org/blog/articles/23andme-asks-dna
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 136: https://www.23andme.org/blog/articles/23andme-at-ashg
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 137: https://www.23andme.org/blog/articles/23andmoo
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 138: https://www.23andme.org/blog/articles/a-gift-of-knowing
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 139: https://www.23andme.org/blog/articles/a-health-action-plan-for-you
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 140: https://www.23andme.org/blog/articles/a-major-leap-forward-in-understanding-the-genetics-of-ocd
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 141: https://www.23andme.org/blog/articles/a-mother-and-daughters-fight-against-cancer
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 142: https://www.23andme.org/blog/articles/a-new-model-for-discerning-parkinsons
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 143: https://www.23andme.org/blog/articles/a-new-report-on-bipolar-disorder
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 144: https://www.23andme.org/blog/articles/aatd-study
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 145: https://www.23andme.org/blog/articles/abraham-palmer-ucsd
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 146: https://www.23andme.org/blog/articles/action-for-health-brca
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 147: https://www.23andme.org/blog/articles/ali-and-parkinsons
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 148: https://www.23andme.org/blog/articles/an-unexpected-link-between-genetic-cancer-risk-scores-and-survival
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 149: https://www.23andme.org/blog/articles/are-you-related-to-otzi-the-iceman
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 150: https://www.23andme.org/blog/articles/before-you-are-pregnant
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 151: https://www.23andme.org/blog/articles/behind-the-scenes-of-the-largest-dataset-of-parkinsons-patient-reported-outcomes
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 152: https://www.23andme.org/blog/articles/blog-redesign
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 153: https://www.23andme.org/blog/articles/brca1
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 154: https://www.23andme.org/blog/articles/brca1-brca2
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 155: https://www.23andme.org/blog/articles/couples-shape-each-others-sleep
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 156: https://www.23andme.org/blog/articles/customer-learns-her-genetics-impacts-how-she-processes-statins
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 157: https://www.23andme.org/blog/articles/does-knowing-you-have-a-genetic-risk-for-depression-impact-your-mental-health
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 158: https://www.23andme.org/blog/articles/for-older-dads
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 159: https://www.23andme.org/blog/articles/fsa-hsa
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 160: https://www.23andme.org/blog/articles/genetic-study-of-nicotine-and-alcohol-use-offers-insight-into-addiction
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 161: https://www.23andme.org/blog/articles/genetic-variants-protective-against-alcoholism-may-impact-other-health-outcomes
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 162: https://www.23andme.org/blog/articles/genetics-of-insomnia-more-similar-to-psychiatric-conditions-than-to-other-sleep-traits
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 163: https://www.23andme.org/blog/articles/ipf
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 164: https://www.23andme.org/blog/articles/largest-ever-family-study-of-migraines-provides-new-insight-into-the-disease
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 165: https://www.23andme.org/blog/articles/massive-study-on-the-genetics-of-educational-attainment
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 166: https://www.23andme.org/blog/articles/menopause-isnt-just-for-later-what-you-should-know-now
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
-- new unique runtime parameters on this route (0):
-  - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
-
-### route 167: https://www.23andme.org/blog/articles/new-historical-matches-and-genetic-groups-could-connect-you-to-the-ancient-maya-civilization
-
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 168: https://www.23andme.org/blog/articles/new-historical-matches-could-connect-you-to-cheddar-man-and-britains-earliest-farmers
+### route 11: https://www.23andme.org/ancestry/haplogroup/l1-maternal/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 169: https://www.23andme.org/blog/articles/new-historical-matches-could-connect-you-to-late-antique-period-dalmatia
+### route 12: https://www.23andme.org/ancestry/haplogroup/browse/maternal-haplogroup/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 170: https://www.23andme.org/blog/articles/new-research-shows-shared-genetic-link-between-alcohol-dependence-and-psychiatric-disorders
+### route 14: https://www.23andme.org/education/a-fresh-take-on-genetics-for-freshmen/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 171: https://www.23andme.org/blog/articles/opportunity-to-study-pregnant-women-in-large-national-study-must-not-be-missed-experts-say
+### route 15: https://www.23andme.org/education/community/alison-chubb/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 172: https://www.23andme.org/blog/articles/page/111/
+### route 16: https://www.23andme.org/education/community/samantha-esselmann/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 173: https://www.23andme.org/blog/articles/research-identifies-genetic-links-between-personality-traits-and-psychological-disorders
+### route 17: https://www.23andme.org/education/dna-download/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 174: https://www.23andme.org/blog/articles/researchers-studying-personality-traits-improve-method-identifying-genetic-associations
+### route 18: https://www.23andme.org/education/educators/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 175: https://www.23andme.org/blog/articles/snpwatch-genomewide-study-supports-blood-type-as-a-risk-factor-for-pancreatic-cancer
+### route 19: https://www.23andme.org/education/forgot-password/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 176: https://www.23andme.org/blog/articles/snpwatch-study-identifies-genetic-variant-associated-with-risk-for-essential-tremor
+### route 20: https://www.23andme.org/education/order/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 177: https://www.23andme.org/blog/articles/the-natural-history-of-a-genetic-variant-associated-with-parkinsons-disease
+### route 21: https://support.23andme.org/hc/en-150/articles/42958110758039
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1654,7 +383,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 178: https://www.23andme.org/blog/articles/tipping-scales-participants-make-healthy-dietary-changes-response-direct-consumer-genetic-test-results
+### route 22: https://support.23andme.org/hc/en-001/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1663,7 +392,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 179: https://www.23andme.org/blog/author/23andme/
+### route 23: https://support.23andme.org/hc/en-001/articles/42963215411607
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1672,7 +401,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 180: https://www.23andme.org/blog/author/lindaa/
+### route 24: https://support.23andme.org/hc/en-001/articles/42966083069975
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1681,7 +410,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 181: https://www.23andme.org/blog/author/shwu/
+### route 25: https://support.23andme.org/hc/en-001/sections/42944170870167
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1690,7 +419,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 182: https://www.23andme.org/blog/category/23andme-research/for-scientists
+### route 26: https://investors.23andme.com/confirmation/contact-us
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1699,7 +428,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 183: https://www.23andme.org/blog/category/23andme-research/snpwatch
+### route 27: https://investors.23andme.com/corporate-governance/board-of-directors
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1708,7 +437,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 184: https://www.23andme.org/blog/category/news
+### route 28: https://investors.23andme.com/corporate-governance/leadership
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1717,7 +446,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 185: https://www.23andme.org/blog/category/news/announcements
+### route 29: https://investors.23andme.com/email-alerts/confirm
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1726,7 +455,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 186: https://www.23andme.org/blog/category/news/inside-23andme
+### route 30: https://investors.23andme.com/investor-relations
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1735,7 +464,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 187: https://www.23andme.org/blog/education/a-study-on-physicians-knowledge-of-consumer-genetic-testing/
+### route 31: https://investors.23andme.com/news-events/press-releases
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1744,7 +473,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 188: https://www.23andme.org/blog/education/a-study-on-physicians-knowledge-of-consumer-genetic-testing/embed/
+### route 32: https://investors.23andme.com/news-releases/news-release-details/23andme-agrees-acquire-lemonaid-health
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1753,7 +482,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 189: https://www.23andme.org/blog/health-traits/chronic-kidney-disease-report/
+### route 33: https://investors.23andme.com/node/5806
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1762,7 +491,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 190: https://www.23andme.org/blog/health-traits/consumer-empowerment/
+### route 34: https://investors.23andme.com/node/8601/html
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1771,7 +500,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 191: https://www.23andme.org/blog/health-traits/fighting-cancer-together/
+### route 35: https://investors.23andme.com/search
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1780,7 +509,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 192: https://www.23andme.org/blog/health-traits/fighting-cancer-together/embed/
+### route 36: https://investors.23andme.com/unsubscribe
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -1789,403 +518,403 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 193: https://www.23andme.org/blog/health-traits/health-conditions/
+### route 37: https://www.23andme.org/media-center/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 194: https://www.23andme.org/blog/health-traits/how-23andme-predicted-my-likelihood-of-developing-the-disease-of-kings/
+### route 38: https://www.23andme.org/media-center/leadership/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 195: https://www.23andme.org/blog/health-traits/major-milestone-consumer-health-empowerment/
+### route 39: https://www.23andme.org/media-center/assets/timeline/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 196: https://www.23andme.org/blog/health-traits/no-hype-over-hypothyroidism/
+### route 40: https://www.23andme.org/media-center/board-of-directors/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 197: https://www.23andme.org/blog/health-traits/no-hype-over-hypothyroidism/embed/
+### route 41: https://www.23andme.org/media-center/check/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 198: https://www.23andme.org/blog/health-traits/our-take-on-the-mthfr-gene/
+### route 42: https://www.23andme.org/media-center/company-2/investors/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 199: https://www.23andme.org/blog/health-traits/the-bad-news-on-good-news/
+### route 43: https://www.23andme.org/media-center/company/about-us/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 200: https://www.23andme.org/blog/health-traits/the-bad-news-on-good-news/embed/
+### route 44: https://www.23andme.org/media-center/company/board-of-directors/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 201: https://www.23andme.org/blog/health-traits/type-2-diabetes/
+### route 45: https://www.23andme.org/media-center/company/board-of-directors/embed/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 202: https://www.23andme.org/blog/health-traits/your-digital-health-coach-is-here/
+### route 46: https://www.23andme.org/media-center/company/leadership/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 203: https://www.23andme.org/blog/health-traits/your-digital-health-coach-is-here/embed/
+### route 47: https://www.23andme.org/media-center/company/leadership/embed/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 204: https://www.23andme.org/blog/news/a-new-approach-to-research-the-23andme-parkinsons-disease-initiative/embed/
+### route 48: https://www.23andme.org/media-center/investors/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 205: https://www.23andme.org/blog/news/announcements/23andme-scientists-improving-diversity-in-genetic-research/
+### route 49: https://www.23andme.org/media-center/kit-request/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 206: https://www.23andme.org/blog/news/announcements/23andme-scientists-improving-diversity-in-genetic-research/embed/
+### route 50: https://www.23andme.org/media-center/media-coverage/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 207: https://www.23andme.org/blog/news/announcements/how-many-relatives-do-you-have/
+### route 51: https://www.23andme.org/media-center/newsroom/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 208: https://www.23andme.org/blog/news/announcements/pdgene-enters-the-scene-for-parkinsons-research/
+### route 52: https://www.23andme.org/media-center/press-releases/23andme-1million/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 209: https://www.23andme.org/blog/news/announcements/pdgene-enters-the-scene-for-parkinsons-research/embed/
+### route 53: https://www.23andme.org/media-center/press-releases/23andme-achieves-iso-iec-270012013-certification/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 210: https://www.23andme.org/blog/news/announcements/plos-genetics-parkinsons-discoveries/
+### route 54: https://www.23andme.org/media-center/press-releases/23andme-genentech-pd/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 211: https://www.23andme.org/blog/news/announcements/plos-genetics-parkinsons-discoveries/embed/
+### route 55: https://www.23andme.org/media-center/press-releases/23andme-signs-a-strategic-agreement-with-almirall/embed/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 212: https://www.23andme.org/blog/news/ceo-action-for-diversity-inclusion/
+### route 56: https://www.23andme.org/media-center/press-releases/allergies_2013/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 213: https://www.23andme.org/blog/news/collaboration-with-gsk/
+### route 57: https://www.23andme.org/media-center/press-releases/angela_wonson/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 214: https://www.23andme.org/blog/news/fda-update/
+### route 58: https://www.23andme.org/media-center/press-releases/asthma_with_hay_fever/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 215: https://www.23andme.org/blog/news/hope-healthcare-and-black-lives/
+### route 59: https://www.23andme.org/media-center/press-releases/dna_day_2013/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 216: https://www.23andme.org/blog/news/inside-23andme/accessibility-and-me/
+### route 60: https://www.23andme.org/media-center/press-releases/fda-letter-2013/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 217: https://www.23andme.org/blog/news/inside-23andme/talking-about-sarcoma-with-george-demetri/
+### route 61: https://www.23andme.org/media-center/press-releases/kate-black-appointment/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 218: https://www.23andme.org/blog/news/inside-23andme/talking-about-sarcoma-with-george-demetri/embed/
+### route 62: https://www.23andme.org/media-center/press-releases/morning-dna/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 219: https://www.23andme.org/blog/news/melinda-king/
+### route 63: https://www.23andme.org/media-center/press-releases/myopia/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 220: https://www.23andme.org/blog/news/new-findings-for-asthma-and-hay-fever/
+### route 64: https://www.23andme.org/media-center/press-releases/page/2/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 221: https://www.23andme.org/blog/news/new-findings-for-asthma-and-hay-fever/embed/
+### route 65: https://www.23andme.org/media-center/press-releases/recombination-study/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 222: https://www.23andme.org/blog/news/one-million-strong/
+### route 66: https://www.23andme.org/media-center/press-releases/stretch_marks_2013/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 223: https://www.23andme.org/blog/news/our-stance-on-protecting-customers-data/
+### route 67: https://www.23andme.org/media-center/press-releases/study-shows-consumers-have-few-negative-reactions-to-the-results-of-genetic-testing-for-cancer-mutations/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 224: https://www.23andme.org/blog/news/our-stance-on-protecting-customers-data/embed/
+### route 68: https://www.23andme.org/media-center/press-releases/udacity/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 225: https://www.23andme.org/blog/news/researchers-unzip-their-genomes-for-the-public-good/
+### route 69: https://www.23andme.org/media-center/research/embed/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 226: https://www.23andme.org/blog/news/single-gene-responsible-for-stubby-legs-in-dogs/
+### route 70: https://www.23andme.org/media-center/speaker-request/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 227: https://www.23andme.org/blog/news/statement-on-fda-letter/
+### route 71: https://www.23andme.org/media-center/therapeutics/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 228: https://www.23andme.org/blog/news/update-on-the-regulatory-review-process-with-the-fda/
+### route 72: https://www.23andme.org/media-center/therapeutics/team/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 229: https://www.23andme.org/blog/preview
+### route 73: https://www.23andme.org/media-center/therapeutics/team/embed/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 230: https://www.23andme.org/blog/tag
+### route 74: https://www.23andme.org/media-center/videos-and-images/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 45
+- runtime live/active parameters found: 45
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 45
+- canary-tested parameters: 45
 
-### route 231: https://www.23andme.org/blog/tag/23andme-education-program
+### route 75: https://www.23andme.org/clinicians/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 232: https://www.23andme.org/blog/tag/23andme-internal
+### route 76: https://www.23andme.org/clinicians/resources/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 233: https://www.23andme.org/blog/tag/aatd
+### route 77: https://www.23andme.org/clinicians/understand-results/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 234: https://www.23andme.org/blog/tag/abraham-palmer
+### route 78: https://www.23andme.org/clinicians/wp-content/plugins/gravityforms/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 235: https://www.23andme.org/blog/tag/addiction
+### route 79: https://www.23andme.org/clinicians/wp-content/plugins/gravityforms/images/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 236: https://www.23andme.org/blog/tag/adoption
+### route 80: https://www.23andme.org/clinicians/wp-content/plugins/popup-maker/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 237: https://www.23andme.org/blog/tag/adverse-drug-reaction
+### route 81: https://merch.23andme.com/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2194,7 +923,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 238: https://www.23andme.org/blog/tag/after-the-click
+### route 82: https://merch.23andme.com/67196911836/digital_wallets/dialog
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2203,7 +932,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 239: https://www.23andme.org/blog/tag/age-related-macular-degeneration
+### route 83: https://merch.23andme.com/cart
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2212,7 +941,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 240: https://www.23andme.org/blog/tag/alcohol
+### route 84: https://merch.23andme.com/search
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2221,7 +950,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 241: https://www.23andme.org/blog/tag/alcohol-dependence
+### route 85: https://merch.23andme.com/shop.dev
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2230,7 +959,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 242: https://www.23andme.org/blog/tag/alcoholism
+### route 86: https://refer.23andme.com/micro/micrositegb20
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2239,7 +968,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 243: https://www.23andme.org/blog/tag/ancestry-composition
+### route 87: https://refer.23andme.com/organic-uk
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2248,7 +977,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 244: https://www.23andme.org/blog/tag/ancient-dna
+### route 88: https://refer.23andme.com/organic
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2257,7 +986,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 245: https://www.23andme.org/blog/tag/anne-wojcicki
+### route 89: https://refer.23andme.com/pub_footer_us
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2266,7 +995,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 246: https://www.23andme.org/blog/tag/api
+### route 90: https://refer.23andme.com/s/jackievore
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2275,7 +1004,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 247: https://www.23andme.org/blog/tag/asthma
+### route 91: https://refer.23andme.com/terms-and-conditions/53ce656f5e29cc6df9000002
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2284,79 +1013,79 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 248: https://www.23andme.org/blog/tag/atopic-dermatitis
+### route 92: https://www.23andme.org/research/collaborate/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 249: https://www.23andme.org/blog/tag/birth-father
+### route 93: https://www.23andme.org/research/covid19/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 250: https://www.23andme.org/blog/tag/black-history-month
+### route 94: https://www.23andme.org/research/dataset-access/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 251: https://www.23andme.org/blog/tag/blood
+### route 95: https://www.23andme.org/research/genotyping-services-research/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 252: https://www.23andme.org/blog/tag/deep-brain-stimulation
+### route 96: https://www.23andme.org/research/populations-collaborations/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 253: https://www.23andme.org/blog/tag/genetic-health-risk-report
+### route 97: https://www.23andme.org/research/portalaccess/thank-you/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 254: https://www.23andme.org/blog/tag/genome-wide-association-study
+### route 99: https://www.23andme.org/research/research-innovation-collaborations/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 255: https://www.23andme.org/blog/tag/global-genetics-project
+### route 100: https://www.23andme.org/research/research/
 
-- runtime live/active parameters tested: 7
-- runtime live/active parameters found: 7
+- runtime live/active parameters tested: 46
+- runtime live/active parameters found: 46
 - new unique runtime parameters on this route (0):
   - none
-- already reported on earlier routes: 7
-- canary-tested parameters: 7
+- already reported on earlier routes: 46
+- canary-tested parameters: 46
 
-### route 256: https://www.23andme.org/blog/tag/michael-j-fox-foundation
+### route 101: https://store.23andme.org/en-ca/cart/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2365,7 +1094,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 257: https://www.23andme.org/blog/tag/myeloproliferative-neoplasm
+### route 102: https://store.23andme.org/en-ca/order_refund_form/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2374,7 +1103,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 258: https://www.23andme.org/blog/tag/privacy/page/2/
+### route 103: https://store.23andme.org/en-int/cart/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2383,7 +1112,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 259: https://www.23andme.org/blog/tag/psychiatric-genomics-consortium
+### route 104: https://store.23andme.org/en-int/order_refund_form/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2392,7 +1121,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 260: https://www.23andme.org/blog/tag/qimr-berghofer-medical-research-institute
+### route 106: https://you.23andme.com/ancestry/indigenous-american-faqs/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2401,7 +1130,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 261: https://www.23andme.org/blog/tag/social-science-genetic-association-consortium
+### route 107: https://you.23andme.com/covid19-study/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2410,7 +1139,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 262: https://www.23andme.org/blog/wp-content/plugins/gravityforms/
+### route 108: https://you.23andme.com/logout/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2419,7 +1148,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 263: https://support.23andme.org/hc/en-ca/
+### route 109: https://you.23andme.com/public/predict-my-ancestry/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2428,7 +1157,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 264: https://support.23andme.org/hc/en-ca/articles/42965917669399
+### route 110: https://you.23andme.com/public/unexpected-relationships
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7
@@ -2437,7 +1166,7 @@ generated: 2026-12-29T21:53:35.267Z
 - already reported on earlier routes: 7
 - canary-tested parameters: 7
 
-### route 265: https://support.23andme.org/hc/en-ca/sections/42944170870167
+### route 111: https://you.23andme.com/published/reports/0e69154de6904f98/
 
 - runtime live/active parameters tested: 7
 - runtime live/active parameters found: 7

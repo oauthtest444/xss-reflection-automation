@@ -1,0 +1,7 @@
+http://3cx.net:80/
+http://3cx.net:80/EndUser/default.asp
+http://3cx.net:80/Scripts/sendpw.asp
+https://status.3cx.net/cdn-cgi/l/email-protection
+https://wmr-cdn.3cx.net/client/20.0.1.36130/
+https://wmr-cdn.3cx.net/static/3CXWMPrivacyPolicy.html
+https://wmr.3cx.net/webmeeting

@@ -1,0 +1,1272 @@
+{
+  "http://mail.3cx.net:80/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "http://us103-sao.3cx.net/ar_poc_ZXJkeGM9V6NT6bzc.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "http://weblate.corp.3cx.net/ar_poc_I4032lQBfLBftfvk.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://192-168-1-250.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-crowntoursmaldives-com.3cx.net/join/nina": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-crowntoursmaldives-com.3cx.net/webrtc/join/nina": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-ghingo-2.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-ghingo-2.3cx.net/join/support": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-hibit-de.3cx.net/join/videochat": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-hochrheinnet-de.3cx.net/webrtc/join/francescolucia": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-ktmedia-si.3cx.net/join/support080": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-plantec-us.3cx.net/join/bestfridaycmp": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-plantec-us.3cx.net/join/bestfridaysp": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-plantec-us.3cx.net/webrtc/join/Marketing": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-plantec-us.3cx.net/webrtc/join/Suporte": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cx-romeocomp-com.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxcooperfidi-myit.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxcrewmp.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxdestiny.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxdiakonie.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxdiakonie.3cx.net/webrtc/join/splaudertischerl": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxitmaxpro.3cx.net/webrtc/join/dm": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxjed.3cx.net/webrtc/join/salg": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxpbx-inta-es.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxtbcs-it.3cx.net/webrtc/join/vertrieb": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxvm-nl.3cx.net/join/erwinvanwester559870": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://3cxvm-nl.3cx.net/webrtc/join/erwinvanwester559870": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://4siteit.3cx.net/webrtc/join/support": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://abtelecomunicacoes-us.3cx.net/webrtc/join/beethovensantos": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://abtelecomunicacoes-us.3cx.net/webrtc/join/comercial": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://acheterduneuf-fr.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://acheterduneuf-fr.3cx.net/open/5764fbb5169db636b32a90a8527659c27cef3d6c": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://adlernet-de.3cx.net/webrtc/join/web": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://advancesc-br.3cx.net/webrtc/join/Suporte": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://ait-telecom-myfr.3cx.net/join/contact": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://alphapeople-agency.3cx.net/join/mohammedazzeh": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://appturemarket-us.3cx.net/join/danielelliott": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://appturemarket-us.3cx.net/join/onlineguru": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://b4cs1-co.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://bachert-eu.3cx.net/join/5hOfziAcVcCvT9MgiONoDz3c": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://bandel3cx.3cx.net/open/062044d1d0ecd767079333a0727f255587454481": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://bartel-edv-myde.3cx.net/join/ronaldbartel": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://bbvechta-de.3cx.net/join/konferenz": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://bbvechta-de.3cx.net/join/konferenz1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://bebec-myde.3cx.net/join/besprechung1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://berg.3cx.net/join/english": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://berg.3cx.net/webrtc/join/english": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://big-bang-myde.3cx.net/join/its": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://big-bang-myde.3cx.net/join/queue": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://big-bang.3cx.net/webrtc/join/Rami": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://big-bang.3cx.net/webrtc/join/ghayath": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://big-bang.3cx.net/webrtc/join/samerasseh": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://bigbangits-ae.3cx.net/webrtc/join/support": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://bigdeal-befree-it-tn.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://biztechsip-eu.3cx.net/webrtc/join/100": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://bondiukuleles-us-wi.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://bretbremens-openreso-myfr.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://call-psa-asn-au.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://caraibesproinfo-3cx-eu.3cx.net/join/laurentvoudon": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cashin-myca.3cx.net/join/stevecashin": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cbhg-au.3cx.net/webrtc/open/0f94fa6154103cb7b7ca116a2cf2b7b0626bc3b2": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cc-biukop-com-au.3cx.net/join/hitxy": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cc-biukop-com-au.3cx.net/webrtc/join/hitxy": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://ccl-uk.3cx.net/webrtc/join/support": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cgm.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cgm.3cx.net/webrtc/open/0fe565423e7df669ad671fdeeaea64a0271bbcb9": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://christian-dk.3cx.net/webrtc/open/1580a0a204c293b858a3463b9ad2732def2ac764": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cilap-eapnitalia-myit.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cityofvictor-us.3cx.net/open/45338aa77e58c4fdd3db3de32d301f500095984a": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cldnt-myus.3cx.net/join/cloudnett": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cloud-twopointspro-com.3cx.net/join/eryadestek": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cloud-twopointspro-com.3cx.net/open/7001e3be4fbb2539d07727c6cec94f741689c86a": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cmit-hl-myde.3cx.net/join/cmit": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://coinmaster-gr.3cx.net/join/christopher": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://coinmaster-gr.3cx.net/webrtc/join/christopher": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://countrywifi-ca.3cx.net/join/prarc": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://countrywifi-ca.3cx.net/open/95c8afc305c019863bf5a8d5d94796e155e690ca": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://crm-pbx-dpmptsp-jabarprov-go-id.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://crm-pbx-dpmptsp-jabarprov-go-id.3cx.net/join/asricallcenter1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://crm-pbx-dpmptsp-jabarprov-go-id.3cx.net/webrtc/join/asricallcenter1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://csa-myde.3cx.net/join/horstsass": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://csa-myde.3cx.net/webrtc/join/ralfabhau": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cteck-it.3cx.net/webrtc/join/cteck": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cupcake-fi.3cx.net/join/cupcakelabs": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cupcake-fi.3cx.net/join/mediranger": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cvoip-myca.3cx.net/join/steve": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://cx-fon-ms.3cx.net/webrtc/join/raum4": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://dataone.3cx.net/webrtc/join/3zBwTqOfgvzbKBpj32dZYJcG": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://datotec-de.3cx.net/webrtc/join/10": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://deictman-on3cx-com.3cx.net/open/32f37521a773f2f5ef51a785c9fea49769ae685c": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://demo.3cx.net/join/demo": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://demo.3cx.net/join/vgXFMlIptEE4wsZrzSU5T4KQ": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://dhchd-us.3cx.net/join/acox": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://dhchd-us.3cx.net/join/drhobdy": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://dhchd-us.3cx.net/join/drturner": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://digitispbx-mybe.3cx.net/join/davidbertrand": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://diling-eu.3cx.net/webrtc/join/rado": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://domain.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://dvelop-us.3cx.net/webrtc/open/7ba595e8ff95c34fe581facf8b18ccf92a189615": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://dxbpbx.3cx.net/join/mounafersi": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://dxbpbx.3cx.net/webrtc/join/amara": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://dxbpbx.3cx.net/webrtc/open/deaf25c29fc900ef9d79c4e0fd27b8b64aab90bb": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://edt.3cx.net/webrtc/join/supp": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://eseaws-fi.3cx.net/join/webchat": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://eseaws-fi.3cx.net/webrtc/join/webchat": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://ffa-voip-myfr.3cx.net/join/yxuNhF32jyMjCZBjBAzNSUme": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://gatuntechnologies-myus.3cx.net/webrtc/join/robertmoore": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://genesis-plus-myca.3cx.net/webrtc/join/aferland": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://gmt-us-wy.3cx.net/join/sales": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://gpsega-us-tx.3cx.net/webrtc/join/rafael": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://greypbx1-us-fl.3cx.net/join/jasonhutchinson": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://gsdit-uk.3cx.net/join/laurieguthrie": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://gsitelecomz-asia.3cx.net/webrtc/join/Support": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://gwentllc-south-us.3cx.net/webrtc/join/gizmowexler": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://gwp-de.3cx.net/join/juliusnickl": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://hc-myit.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://hkmgermany-myde.3cx.net/join/besprechung": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://hochlaenderwild-eu.3cx.net/join/ulrichberger": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://hosteduc-telco-convergia-net.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://hostprofis-3cx-hostprofis-at.3cx.net/join/support": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://hostprofis-3cx-hostprofis-at.3cx.net/webrtc/html/login_privacy.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://hostprofis-3cx-hostprofis-at.3cx.net/webrtc/html/view.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://hostprofis-3cx-hostprofis-at.3cx.net/webrtc/join/support": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://hsm-edv-3cx-hostprofis-at.3cx.net/join/webmeeting469493": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://huisartsenpraktijkdegaarde-mynl.3cx.net/join/videodokterdekkers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://huisartsenpraktijkdegaarde-mynl.3cx.net/join/videodoktervanzeist": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://huisartsenpraktijkdegaarde-mynl.3cx.net/join/videopohggz": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://intelimi-pl.3cx.net/join/arturzaluska": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://intelimi-pl.3cx.net/join/krzysztofmiller": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://intelimi-pl.3cx.net/join/webmeeting242653": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://iscomcloud3cxde-myde.3cx.net/join/iscomconsulting": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://kcad-bay.3cx.net/webrtc/open/6467a0c9df47f795e38a24a76af2acea05884807": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://kiwivoip-nz.3cx.net/join/support": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://kiwivoip-nz.3cx.net/webrtc/join/support": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://kl-1-pbx-ber.3cx.net/join/kurtlangheinrich": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://langmeier-software-gmbh-ch.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://langmeier-software-gmbh-ch.3cx.net/join/crm": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://laprovidence-nice-myfr.3cx.net/webrtc/open/030dd5df2277bbb26ced49c45948dd41942d09f5": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://lcpt-us.3cx.net/webrtc/join/pinheiro": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://lde92-3cx-teleryscommunication-fr.3cx.net/open/455bfabbe17d485b293260870b5062025b10f9ad": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://legal-pbx-br.3cx.net/webrtc/join/legaloffice": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://maininformatica-es.3cx.net/join/jesussoliva": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://maininformatica-es.3cx.net/webrtc/join/jesussoliva": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://matrixtrucksinc.3cx.net/webrtc/join/vlado": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://mbdev-uk.3cx.net/join/sales": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://mdekoning-nl.3cx.net/join/yuravanwinden/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://mdekoning-nl.3cx.net/webrtc/join/yuravanwinden/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://mghnet-us.3cx.net/join/warodgers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://micromagic-it-solutions-ie.3cx.net/webrtc/join/queue1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://mmedia-myfr.3cx.net/join/supportmmedia": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://mrmedienphone-myde.3cx.net/join/renatesailergrasmann": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://myaabogados-co.3cx.net/webrtc/open/fb3ef8cf0af63fe362f5cca08945f16b645d50b8": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://myclearstrategy-us-mi.3cx.net/join/nickbliss": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://myezconnect-groupe-abi-france-com.3cx.net/join/christophebenech": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://netcontk01-at.3cx.net/open/f75c6d467389a551925d67c218ba29a9480892b9": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://netsecpbx-us.3cx.net/join/contacto": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://nps1globalreach.3cx.net/join/yiorgos": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://nps1globalreach.3cx.net/webrtc/open/ab9a781cb253a2dfd69afa43707268c4b7a19434": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://odpservizi-it.3cx.net/webrtc/open/cb748288f979b7aa27c5f95e3ac7d7b52ab8a701": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://onlinemesse-myde.3cx.net/join/praesenzstelleprigni": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://optionstelecom-myfr.3cx.net/open/2f7062642542edea93916dbb3e1c9bd13f651783": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pabxglobal-directcallsoft-com.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://parmeltec-ch.3cx.net/join/juergpargaetzi": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://payfactory-myde.3cx.net/join/dentoo": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pbx-ekon-bg.3cx.net/webrtc/join/RomaniaOffice": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pbx-jyf-co.3cx.net/join/ventas": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pbx-jyf-co.3cx.net/webrtc/join/ventas": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pbx103092-fluxcloud-eu.3cx.net/join/paul": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pbx17024-pl.3cx.net/join/livechat": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pbxatistelecom.3cx.net/webrtc/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pbxatistelecom.3cx.net/webrtc/join/jruijmgaart": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pcalivepbx.3cx.net/open/77b0d525bc84326b125e4519cdb641bfe82dd21b": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://peritiindustrialibl-myit.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://phlogger-uk.3cx.net/webrtc/join/phlogger": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://phoenixgeeksllc-us-az.3cx.net/join/tad": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pickaatinnovations.3cx.net/webrtc/join/freecall": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://plugtools-mybr.3cx.net/join/comercial": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://plugtools-mybr.3cx.net/join/robson": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://pnr-vexin-francais-myfr.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://podcast-uk.3cx.net/join/phlogger": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://px-benjaminmediaadm-com.3cx.net/open/71531219ea0aba7273ec7afd7875755c4a35a563": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://quadro24-myde.3cx.net/join/quadro24": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://rafo-clients-alt380-ca.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://rocanet-de.3cx.net/join/base": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://room.3cx.net/room": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://schueer-myde.3cx.net/join/webmeeting": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://servi3cx.3cx.net/join/christiantremblay": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://servi3cx.3cx.net/join/matthieuskilling": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://servi3cx.3cx.net/join/patricklevesque": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://servi3cx.3cx.net/webrtc/join/christiantremblay": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://servi3cx.3cx.net/webrtc/join/matthieuskilling": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://servi3cx.3cx.net/webrtc/join/patricklevesque": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://shawamerican-us.3cx.net/join/evan": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://sima-myca.3cx.net/join/jamespelletier": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://sipadvision-digital.3cx.net/webrtc/join/cfried": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://sipadvision-digital.3cx.net/webrtc/join/ckoster": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://sipadvision-digital.3cx.net/webrtc/join/dsandberg": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://sipengland-group.3cx.net/webrtc/join/perenquote": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://sisl-20200324aa-myes.3cx.net/open/fc5ed30e1e0252e0f7336bb9ea9219d704edc3ff": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://smartbrainag-ch.3cx.net/webrtc/join/andyfrieden": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://smfirm-us-fl.3cx.net/join/davidseltzer": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://softservsistemas-mybr.3cx.net/join/suporteremoto": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://stb-kucher-de.3cx.net/join/dominikkucher": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://strefadoradztwa-pl.3cx.net/join/maciejgrabowski": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://strefadoradztwa-pl.3cx.net/join/malgorzatagrabowska": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://studio2001-eu.3cx.net/webrtc/join/studio2001iroda": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://tabcom-gmbh-de.3cx.net/webrtc/join/webmeeting639515": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://tabcomgmbh-myde.3cx.net/join/webmeeting611815": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/D/M/YYYY": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/DD/M/YYYY": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/DD/MM/YYYY": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/HHmmss.SSSS": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/M/d/yy": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/YYYY/M/D": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/YYYY/MM/DD": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/attendee.panel": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/binary/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/chat.panel": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/column.panel": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/flow.dragEvents": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/flow.drop": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/foreground-panel.borderless": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/line": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/pdfjs-dist/build/pdf": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/pdfjs-dist/build/pdf.worker": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://techbase-eu.3cx.net/webrtc/join/shape": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://tel-wolf-finanz-de.3cx.net/join/zentrale": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://telfit-myde.3cx.net/join/3cx": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://tmspbx-at.3cx.net/webrtc/join/timmschneider686283": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://touzazimut-fr-myfr.3cx.net/join/Tzz": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://uniek-mynl.3cx.net/join/uniekit": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://uniek-mynl.3cx.net/webrtc/join/uniekit": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://veleration-za.3cx.net/webrtc/join/johannhanekom": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://versicherungshaus-de.3cx.net/join/onlineberatung": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://videocsa-myde.3cx.net/webrtc/join/ralfabhau": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://vipline-ch.3cx.net/join/hansjoergbachmann": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://voipasheville-us.3cx.net/join/larryr": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://voipcertifiedit.3cx.net/webrtc/join/christianenderle": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://vpm-it.3cx.net/join/vpmnetit": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://wakkawakka-us-nv.3cx.net/join/mike": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://washingtonschoolforgirls-bvoip-net.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://waw-be.3cx.net/join/murielvandermeulen": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://webmeeting.3cx.net/extension/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://wm-cdn.3cx.net/10.5.27460/html/login_open.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://wm-cdn.3cx.net/10.5.27460/html/view.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://wm-cdn.3cx.net/10.5.28317/html/audio-meter.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://wm-cdn.3cx.net/10.5.28317/html/login_desktop.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://wm-cdn.3cx.net/10.5.28317/html/warning_device.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://wm-cdn.3cx.net/static/error/webmeeting-troubleshoot.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://xduc-xdvoip-xdsys-net.3cx.net/join/xducsalawebmeeting": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://xxxx.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://xxxxx.3cx.net/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://younergy-ch.3cx.net/join/younergyberatung1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  },
+  "https://younergy-ch.3cx.net/webrtc/join/younergyberatung1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T03:38:04Z"
+  }
+}

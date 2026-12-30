@@ -1,0 +1,12 @@
+{
+  "http://empirical.37signals.com/field/increase/191-highrise-leads": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-29T23:39:04Z"
+  },
+  "https://beanstalk.37signals.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-29T23:39:04Z"
+  }
+}
