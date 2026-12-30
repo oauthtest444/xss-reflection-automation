@@ -1,6 +1,6 @@
 # Scan Summary
 
-Last updated: 2026-12-30T15:38:48Z
+Last updated: 2026-12-30T21:33:34Z
 
 ## Overall
 
@@ -12,20 +12,20 @@ Last updated: 2026-12-30T15:38:48Z
 
 ## Latest Run
 
-- Started: 2026-12-30T09:44:46Z
-- Finished: 2026-12-30T15:38:48Z
-- Duration: 5h 54m 1s
+- Started: 2026-12-30T15:39:22Z
+- Finished: 2026-12-30T21:33:34Z
+- Duration: 5h 54m 12s
 - Stop reason: `time_limit_reached`
 
 ## Current Domain
 
 - Domain: `8x8.com`
-- Stage: `hunter`
+- Stage: `xss`
 - Extracted URLs: 35491
 - Unique routes: 2704
 - Unique parameters: 315
-- XSS URL progress: 0/0 (0.0%)
-- Next URL number: —
+- XSS URL progress: 236/2704 (8.7%)
+- Next URL number: 237
 - Domain reflected URLs: 0
 
 ## Pending Domains (first 10)

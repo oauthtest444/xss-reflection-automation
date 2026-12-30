@@ -1475,3 +1475,5 @@ https://video.8x8.com/watch/1himJeS5fZpcSRF8oGVVFq
 https://virtualmeeting.8x8.com/webinar/register/
 https://vo-cm.8x8.com/call-queues
 https://vvm.8x8.com/VMApp/
+https://login.8x8.com/login/Edge/
+https://sso.8x8.com/signout/sba
