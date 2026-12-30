@@ -1,38 +1,35 @@
 # Scan Summary
 
-Last updated: 2026-12-30T03:48:34Z
+Last updated: 2026-12-30T09:43:21Z
 
 ## Overall
 
-- Pending domains: 1630
-- Completed domains: 12
+- Pending domains: 1627
+- Completed domains: 15
 - Domains with confirmed reflections: 1
 - Subdomains/hosts with confirmed reflections: 1
 - Reflected URLs: 1
 
 ## Latest Run
 
-- Started: 2026-12-29T21:54:29Z
-- Finished: 2026-12-30T03:48:34Z
-- Duration: 5h 54m 4s
+- Started: 2026-12-30T03:49:12Z
+- Finished: 2026-12-30T09:43:21Z
+- Duration: 5h 54m 8s
 - Stop reason: `time_limit_reached`
 
 ## Current Domain
 
-- Domain: `3lateral.com`
+- Domain: `8x8.com`
 - Stage: `hunter`
-- Extracted URLs: 75
-- Unique routes: 65
-- Unique parameters: 0
+- Extracted URLs: 35491
+- Unique routes: 2704
+- Unique parameters: 315
 - XSS URL progress: 0/0 (0.0%)
 - Next URL number: —
 - Domain reflected URLs: 0
 
 ## Pending Domains (first 10)
 
-- `3lateral.com`
-- `4njbets.com`
-- `5nine.com`
 - `8x8.com`
 - `8x8cloud.net`
 - `8x8pilot.com`
@@ -40,7 +37,10 @@ Last updated: 2026-12-30T03:48:34Z
 - `abercrombie.com`
 - `abritel.fr`
 - `acesso.io`
-- ... and 1620 more
+- `acronis.com`
+- `acronis.work`
+- `adaptive-shield.com`
+- ... and 1617 more
 
 ## Latest XSS Progress By Domain
 
@@ -54,5 +54,5 @@ Last updated: 2026-12-30T03:48:34Z
 | `37signals.com` | `done` | 149 | 149 | 0 |
 | `3cx.com` | `done` | 442 | 442 | 0 |
 | `3cx.net` | `done` | 261 | 261 | 0 |
-| `alphabet-emojifier.3cordguy.workers.dev` | `done` | 1 | 1 | 1 |
-| `oauthtest444.github.io` | `done` | 2 | 2 | 0 |
+| `3lateral.com` | `done` | 65 | 65 | 0 |
+| `4njbets.com` | `done` | 10 | 10 | 0 |

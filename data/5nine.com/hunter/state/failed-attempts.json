@@ -1,0 +1,497 @@
+{
+  "http://blog.5nine.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://blog.5nine.com/amp/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/10-hybrid-cloud-benefits-you-dont-want-to-miss": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://blog.5nine.com:80/category/education/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://blog.5nine.com:80/eight-reasons-why-hybrid-cloud-may-be-right/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://blog.5nine.com:80/hyper-v-reigned-supreme-windows-itpro-vts/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://blog.5nine.com:80/ransom-where-your-virtual-machines-avoid-ransomware-pitfalls/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/archive/index.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/archive/index.php/f-11.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/archive/index.php/f-5.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/attachment.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/calendar.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/clientscript/yui/history/assets/blank.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/faq.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/forum.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/forumdisplay.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/member.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/misc.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/printthread.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com/private.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com:80/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com:80/archive/index.php/t-3428.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://forum.5nine.com:80/newthread.php": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://info.5nine.com/datacenter": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/5nine-cloud-security-virtual-lab": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://info.5nine.com:80/contact-sales-at-5nine": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://info.5nine.com:80/datacenter/thank-you": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://info.5nine.com:80/russia-webinar-1c": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://info.5nine.com:80/simplify-management-of-nano-server-and-windows-server-2016-hyper-v/thank-you": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://info.5nine.com:80/webinar-top-tips-for-hyper-v-security": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://try.5nine.com/managing-windows-server-virtualization-u/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://try.5nine.com:80/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://try.5nine.com:80/5nine-cloud-security-trial-download-website/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://try.5nine.com:80/how-to-build-an-enterprise-grade-hyper-v-infrastructure-on-an-smb-budget/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://try.5nine.com:80/hyper-v-manager-download/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://try.5nine.com:80/microsoft-antivirus/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://try.5nine.com:80/thank-you/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://webdemo.5nine.com:44300/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: Page.navigate timeout",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://webdemo.5nine.com:80/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://wired.5nine.com:80/eng/contacts.shtml": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://wired.5nine.com:80/eng/index.shtml": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://wired.5nine.com:80/eng/investors.shtml": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://wired.5nine.com:80/eng/news.shtml": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://wired.5nine.com:80/eng/technology.shtml": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://wired.5nine.com:80/fr/contacts.shtml": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://wired.5nine.com:80/fr/index.shtml": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://wired.5nine.com:80/fr/investors.shtml": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://wired.5nine.com:80/fr/news.shtml": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://wired.5nine.com:80/fr/technology.shtml": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "http://ww.5nine.com": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/a-simple-explanation-of-azure-container-instances": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/agentless-antivirus-vs-agent-based-antivirus-choose-right-protection": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/are-you-more-or-less-secure-in-a-virtual-environment": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/author/bill-kleyman": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/author/robert-corradini": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/author/ryan-oistacher": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/author/yuri-brazhnikov": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/azure-security-center": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/azure-security-whitepaper": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/case-study-gobit-b.v": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/choosing-cloud-migration-services-partner": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/how-to-calculate-your-azure-backup-pricing": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/hybrid-cloud-strategy-and-how-to-quantify-roi": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/hyper-v-vs-vmware-vsphere-which-solution-is-right-for-you": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/improving-open-source-security-in-the-datacenter": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/kubernetes": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/linux-on-hyper-v": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/page/1": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/protect-hyper-v-infrastructure-wannacry": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/save-time-cloning-vms-hyper-v": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/sdn-vs-sd-wan": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/5nine-cloud-security-for-azure-pack": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/azure-stack": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/cloud-backup": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/hyper-v-support": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/scvmm": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/security-and-compliance": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/virtual-machine-management": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/virtual-switch": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/vmm": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/vmware": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/tag/windows-server-2019": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/the-microsoft-cloud-a-complete-picture": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/unified-hybrid-cloud-infrastructure-management-made-simple": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/what-is-azure-file-sync": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://blog.5nine.com/windows-failover-cluster": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/add-vm-servers": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/azure-subscriptions": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/cloud-manager-solution-brief": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/demo-friday-01-25": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/demo-friday-01-25/thank-you": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/demo-friday-12-7/thank-you": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/demo-series": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/monitor-tenants": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/recorded-product-demos": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/sprawl-prevention-rbac-access-control": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/videos": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/webinar-multitenant-management-and-security-best-practices-for-msps": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  },
+  "https://info.5nine.com/webinar-simplifying-hyper-v-management-for-vmware-administrators": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:59:20Z"
+  }
+}

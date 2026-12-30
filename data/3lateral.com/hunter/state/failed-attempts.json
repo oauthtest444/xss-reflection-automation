@@ -1,1 +1,42 @@
-{}
+{
+  "https://cloudfront-epicgames.3lateral.com/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:04:44Z"
+  },
+  "https://cloudfront-epicgames.3lateral.com/about-us.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:04:44Z"
+  },
+  "https://cloudfront-epicgames.3lateral.com/careers.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:04:44Z"
+  },
+  "https://cloudfront-epicgames.3lateral.com/news.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:04:44Z"
+  },
+  "https://cloudfront-epicgames.3lateral.com/news/metahuman-creator-launched.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:04:44Z"
+  },
+  "https://cloudfront-epicgames.3lateral.com/news/senuas-saga-hellblade-2.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:04:44Z"
+  },
+  "https://cloudfront-epicgames.3lateral.com/news/state-of-unreal.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:04:44Z"
+  },
+  "https://cloudfront-epicgames.3lateral.com/projects/horizon-forbidden-west.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T04:04:44Z"
+  }
+}

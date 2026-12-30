@@ -1,0 +1,3277 @@
+{
+  "http://activate.8x8.com/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com/about_us/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com/about_us/contact_us.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com/about_us/partners/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com/business_services/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com/learn/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com/residential_services/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com/sitemap.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com/support/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com/terms/privacy_policy.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/about_us/careers/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/about_us/contact_business_sales.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/about_us/partners/application.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/about_us/testimonials.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/business_services/benefits.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/business_services/installations.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/business_services/switchboard.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/business_services/virtual_attendant.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/crm/live_chat.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/equipment/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/learn/lnp.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/offers/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/offers/rebates.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/residential_services/features.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/residential_services/installations.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/store/Default.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/business_center/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/business_center/documentation.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/business_center/downloads.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/business_center/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/mobile_center/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/mobile_center/documentation.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/mobile_center/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/residential_center/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/residential_center/documentation.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/support/residential_center/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://activate.8x8.com:80/terms/money_back_guarantee.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://api-dc6.contactnow.8x8.com/campaign/login.php": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://api.contactnow.8x8.com/docs/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://api.contactnow.8x8.com/docs/agent-api.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://api.contactnow.8x8.com/docs/ajax-api.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://api.contactnow.8x8.com/docs/database-api.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://api.contactnow.8x8.com/docs/recordings-api.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://api.contactnow.8x8.com/docs/reporting-api.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2009/07/8x8-referral-program-makes-business-relationships-more-valuable/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2009/10/8x8-september-results/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2010/08/coolest-telecom-service-providers/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2010/09/easy-to-install-business-voice-service/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2010/09/tom-keating-virtual-office-pro-review/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/03/adds-android-mobile-app-for-virtual-office/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/05/eght-on-bloomberg/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/06/financial-times-interview/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/06/giving-business-voice-financial-times-interview/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/07/conversation-cloud-services/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/07/video-conferencing-cloud-based-new-virtual-room-service/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/08/tmcnet-interview-erik-linask-debbie-jo-severin/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/09/business-videoconferencing-showdown/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/09/participates-small-business-technology-tour/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/09/value-proposition-of-cloud-for-channel-partners-internet-telephony/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2011/12/changing-traditions-todays-call-centers/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2012/10/business-crossing-the-unified-communications-chasm/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2012/11/customer-service-i-cant-get-no-customer-satisfaction/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2013/05/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2013/09/voip-service-electrifies-real-estate-biz-mobility-features/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2013/10/ditching-old-pbxs-for-voip-business-phone-service/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2013/12/dont-let-bloated-business-phone-service-make-you-miss-the-next-great-wave/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2014/01/game-changer-why-enterprises-are-choosing-hosted-voip/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2014/02/call-center-software-and-the-zen-of-customer-relationship-maintenance/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2014/02/unified-communications-solutions-help-businesses-jump-the-pond/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2014/05/the-road-to-hipaa-compliant-business-voip-and-unified-communications/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2014/07/dont-want-to-be-the-comcast-guys-manager-this-technology-can-help/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2015/05/cio-straight-talk-beware-of-cloud-coupons/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2015/05/fast-talking-for-fast-trackers-and-entrepreneurs-a-primer/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2015/05/infonetics-blog/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/2015/08/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/author/ayork/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/author/bmartin/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/author/dseverin/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/author/esmith/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/author/lstapleton/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/8x8-news/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/business-tips/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/business-voip-phone-service/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/channel-partners/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/communications-analytics/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/contact-center/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/customer-success/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/disaster-preparedness/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/feature-tips/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/security-and-compliance/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/category/unified-communications/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/tag/business-phone-service/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/tag/business-voip/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/tag/cloud-communications/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/tag/contact-center-2/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/tag/unified-communications-2/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/tag/voip/page/2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com/wp-admin/admin-ajax.php": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2009/01/december-quarter-financial-results/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2009/01/wall-street-transcript-interview/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2009/02/8x8-reseller-party/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2009/03/greg-galitzine-visit-to-santa-clara-internet-telephony/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2009/05/new-ip-phones-at-office-depot/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2009/08/8x8-it-expo/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2009/08/8x8-moves-to-sunnyvale/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2010/03/ctia-video-interview/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2010/04/mercury-news-on-net-neutrality/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2011/05/one-number-wonder-call-forwarding-mobile-app/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2012/03/industry-leading-pbx-unified-communications-services-at-enterprise-connect/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2013/02/call-center-software-and-hosted-voip-phone-service-helps-businesses-weather-the-storm/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2013/03/cloud-call-centers-offer-freedom-innovation-for-businesses-with-low-cost-voip/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2013/04/hosted-voip-helps-small-business-go-big-by-going-virtual/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2013/05/business-voip-helps-businesses-control-office-expansion-costs/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2013/05/business-voip-helps-meet-growing-demand-for-high-tech-senior-housing-communities/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2013/05/manage-business-phone-service-and-instant-messaging-together/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2013/10/businesses-catch-the-voip-unified-communications-wave-all-over-the-world/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2013/11/voip-phone-service-run-two-businesses-out-of-one-office-for-less/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2014/01/are-grandma-bells-and-clunky-pbxs-blocking-small-business-economic-recovery/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2014/09/want-help-managing-rapidly-changing-it-trends-see-you-at-gartner-symposiumitxpo/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/2016/06/its-all-about-the-agent/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/author/abrimstead/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/author/ayork/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/author/bkorbe/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/author/blee/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/author/bmartin/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/author/dseverin/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/author/knussbaumer/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/author/kscottcowell/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/author/lprincipi/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/category/8x8-news/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/category/business-tips/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/category/business-voip-phone-service/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/category/disaster-preparedness/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/category/feature-tips/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/category/mobile-apps/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/category/unified-communications/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/att/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/auto-attendant/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/banking/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/business-associate-agreement/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/business-phone-service/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/business-phone-system/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/business-voip/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/call-center-software/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/call-center/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/call-forwarding/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/chat/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/cloud-call-center/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/cloud/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/compliance/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/construction/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/contact-center-2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/disaster-preparedness-2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/e-rate/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/education/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/enterprise-communications/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/enterprise-connect/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/partners/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://blog.8x8.com:80/tag/unified-communications-2/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://orders.8x8.com": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://callme.8x8.com:80/c2cServer/callMe.jsp": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://callme.8x8.com:80/status": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cloud8-test.8x8.com/234rwesdr234retgfdgsfads.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/business_services/plan_description.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/business_services/salesforce.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/business_services/virtual_office_business_solution.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/equipment/business/complete_systems.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/equipment/business/in_ada_0428.htm": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/equipment/business/ip_phone_6753i.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/equipment/business/ip_phones.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/equipment/business/phone_adapter.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/equipment/residential/dv326.aspx/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/equipment/residential/expandable_systems.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/equipment/residential/phone_adapter.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/equipment/residential/uniden_uip160p.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/equipment/residential/videophones.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/error/internal_error.htm": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/international_services/international_rates.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/international_services/mobiletalk_rates.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/learn/acronyms_defined.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/learn/area_code_availability.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/learn/e911.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/learn/number_transfer.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/learn/tools.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/learn/whats_fax_over_ip.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/learn/whats_voip.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/press_room/in_the_news.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/press_room/press_releases.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/store/shoppingcart/order_devices.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/store/shoppingcart/order_plans.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/support/business_center/getting_started.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/support/installation_instructions.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/support/residential_center/downloads.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/support/residential_center/getting_started.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/terms/business.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/terms/mobile.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://cognigen.8x8.com:80/terms/residential.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://coordinator-voa-cdr-3.an.ai.8x8.com/ali.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://crm.8x8.com:80/xmllink/MOB1/processLNPOrderStatus": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://crm.8x8.com:80/xmllink/MOB1/rtOrderCapture": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://crmweb2-l3.8x8.com:8000/psc/crmchat/CUSTOMER/CRM/c/CRM_PORTAL_COMPONENTS.P8_GUEST_CHAT.GBL": {
+    "attempts": 1,
+    "lastError": "HTTP 400: Page.navigate timeout",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://eght-1350209150-1194912846-selenium-hub-sln1-us-ashburn-1.acceptance.cloud.8x8.com:7777/logs/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://eght-1350209150-1194912846-selenium-hub-sln1-us-ashburn-1.acceptance.cloud.8x8.com:7777/logs/env_properties/config/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://eght-1350209150-1194912846-selenium-hub-sln1-us-ashburn-1.acceptance.cloud.8x8.com:7777/logs/proddef/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://es-multi-4.staging.ai.8x8.com/die0x": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/about_us/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/about_us/contact_us.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/about_us/partners/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/business_services/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/learn/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/residential_services/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/sitemap.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/business_center/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/business_center/documentation.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/business_center/downloads.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/business_center/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/mobile_center/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/mobile_center/documentation.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/mobile_center/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/residential_center/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/residential_center/documentation.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/residential_center/downloads.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/support/residential_center/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://escape.8x8.com:80/terms/privacy_policy.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://fba.8x8.com:80/8x8connect/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ftp.8x8.com:80/SAMPLE/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ftp.8x8.com:80/deafkids/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ftp.8x8.com:80/deafkids/99awards.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ftp.8x8.com:80/deafkids/article1dec99.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ftp.8x8.com:80/deafkids/article6a.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ftp.8x8.com:80/deafkids/board.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ftp.8x8.com:80/deafkids/confregapp.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ftp.8x8.com:80/deafkids/events.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ftp.8x8.com:80/deafkids/pressrelease990515.htm": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ftp.8x8.com:80/users/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://mobiletalk-eq.8x8.com/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://hobbes.sophia.8x8.com:80/~nico/webcam.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://hobbes.sophia.8x8.com:80/~yann/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://ig.8x8.com/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/8/8x8-virtual-contact-center": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/8/flex-promotion": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/8/x-series-promotion": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/about-us": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/about-us/awards": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/about-us/awards/100-patents-awarded": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/about-us/careers": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/about-us/contact-us": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/about-us/partners": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/about-us/press-room/in-the-news": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/about-us": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/about-us/careers": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/about-us/contact-us": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/about-us/partners": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/about-us/press-room/press-releases": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/blog": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/communications-solutions/equipment": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/modern-slavery-statement": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/products/contact-centre": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/products/integrations": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/products/video-conferencing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/audio-production": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/customers": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/customers/mcdonalds": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/customers/netsuite": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/customers/regus": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/customers/shimano": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/customers/tmw-systems": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/infographics": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/learn": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/learn/hints-and-tips": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/literature": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/tools/international-call-rates": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/tools/request-a-quote": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/videos": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/webinars": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/white-papers/frost-and-sullivan-2018-north-american-ucaas-and-ccaas-innovation-and-leadership-award": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/white-papers/gartner-magic-quadrant": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/resources/white-papers/tolly-group-voice-quality-report": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/roi": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/sitemap": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/terms-and-conditions": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/terms-and-conditions/cookies": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/terms-and-conditions/privacy-policy": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-services/business-phone-systems": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-services/features/hosted-pbx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-services/features/virtual-office-mobile": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems/by-business-size/enterprise": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems/by-business-size/small-business": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems/by-business-size/small-business/team-messaging": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems/by-industry/education": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems/by-industry/government": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems/by-industry/legal": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems/by-industry/manufacturing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems/by-industry/outsourcing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems/by-industry/retail": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/voip-business-phone-systems/by-industry/transportation": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/x-series/plans-and-pricing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/au/x-series/small-business/plans-and-pricing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/2009/01": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "https://legacy.www.8x8.com/blog/customer-service-predictions-for-2019-5-small-businesses-weigh-in": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/8x8-it-expo": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/8x8-moves-to-sunnyvale": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Alain-Mowad": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Amber-Swallie": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Andy-Rawll": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Becky-Roemen": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Brian-Schwartz": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Chandler-Legarreta": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Jamieson-Wright": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Kent-Yunk-%7C-8x8-Blog-Author": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Kevin-Vinh-Nguyen": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Michael-Lauren-Kisha": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Mike-Aoki": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Ron-Gill": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/Yvonne-Donaldson": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/acruz": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/bkorbe": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/blee": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/bmartin": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/kphelps/page/2": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/author/mball/page/2": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/call-center-social-media": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/call-center-work-at-home-policy": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/can-your-people-learn-better-if-they-have-more-fun": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/cio-straight-talk-when-wimpy-communications-systems-hold-you-back": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/how-partners-can-unleash-collaboration-and-revolutionize-customer-experience-cx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/how-to-start-a-work-from-home-agent-program": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/improve-contact-center-collaboration": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/its-all-about-the-agent": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/keeping-educators-connected---even-when-always-on-the-move": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/maintain-customer-satisfaction-work-from-home-agents": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/new-integration-with-google-cloud-contact-center-ai": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/office-manager-how-to-use-business-voip-to-save-money-and-boost-visits": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/page/2": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/practical-tips-for-advancing-your-career-as-a-remote-employee": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/smb-owner-wfh-tips": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/the-age-of-truly-unified-cloud-communications": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/the-hybrid-effect-in-cloud-communications": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/time-for-manufacturers-to-retool-their-communications": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/what-contact-center-metrics-actually-matter-": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/what-is-karis-law": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/why-your-voip-provider-really-does-need-to-support-your-hipaa-compliance": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/blog/work-from-home-cx-metrics": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/cafr/x-series": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center-software": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center-software/contactnow": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center-software/contactnow/features": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center-software/contactnow/plans-and-pricing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/contact-center-reliability": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/features/agent-supervisor-tools": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/features/cti": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/features/direct-agent-routing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/features/disaster-recovery": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/features/post-call-survey": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/features/proactive-chat": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/features/teleopti": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/solutions": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/solutions/customer-service": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/solutions/home-based-agents": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/call-center/solutions/inbound-call-center": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/cloud-phone-systems/virtual-office-editions": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/cloud-phone-systems/virtual-office-editions/features": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/cloud-phone-systems/virtual-office-editions/plans-and-pricing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/communications-solutions/equipment": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/communications-solutions/equipment/accessories": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/communications-solutions/equipment/accessories/headsets": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/communications-solutions/equipment/compatible-equipment": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/communications-solutions/equipment/ip-phones": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/communications-solutions/equipment/ip-phones/flex": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/communications-solutions/mts": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/agent-console": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/call-center-recording": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/cobrowse": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/contact-center-dialers": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/customer-experience": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/historical-and-real-time-reports": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/ivr": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/quality-management": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/queued-callback": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/real-time-monitoring": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/secure-pay": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/speech-analytics": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/contact-center/web-callback": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/data-security": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/data-security/hipaa-law": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/express": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/express/signup": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/express/signup/X-SB": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/internet-phone-service": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/modern-slavery-statement": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/products/integrations": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/products/integrations/outlook-integration": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/products/video-conferencing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/8x8-reviews": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/customers": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/customers/matrixonesource": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/customers/mcdonalds": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/customers/mobi": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/customers/netsuite": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/customers/regus": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/customers/rpm": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/customers/shimano": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/customers/tmw-systems": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/3-ways-to-get-the-most-from-speech-analytics": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/a-cloud-communications-success-story": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/cloud-communications-competitive-edge-infographic": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/cloud-contact-centers-gaining-share": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/communications-are-critical-for-resident-health": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/constructing-effective-customer-experiences-infographic": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/customer-engagement": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/cx-dos-and-donts": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/discover-cost-of-bad-customer-service": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/driving-customer-engagement-with-robust-communications": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/employee-engagement-matters": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/evaluating-cloud-communications-providers-infographic": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/fast-growing-smbs-stay-ahead-of-the-pack-using-communication-tools": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/get-rid-of-business-silos-impeding-your-service-delivery": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/how-recruiters-can-use-technology-to-improve-productivity": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/ignite-the-self-service-experience-with-artificial-intelligence": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/infographic-cloud-voip": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/security-in-cloud-based-communications": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/the-forecast-for-retail-is-bright": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/the-new-healthcare-experience": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/infographics/time-to-cut-cord-on-legacy-pbx-infographics": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/learn": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/learn/transferring-number": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/learn/virtual-number/international-virtual-numbers": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/literature": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/tools/international-call-rates": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/tools/international-call-rates/business-and-residential": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/tools/number-transfer-tool": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/tools/request-a-quote": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/tools/rfp-resources": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/tools/voip-test": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/videos": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/webinars": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/webinars/ccdemo": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/webinars/contact-centers-of-2020-driving-innovation": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/aberdeen-research-connect-employee-engagement-customer-satisfaction": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/best-practices-for-connecting-a-remote-workforce": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/building-a-customer-centric-communications-strategy": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/building-the-digital-workforce": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/call-center-software-crm": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/career-development-advice-for-remote-employees": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/cloud-contact-center-evaluation": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/communications-for-manufacturers": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/communications-security": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/contact-center-trends": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/contact-center-work-from-home-resiliency": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/creating-better-omni-channel-customer-experiences-in-the-cloud": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/evolve-or-fail-why-more-businesses-are-turning-to-the-cloud": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/five-retailers-redesigning-their-brand-experience-with-communications": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/global-delivery-local-experience-comprehensive-communications-solutions": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/how-smbs-increase-sales-using-a-cloud-contact-center": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/improving-customer-experience-with-the-third-wave-of-enterprise-communications": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/quality-management": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/sa-mythbusters": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/solving-the-enterprise-communications-crisis-with-an-open-cloud-strategy": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/the-business-value-of-integrating-uc-in-the-contact-center": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/the-state-of-communications-lots-of-choice-and-still-not-happy-with-it": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/transforming-communications-for-retailers": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/transforming-customer-engagement-for-small-and-medium-businesses": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/resources/white-papers/x-series-solution-overview": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/roi": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/services/customer-success": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/services/professional-services": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/terms-and-conditions/8x8-beta-services-terms-of-use": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/terms-and-conditions/business-terms": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/terms-and-conditions/cookies": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/terms-and-conditions/residential-terms": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/terms-and-conditions/shipping-policy": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/terms-and-conditions/website-terms-of-use": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/about-us/press-room/press-releases/8x8-and-jabra-partner-to-expand-work-from-anywhere-capabilities": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "https://legacy.www.8x8.com/uk/blog/2018/03": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "https://legacy.www.8x8.com/uk/blog/8x8-wavecell-the-new-era-of-personalized-customer-experiences-is-here": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/author/Andy-Rawll": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/author/Erica-Marois": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/author/Jamieson-Wright": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/author/Jessica-Smith": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/author/Russell-Tilsed": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/author/bmartin": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/author/drowlands": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/call-centre-social-media": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/cloud-security-and-mobility-how-safe-are-you-in-the-cloud": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/does-a-remote-team-signal-the-end-of-camaraderie": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/how-to-find-the-best-phone-service-for-your-small-business": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/improve-contact-centre-collaboration": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/time-for-manufacturers-to-retool-their-communications": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/blog/work-from-home-and-business-continuity": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/call-center-software/contactnow": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/call-center/solutions/home-based-agents": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/call-center/solutions/inbound-call-center": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/cloud-phone-systems/virtual-office-editions": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/cloud-phone-systems/virtual-office-editions/features": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/communications-solutions/equipment/accessories": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/communications-solutions/equipment/adapters": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/communications-solutions/equipment/compatible-equipment": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/communications-solutions/equipment/cordless-ip-phones": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/communications-solutions/equipment/ip-phones": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/resources/customers/mobi": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/resources/learn/transferring-number": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/resources/tools/number-transfer-tool": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/resources/white-papers/best-practices-for-connecting-a-remote-workforce": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/resources/white-papers/contact-centre-work-from-home-resiliency": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/resources/white-papers/gartner-ccaas-magic-quadrant": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/resources/white-papers/sa-mythbusters": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/resources/white-papers/your-pbx-killing-your-business": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/services/professional-services": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/terms-and-conditions/8x8-beta-services-terms-of-use": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/terms-and-conditions/mobile-terms": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/terms-and-conditions/residential-terms": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/terms-and-conditions/shipping-policy": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/terms-and-conditions/website-terms-of-use": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/voip-business-phone-services/communications-analytics": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/voip-business-phone-services/solutions": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/voip-business-phone-systems/by-business-need/business-phone-system": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/voip-business-phone-systems/by-business-need/cost-of-phone-ownership": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/voip-business-phone-systems/by-business-need/international-calls": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/uk/why-8x8/enterprise-grade-communications": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/unified-communications/technology": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/university": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/university/certification": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/university/free-online-training": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-services": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-services/business-phone-systems": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-services/communications-analytics": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-services/features": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-services/features/google-calendar-integration": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-services/features/hosted-pbx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-services/features/softphone": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-services/features/virtual-office-mobile": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-services/solutions": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-business-need/business-phone-system": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-business-need/cost-of-phone-ownership": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-business-need/international-calls": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-business-size": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-business-size/enterprise": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-business-size/small-business": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-business-size/small-business/team-messaging": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-business-size/small-business/web-conferencing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-industry": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-industry/collections": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-industry/education": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-industry/government": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-industry/legal": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-industry/manufacturing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-industry/retail": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/voip-business-phone-systems/by-industry/transportation": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/why-8x8/enterprise-grade-communications": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/why-8x8/global-reach": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/why-8x8/reliability": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/why-8x8/security-and-compliance": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/x-series/plans-and-pricing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/x-series/small-business": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/x-series/small-business/features": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://legacy.www.8x8.com/x-series/small-business/plans-and-pricing": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/about_us/contact_us.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/about_us/customer_protection.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/about_us/partners/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/about_us/testimonials.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/business_services/benefits.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/business_services/installations.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/business_services/plan_description.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/business_services/virtual_office_business_solution.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/crm/live_chat.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/equipment/business/complete_systems.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/equipment/business/ip_phone_6753i.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/equipment/business/ip_phones.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/equipment/business/phone_adapter.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/equipment/residential/expandable_systems.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/equipment/residential/phone_adapter.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/equipment/residential/tango.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/equipment/residential/uniden_uip160p.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/equipment/residential/uniden_uip1868p.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/equipment/residential/videophones.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/international_services/international_rates.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/international_services/mobiletalk_rates.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/acronyms_defined.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/area_code_availability.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/e911.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/lnp.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/number_transfer.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/tools.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/whats_fax_over_ip.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/whats_packet8.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/whats_virtual_number.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/learn/whats_voip.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/offers/rebates.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/referrals/get_referral.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/residential_services/features.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/store/Default.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/store/shoppingcart/order_devices.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/store/shoppingcart/order_plans.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/business_center/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/business_center/documentation.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/business_center/downloads.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/business_center/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/business_center/getting_started.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/mobile_center/documentation.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/mobile_center/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/residential_center/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/residential_center/documentation.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/residential_center/downloads.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/residential_center/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/support/residential_center/getting_started.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://linkshare.8x8.com:80/terms/privacy_policy.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/about_us/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/about_us/careers/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/about_us/contact_us.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/about_us/customer_protection.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/about_us/partners/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/about_us/testimonials.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/business_services/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/crm/live_chat.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/equipment/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/equipment/business/complete_systems.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/equipment/business/ip_phones.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/equipment/business/phone_adapter.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/equipment/residential/expandable_systems.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/equipment/residential/phone_adapter.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/equipment/residential/tango.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/equipment/residential/uniden_uip160p.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/equipment/residential/videophones.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/international_services/international_rates.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/learn/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/offers/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/offers/rebates.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/press_room/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/residential_services/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/session_timed_out.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/sitemap.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/store/shoppingcart/order_plans.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/support/": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/support/business_center/quote_request.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/support/residential_center/faqs.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://melacom.8x8.com:80/terms/privacy_policy.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://mobiletalk.8x8.com:80/MobileTalkFlash_web032808/MobileTalk.html": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://mobiletalk.8x8.com:80/howitworks.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  },
+  "http://mobiletalk.8x8.com:80/iphone.aspx": {
+    "attempts": 1,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-30T09:43:21Z"
+  }
+}
