@@ -1,36 +1,35 @@
 # Scan Summary
 
-Last updated: 2026-12-31T15:18:01Z
+Last updated: 2026-12-31T21:12:46Z
 
 ## Overall
 
-- Pending domains: 1621
-- Completed domains: 21
+- Pending domains: 1620
+- Completed domains: 22
 - Domains with confirmed reflections: 1
 - Subdomains/hosts with confirmed reflections: 1
 - Reflected URLs: 1
 
 ## Latest Run
 
-- Started: 2026-12-31T09:23:57Z
-- Finished: 2026-12-31T15:18:01Z
-- Duration: 5h 54m 3s
+- Started: 2026-12-31T15:18:32Z
+- Finished: 2026-12-31T21:12:46Z
+- Duration: 5h 54m 14s
 - Stop reason: `time_limit_reached`
 
 ## Current Domain
 
-- Domain: `acesso.io`
-- Stage: `xss`
-- Extracted URLs: 6728
-- Unique routes: 111
-- Unique parameters: 15
-- XSS URL progress: 18/111 (16.2%)
-- Next URL number: 19
+- Domain: `acronis.com`
+- Stage: `hunter`
+- Extracted URLs: 731598
+- Unique routes: 9120
+- Unique parameters: 802
+- XSS URL progress: 0/0 (0.0%)
+- Next URL number: —
 - Domain reflected URLs: 0
 
 ## Pending Domains (first 10)
 
-- `acesso.io`
 - `acronis.com`
 - `acronis.work`
 - `adaptive-shield.com`
@@ -40,7 +39,8 @@ Last updated: 2026-12-31T15:18:01Z
 - `affinity.co`
 - `affirm.com`
 - `agoda.com`
-- ... and 1611 more
+- `ah.nl`
+- ... and 1610 more
 
 ## Latest XSS Progress By Domain
 
