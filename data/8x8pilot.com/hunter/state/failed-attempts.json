@@ -1,0 +1,47 @@
+{
+  "http://agentcrm.8x8pilot.com:80/psc/crmupg1/CUSTOMER/CRM/c/RB_SELF_SERVICE.RX_EMAIL_PSWD.GBL": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-31T03:26:33Z"
+  },
+  "http://agentcrm.8x8pilot.com:80/psc/crmupg1_1/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-31T03:26:33Z"
+  },
+  "http://agentcrm.8x8pilot.com:80/psc/crmupg1_1/EMPLOYEE/CRM/s/WEBLIB_TIMEOUT.PT_TIMEOUTWARNING.FieldFormula.IScript_TIMEOUTWARNING": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-31T03:26:33Z"
+  },
+  "http://agentcrm.8x8pilot.com:80/psp/crmupg1/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-31T03:26:33Z"
+  },
+  "http://agentcrm.8x8pilot.com:80/psp/crmupg1/EMPLOYEE/CRM/c/RO_ORDER_CAPTURE.P8_POST_ORDER_REP.GBL": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-31T03:26:33Z"
+  },
+  "http://agentcrm.8x8pilot.com:80/psp/crmupg1/EMPLOYEE/CRM/h/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-31T03:26:33Z"
+  },
+  "http://agentcrm.8x8pilot.com:80/psp/crmupg1/EMPLOYEE/CRM/s/WEBLIB_PTPP_SC.HOMEPAGE.FieldFormula.IScript_AppHP": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-31T03:26:33Z"
+  },
+  "http://agentcrm.8x8pilot.com:80/psp/crmupg1_1/EMPLOYEE/CRM/c/RB_TD_360.RB_TD_360_SRCH.GBL": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-31T03:26:33Z"
+  },
+  "http://voicesdk-sbc-apsoutheast2.8x8pilot.com/nishant57poc.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_BLOCKED_BY_CLIENT",
+    "updatedAt": "2026-12-31T03:26:33Z"
+  }
+}

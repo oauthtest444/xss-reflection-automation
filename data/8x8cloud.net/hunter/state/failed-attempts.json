@@ -1,0 +1,7 @@
+{
+  "http://dev.aws.infra8.8x8cloud.net/ZDB4aW5nCg.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-31T03:19:19Z"
+  }
+}

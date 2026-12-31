@@ -1,0 +1,7 @@
+http://virtualmeeting.8x8pilot.com:80/
+http://virtualmeeting.8x8pilot.com:80/join/
+https://sso.8x8pilot.com/signout/sba_acceptance
+https://sso.8x8pilot.com/signout/sba_staging
+https://sso.8x8pilot.com/sso/login
+https://sso.8x8pilot.com/v2/forgot/loginid
+https://sso.8x8pilot.com/v2/login

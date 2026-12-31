@@ -1,37 +1,35 @@
 # Scan Summary
 
-Last updated: 2026-12-30T21:33:34Z
+Last updated: 2026-12-31T03:28:22Z
 
 ## Overall
 
-- Pending domains: 1627
-- Completed domains: 15
+- Pending domains: 1625
+- Completed domains: 17
 - Domains with confirmed reflections: 1
 - Subdomains/hosts with confirmed reflections: 1
 - Reflected URLs: 1
 
 ## Latest Run
 
-- Started: 2026-12-30T15:39:22Z
-- Finished: 2026-12-30T21:33:34Z
-- Duration: 5h 54m 12s
+- Started: 2026-12-30T21:34:14Z
+- Finished: 2026-12-31T03:28:22Z
+- Duration: 5h 54m 8s
 - Stop reason: `time_limit_reached`
 
 ## Current Domain
 
-- Domain: `8x8.com`
+- Domain: `8x8pilot.com`
 - Stage: `xss`
-- Extracted URLs: 35491
-- Unique routes: 2704
-- Unique parameters: 315
-- XSS URL progress: 236/2704 (8.7%)
-- Next URL number: 237
+- Extracted URLs: 21
+- Unique routes: 16
+- Unique parameters: 9
+- XSS URL progress: 4/16 (25.0%)
+- Next URL number: 5
 - Domain reflected URLs: 0
 
 ## Pending Domains (first 10)
 
-- `8x8.com`
-- `8x8cloud.net`
 - `8x8pilot.com`
 - `a2develop.com`
 - `abercrombie.com`
@@ -40,7 +38,9 @@ Last updated: 2026-12-30T21:33:34Z
 - `acronis.com`
 - `acronis.work`
 - `adaptive-shield.com`
-- ... and 1617 more
+- `adjust.com`
+- `adminml.com`
+- ... and 1615 more
 
 ## Latest XSS Progress By Domain
 
