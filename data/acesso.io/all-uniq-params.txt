@@ -1,0 +1,15 @@
+mes
+cod
+canal
+cat
+p
+id
+error
+recoveryId
+service
+continue
+directoryId
+redirect_uri
+ReturnUrl
+Logoff
+tokenIntegration

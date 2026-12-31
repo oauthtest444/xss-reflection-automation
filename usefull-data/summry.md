@@ -1,36 +1,35 @@
 # Scan Summary
 
-Last updated: 2026-12-31T09:23:10Z
+Last updated: 2026-12-31T15:18:01Z
 
 ## Overall
 
-- Pending domains: 1622
-- Completed domains: 20
+- Pending domains: 1621
+- Completed domains: 21
 - Domains with confirmed reflections: 1
 - Subdomains/hosts with confirmed reflections: 1
 - Reflected URLs: 1
 
 ## Latest Run
 
-- Started: 2026-12-31T03:29:04Z
-- Finished: 2026-12-31T09:23:10Z
-- Duration: 5h 54m 6s
+- Started: 2026-12-31T09:23:57Z
+- Finished: 2026-12-31T15:18:01Z
+- Duration: 5h 54m 3s
 - Stop reason: `time_limit_reached`
 
 ## Current Domain
 
-- Domain: `abritel.fr`
-- Stage: `hunter`
-- Extracted URLs: 49981
-- Unique routes: 1618
-- Unique parameters: 171
-- XSS URL progress: 0/0 (0.0%)
-- Next URL number: —
+- Domain: `acesso.io`
+- Stage: `xss`
+- Extracted URLs: 6728
+- Unique routes: 111
+- Unique parameters: 15
+- XSS URL progress: 18/111 (16.2%)
+- Next URL number: 19
 - Domain reflected URLs: 0
 
 ## Pending Domains (first 10)
 
-- `abritel.fr`
 - `acesso.io`
 - `acronis.com`
 - `acronis.work`
@@ -40,7 +39,8 @@ Last updated: 2026-12-31T09:23:10Z
 - `adulttime.com`
 - `affinity.co`
 - `affirm.com`
-- ... and 1612 more
+- `agoda.com`
+- ... and 1611 more
 
 ## Latest XSS Progress By Domain
 
