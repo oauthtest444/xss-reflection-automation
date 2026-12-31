@@ -1,0 +1,22 @@
+{
+  "http://latency-try.clgroup.eu-west-1.external.t00-clgroup.a2develop.com/5uDHKPwBPQ0nMA08bBmd": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-31T03:34:24Z"
+  },
+  "http://latency-try.clgroup.eu-west-1.external.t00-clgroup.a2develop.com/ali.html": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-31T03:34:24Z"
+  },
+  "http://webmail.a2develop.com:80/": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-31T03:34:24Z"
+  },
+  "http://webmail.a2develop.com:80/mod_perl/chklogin.pl": {
+    "attempts": 2,
+    "lastError": "HTTP 400: net::ERR_NAME_NOT_RESOLVED",
+    "updatedAt": "2026-12-31T03:34:24Z"
+  }
+}

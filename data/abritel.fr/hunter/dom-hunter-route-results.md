@@ -1,0 +1,1078 @@
+# dom hunter route runtime parameter results
+
+generated: 2026-12-31T09:23:06.824Z
+
+## route 1: https://aide.abritel.fr/500
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (4):
+  - __dhexec
+  - enable_login
+  - enable_registration
+  - redirectTo
+- full URL example:
+  - https://aide.abritel.fr/500?__dhexec=testtttt&enable_login=testtttt&enable_registration=testtttt&redirectTo=testtttt
+- canary-tested parameters: 3
+
+## route 10: https://aide.abritel.fr/404
+
+- runtime live/active parameters tested: 17
+- runtime live/active parameters found: 17
+- new unique runtime parameters on this route (17):
+  - app_source
+  - creative_id
+  - currency
+  - cx_nm
+  - FPID
+  - lang
+  - langid
+  - linkloc
+  - placement_id
+  - product_code
+  - referrerurl
+  - siteID
+  - sub_channel
+  - subproduct_code
+  - vendor_code
+  - x_error_id
+  - x_page_id
+- full URL example:
+  - https://aide.abritel.fr/404?app_source=testtttt&creative_id=testtttt&currency=testtttt&cx_nm=testtttt&FPID=testtttt&lang=testtttt&langid=testtttt&linkloc=testtttt&placement_id=testtttt&product_code=testtttt&referrerurl=testtttt&siteID=testtttt&sub_channel=testtttt&subproduct_code=testtttt&vendor_code=testtttt&x_error_id=testtttt&x_page_id=testtttt
+- canary-tested parameters: 17
+
+## summary
+
+- routes with runtime parameter data: 23
+- unique runtime parameters across all routes: 21
+- unique runtime parameter names:
+  - __dhexec
+  - app_source
+  - creative_id
+  - currency
+  - cx_nm
+  - enable_login
+  - enable_registration
+  - FPID
+  - lang
+  - langid
+  - linkloc
+  - placement_id
+  - product_code
+  - redirectTo
+  - referrerurl
+  - siteID
+  - sub_channel
+  - subproduct_code
+  - vendor_code
+  - x_error_id
+  - x_page_id
+
+## routes without runtime parameter scan data (816)
+
+- http://10ans.abritel.fr/accueil_2000.php [NO_FINDING]
+- http://10ans.abritel.fr/interview.html [NO_FINDING]
+- http://10ans.abritel.fr:80/ [NO_FINDING]
+- http://10ans.abritel.fr:80/anniversaire-abritel.php [NO_FINDING]
+- http://10ans.abritel.fr:80/dates_abritel.html [NO_FINDING]
+- http://10ans.abritel.fr:80/depot-temoignages.php [NO_FINDING]
+- http://10ans.abritel.fr:80/index.php [NO_FINDING]
+- http://10ans.abritel.fr:80/jeu-abritel.php [NO_FINDING]
+- http://10ans.abritel.fr:80/newsletters/news-rappel-fin.php [NO_FINDING]
+- http://10ans.abritel.fr:80/newsletters/news-rappel.php [NO_FINDING]
+- http://10ans.abritel.fr:80/temoignages-abritel.php [NO_FINDING]
+- http://1andevacances.abritel.fr:80/ [NO_FINDING]
+- http://1andevacances.abritel.fr:80/fans_fb/ [NO_FINDING]
+- http://1andevacances.abritel.fr:80/fans_fb/fans_fb.php [NO_FINDING]
+- http://1andevacances.abritel.fr:80/fans_fb/form.php [NO_FINDING]
+- http://1andevacances.abritel.fr:80/index.php [NO_FINDING]
+- http://www2.abritel.fr/logement/logement_alsace.php [NO_FINDING]
+- http://www2.abritel.fr/angebote/villa.php [NO_FINDING]
+- http://www2.abritel.fr/logement/logement_lorraine.php [NO_FINDING]
+- http://blog.abritel.fr/category/infos-pratiques/ [NO_FINDING]
+- http://www2.abritel.fr/logement/logement_corse.php [NO_FINDING]
+- http://www2.abritel.fr/angebote/gite.php [NO_FINDING]
+- http://www2.abritel.fr/angebote/wohnung.php [NO_FINDING]
+- http://www2.abritel.fr/angebote/chalet.php [NO_FINDING]
+- http://www2.abritel.fr/logement/logement_aquitaine.php [NO_FINDING]
+- http://blog.abritel.fr/category/conseils-recommandations/ [NO_FINDING]
+- http://www2.abritel.fr/angebote/bauernhof.php [NO_FINDING]
+- http://www2.abritel.fr/angebote/wohnung-berg.php [NO_FINDING]
+- http://blog.abritel.fr/category/evenements-manifestations/ [NO_FINDING]
+- http://www2.abritel.fr/angebote/bungalow.php [NO_FINDING]
+- http://blog.abritel.fr/category/vacances-theme/ [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/acces-facile-plage-commerces.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/ados-vacances-famille.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/agencement-appartement-equipement.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/agreable-sejour-appartement-gout.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/ambiance-cosy-cheminee-pieces.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/ambiance-montagne-feu-cheminee.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/ambiance-vacances-arrivee.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/amenagement-espace-jardin-terrasse.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/amoureux-de-la-nature-sport-piscine.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/aperitif-de-bienvenue-proprete-appartement-rez-de-jardin.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-charme-confortable-plages.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-confortable-vue-magnifique-baie.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-confortable-vue.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-equipe-plage.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-equipe-propre-residence-bord-de-mer.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-fonctionnel-marches.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-jardin-vue-mer-panoramique.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-moderne-coeur-ville-commerces.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-prestations-de-qualite-paris.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-residence-direct-plage-espagne.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-vis-parc.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-vue-enfants-proprietaire.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/appartement-vue-mer-monaco.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/avantages-campagne-centre-ville-grandes-villes.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/ballades-maison-equipee.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/bel-appartement-mer-paradis-ile-propre-restaurant-village.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/bois-piscine-plages.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/chalet-gout-equipement.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/charmante-maison-maison-de-village-vue-calvi.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/colmar-alsace-location-superbe-appartement-vacances-centre-ville.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/conseiller-location-region-mer-montagne.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/couple-sejour-decouverte-liberte-ville-marrakech.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/felicitations-proprietaire-gite-amenagement-grange.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/ferme-visite-commentaires-commerces-de-proximite-conseiller.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/gite-animal-de-compagnie-sejour-region-charme.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/gite-coeur-region.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/grande-piece-salon-salle-a-manger-cuisine-americaine.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/lieu-mer-plages.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/lieu-sejour-couple.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/location-bord-de-la-mer-vue-magnifique-terrasse-soleil.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/location-maison-maison-en-pierre-saint-malo-dinan.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/location-personnes-agees-lits-chambre-mezzanine-escalier-dangereux.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/mer-village-appartement-vue-jardin-proprietaire-ville.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/propre-mer-voiture-tranquillite-proprietaire-sejour-location.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/proprietaires-communication-nature-promenades-animaux-domestiques.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/villa-vue-mer.html [NO_FINDING]
+- http://avis-vacances.abritel.fr:80/ville-decoration-confort-fonctionnel-cuisine-gentillesse-proprietaire.html [NO_FINDING]
+- http://blog.abritel.fr/2008/10/bilan-de-la-saison-dete-2008/ [NO_FINDING]
+- http://blog.abritel.fr/2008/10/proprietaires-comment-rentabiliser-au-mieux-sa-residence-secondaire/ [NO_FINDING]
+- http://blog.abritel.fr/2008/10/sejourner-en-chambre-dhotes/ [NO_FINDING]
+- http://blog.abritel.fr/2008/10/vacanciers-faut-il-etablir-un-contrat-de-location/ [NO_FINDING]
+- http://blog.abritel.fr/2008/11/comment-louer-sa-residence-secondaire-en-hors-saison/ [NO_FINDING]
+- http://blog.abritel.fr/2008/11/vacances-dhiver-au-soleil/ [NO_FINDING]
+- http://blog.abritel.fr/2009/04/optez-pour-des-vacances-detente/ [NO_FINDING]
+- http://blog.abritel.fr/2011/12/gite-tarn/ [NO_FINDING]
+- http://blog.abritel.fr/2011/12/joj-innsbruck/ [NO_FINDING]
+- http://blog.abritel.fr/2011/12/offres-fetes/ [NO_FINDING]
+- http://blog.abritel.fr/2011/12/villa-inde-panaji/ [NO_FINDING]
+- http://blog.abritel.fr/2012/01/station-courchevel/ [NO_FINDING]
+- http://blog.abritel.fr/2012/07/vacances-train/ [NO_FINDING]
+- http://blog.abritel.fr/2013/01/serre-chevalier/ [NO_FINDING]
+- http://blog.abritel.fr/2013/01/ville-sete/ [NO_FINDING]
+- http://blog.abritel.fr/2013/04/top10-sejour-espagne/ [NO_FINDING]
+- http://blog.abritel.fr/2013/06/stations-metros-originales/ [NO_FINDING]
+- http://blog.abritel.fr/2013/10/gagner-voyage-los-angeles-abritel/ [NO_FINDING]
+- http://blog.abritel.fr/2013/10/les-touristes-chinois-doivent-apprendre-les-bonnes-manieres/ [NO_FINDING]
+- http://blog.abritel.fr/2013/10/top-locations-marseille/ [NO_FINDING]
+- http://blog.abritel.fr/2014/06/thalys-vive-la-kids-connection/ [NO_FINDING]
+- http://blog.abritel.fr/2014/07/les-plus-belles-locations-lisbonne/ [NO_FINDING]
+- http://blog.abritel.fr/2014/07/vacances-avec-animaux/ [NO_FINDING]
+- http://blog.abritel.fr/2014/07/vacances-la-ferme-lagritourisme-en-famille/ [NO_FINDING]
+- http://blog.abritel.fr/2015/03/faites-une-pause-capsule-laeroport-dhelsinki/ [NO_FINDING]
+- http://blog.abritel.fr/2015/03/les-plus-belles-iles-grecques/ [NO_FINDING]
+- http://blog.abritel.fr/2015/03/les-plus-belles-stations-balneaires-deurope/ [NO_FINDING]
+- http://blog.abritel.fr/2015/03/partir-en-vacances-randonnees-en-famille-conseils-et-astuces/ [NO_FINDING]
+- http://blog.abritel.fr/a-propos/ [NO_FINDING]
+- http://blog.abritel.fr/actu-evenements/actu-touristique/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/actu-evenements/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/actualites-voyages/actu-abritel/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/actualites-voyages/evenements-manifestations/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/actualites-voyages/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/actualites-voyages/voyager-conseils/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/actualites-voyages/voyages-insolites/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/author/admin/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/conseils-recommandations/page/3/ [NO_FINDING]
+- http://blog.abritel.fr/destinations-vacances/etranger/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/destinations-vacances/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/destinations-vacances/pays/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/destinations-vacances/villes/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/destinations/raconter-ville/ [NO_FINDING]
+- http://blog.abritel.fr/destinations/raconter-ville/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/page/110/ [NO_FINDING]
+- http://blog.abritel.fr/proprietaire/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/proprietes/promo-de-la-semaine/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/proprietes/proprietes-charme/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/qui-sommes-nous/ [NO_FINDING]
+- http://blog.abritel.fr/tag/agritourisme/ [NO_FINDING]
+- http://blog.abritel.fr/tag/braderie-deauville/ [NO_FINDING]
+- http://blog.abritel.fr/tag/chambre-dhotes/ [NO_FINDING]
+- http://blog.abritel.fr/tag/conseils-astuces/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/tag/conseils/ [NO_FINDING]
+- http://blog.abritel.fr/tag/contrat-de-location/ [NO_FINDING]
+- http://blog.abritel.fr/tag/fifm/ [NO_FINDING]
+- http://blog.abritel.fr/tag/guide-touristique/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/tag/jeux-concours/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/tag/location-chalet/ [NO_FINDING]
+- http://blog.abritel.fr/tag/location-mer/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/tag/location-montagne/ [NO_FINDING]
+- http://blog.abritel.fr/tag/location-normandie/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/tag/locations-cote-dazur/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/tag/locations-derniere-minute/ [NO_FINDING]
+- http://blog.abritel.fr/tag/locations-derniere-minute/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/tag/locations-ecolo/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/tag/locations-en-france/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/tag/maison/ [NO_FINDING]
+- http://blog.abritel.fr/tag/media/ [NO_FINDING]
+- http://blog.abritel.fr/tag/mont-blanc/ [NO_FINDING]
+- http://blog.abritel.fr/tag/proprietaires/ [NO_FINDING]
+- http://blog.abritel.fr/tag/vacances-au-vert/ [NO_FINDING]
+- http://blog.abritel.fr/tag/vacances-hiver-soleil/ [NO_FINDING]
+- http://blog.abritel.fr/vacances-theme/gastronomie-et-culture/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/vacances-theme/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/vacances-theme/vacances-au-printemps/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/vacances-theme/vacances-ete/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/vacances-theme/vacances-hiver/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/vacances-theme/vacances-sportives/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/videos-voyage/page/2/ [NO_FINDING]
+- http://blog.abritel.fr/xmlrpc.php [NO_FINDING]
+- http://blog.abritel.fr:80/2008/10/31/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/10/foire-aux-harengs-et-a-la-coquille-st-jacques-de-dieppe/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/10/louer-un-chalet-pour-vos-vacances-au-ski/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/10/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/10/week-end-a-deauville-pour-la-braderie-de-linutilise/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/11/destination-mont-blanc/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/11/une-location-au-pied-des-pistes-de-ski/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/11/vacanciers-faut-il-verser-de-largent-pour-la-reservation/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/11/vacanciers-faut-il-verser-de-largent-pour-la-reservation/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/cap-sur-la-vallee-daoste/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/les-avantages-de-la-location-vacances/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/les-stations-de-ski-les-plus-familiales/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/lhiver-au-soleil-louer-un-bungalow-dans-les-iles/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/partir-au-ski-dans-les-alpes-du-sud/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/partir-au-ski-dans-les-alpes-du-sud/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/passez-des-vacances-bien-etre-au-ski/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/proprietaires-etablir-un-nombre-minimum-de-semaines-de-location/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/proprietaires-les-revenus-issus-de-la-location-saisonniere-sont-ils-imposables/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/proprietaires-les-revenus-issus-de-la-location-saisonniere-sont-ils-imposables/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/un-sejour-en-alsace/ [NO_FINDING]
+- http://blog.abritel.fr:80/2008/12/vacanciers-a-quel-prix-seleve-la-caution/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/01/la-clusaz-une-destination-pour-toute-la-famille/ [NO_FINDING]
+- http://www2.abritel.fr/cvml/uk/alerte_email.php [NO_FINDING]
+- http://blog.abritel.fr:80/2009/01/sejour-aux-arcs/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/01/un-sejour-dexception-en-thailande/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/02/decouverte-de-cassis-en-provence/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/02/feter-la-st-patrick/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/03/louez-un-appartement-a-collioure-pour-les-vacances/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/03/organisez-vous-un-sejour-a-amsterdam-pour-la-fete-de-la-reine/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/04/partez-une-semaine-a-madrid-pour-faire-la-fete/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/05/8%C2%B0-rencontres-de-sculpture-sur-sable-au-cap-dagde/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/06/en-juillet-destination-la-cite-des-papes-pour-le-festival-davignon/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/06/pour-des-vacances-relaxantes-pourquoi-pas-un-sejour-balneaire-en-tunisie/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/07/le-touquet-paris-plage-destination-phare-de-la-cote-dopale/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/07/ou-partir-en-espagne-cet-ete/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/07/profitez-des-bienfaits-de-la-montagne-en-ete/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/08/a-la-rentree-petite-escapade-a-deauville-pour-le-festival-du-film-americain/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/08/des-vacances-de-reve-a-lile-maurice-quoi-de-plus-romantique/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/08/vacances-estivales-sur-les-plages-dantalya-en-turquie/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/08/vacances-sportives-au-bord-du-lac-dannecy/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/09/en-octobre-direction-marseille-et-cassis-pour-le-semi-marathon/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/09/festival-musicatheme-daix-les-bains-loccasion-de-decouvrir-la-savoie/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/09/plongee-en-mer-rouge/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/10/rendez-vous-le-1%C2%B0-novembre-a-new-york-pour-les-40-ans-du-marathon/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/10/un-week-end-feerique-a-disneyland-paris/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/11/2063/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2009/11/20eme-anniversaire-de-la-chute-du-mur-de-berlin/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/02/ski-maroc/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/03/location-dans-la-cite-radieuse-du-corbusier-a-marseille/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/03/location-dun-bateau-gite-en-normandie/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/03/maison-bioclimatique-languedoc/comment-page-1/ [NO_FINDING]
+- http://www2.abritel.fr/cvml/uk/insc.php [NO_FINDING]
+- http://blog.abritel.fr:80/2010/03/scanner-corporel-aeroport/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/03/une-maison-bioclimatique-a-louer-dans-le-languedoc/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/03/villa-salin-de-giraud/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/04/iles-sanguinaires-corse/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/04/maison-bioclimatique-dordogne/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/05/location-maison-troglodyte-turquie/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/05/vacances-ecolo-abritel/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/06/departs-en-vacances-que-faire-en-cas-de-greve/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/06/festival-rio-loco/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/06/location-mariage/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/07/calvi-rocks/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/07/location-gap/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/07/location-revel/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/07/musilac/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/09/croisiere-baleines/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/10/france-tarn-et-garonne-une-cabane-dans-les-arbres/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/10/selection-location-cheminee/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2010/12/reportage-gite-kaysersberg/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/01/selection-mas/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/01/snorkeling/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/01/we-evian/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/02/surf-hawaii/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/04/littoral-bretagne/carte-bretagne-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/04/littoral-bretagne/littoral-bretagne-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/04/littoral-nord-pas-calais/comment-page-1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/04/littoral-nord-pas-calais/coup-de-coeur/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/04/plages-bretagne/iles-bretagne-4/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/04/programme-affiliation-2011/abritellogo-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/04/vacances-ramatuelle/location-ramatuelle/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/05/littoral-aquitaine/littoral-aquitaine-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/05/littoral-basse-normandie/famille-basse-normandie-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/05/littoral-haute-normandie/carte-haute-normandie/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/05/littoral-poitou-charentes/carte-poitou-charente/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/05/littoral-poitou-charentes/littoral-poitou-charentes-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/05/recette-dessert-enfants-cake-carambar/cake-aux-carambars/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/05/visiter-toscane/vacances-toscane/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/06/littoral-corse/corse-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/06/littoral-paca/paca/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/06/location-la-palmyre/zoo-palmyre/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/06/plage-concha-espagne/plage-concha-espagne-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/06/recette-bouchees-escargots/entree-france-3/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/06/recette-boulettes-catalanes/plat-francais-11/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/06/senegal-ile-goree/ile-goree-senegal/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/06/vacances-ete-raccourcies/vacances-ete-raccourcies-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/08/reportage-pieds-eau/ta-3/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/10/reportage-chambre-hotes/671967_1315131410898/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/10/reportage-chambre-hotes/pele-mele-bb/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/10/reportage-villages-france/a-classer-005/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/10/reportage-villages-france/ars-en-re1/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/10/reportage-villages-france/village-ars-en-re-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/10/reportage-villages-france/village-ars-en-re/ [NO_FINDING]
+- http://blog.abritel.fr:80/2011/11/marche-noel-strasbourg/marche-noel-strasbourg-3/ [NO_FINDING]
+- http://blog.abritel.fr:80/2012/02/loi-finance-2012/loi-finance-2012-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2013/06/ces-lois-insolites-quil-faut-connaitre-avant-de-partir-en-voyage/ [NO_FINDING]
+- http://blog.abritel.fr:80/2013/07/top-5-des-plus-belles-pistes-cyclables-en-france/deux-mers-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/2013/07/top-5-des-plus-belles-pistes-cyclables-en-france/deux-mers/ [NO_FINDING]
+- http://blog.abritel.fr:80/2013/07/top-5-des-plus-belles-pistes-cyclables-en-france/hendaye/ [NO_FINDING]
+- http://blog.abritel.fr:80/2013/07/top-5-des-plus-belles-pistes-cyclables-en-france/la-loire/ [NO_FINDING]
+- http://blog.abritel.fr:80/2013/07/top-5-des-plus-belles-pistes-cyclables-en-france/mont-saint-michel-velo/ [NO_FINDING]
+- http://blog.abritel.fr:80/a-propos-de-caroline-guilleminot/ [NO_FINDING]
+- http://blog.abritel.fr:80/a-propos-de-denise-cabelli/attachment/9782846402309/ [NO_FINDING]
+- http://blog.abritel.fr:80/a-propos-de-denise-cabelli/couv1001arbresok-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/actu-abritel/ [NO_FINDING]
+- http://blog.abritel.fr:80/actu-evenements/actu-abritel/ [NO_FINDING]
+- http://blog.abritel.fr:80/actu-evenements/actu-abritel/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/actu-evenements/actu-touristique/ [NO_FINDING]
+- http://blog.abritel.fr:80/actu-evenements/evenements-manifestations/ [NO_FINDING]
+- http://blog.abritel.fr:80/actualites-voyages/ [NO_FINDING]
+- http://blog.abritel.fr:80/actualites-voyages/actu-abritel/ [NO_FINDING]
+- http://blog.abritel.fr:80/actualites-voyages/bons-plans-voyages/ [NO_FINDING]
+- http://blog.abritel.fr:80/actualites-voyages/bons-plans-voyages/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/actualites-voyages/evenements-manifestations/ [NO_FINDING]
+- http://blog.abritel.fr:80/actualites-voyages/interviews-blogueurs-voyage/ [NO_FINDING]
+- http://blog.abritel.fr:80/actualites-voyages/jeux-concours-voyages/ [NO_FINDING]
+- http://blog.abritel.fr:80/actualites-voyages/jeux-concours-voyages/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/actualites-voyages/voyager-conseils/ [NO_FINDING]
+- http://blog.abritel.fr:80/actualites-voyages/voyages-insolites/ [NO_FINDING]
+- http://blog.abritel.fr:80/author/admin/ [NO_FINDING]
+- http://blog.abritel.fr:80/author/amandine/ [NO_FINDING]
+- http://www2.abritel.fr/imgmix/situation.php [NO_FINDING]
+- http://blog.abritel.fr:80/author/denise/ [NO_FINDING]
+- http://blog.abritel.fr:80/author/emeline/ [NO_FINDING]
+- http://blog.abritel.fr:80/author/fgrimpret/ [NO_FINDING]
+- http://blog.abritel.fr:80/author/fmiquel/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/category/astuces-bons-plans/conseils-recommandations/ [NO_FINDING]
+- http://blog.abritel.fr:80/category/conseils-recommandations/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/category/evenements-manifestations/page/13/ [NO_FINDING]
+- http://blog.abritel.fr:80/category/mille-et-une-nuits-insolites/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/category/promo-de-la-semaine/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/category/top-destination/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/category/vacances-ecolo/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/category/vacances-theme/page/10/ [NO_FINDING]
+- http://blog.abritel.fr:80/conseils-recommandations/ [NO_FINDING]
+- http://blog.abritel.fr:80/cook-in/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/destinations-vacances/ [NO_FINDING]
+- http://blog.abritel.fr:80/destinations-vacances/etranger/ [NO_FINDING]
+- http://blog.abritel.fr:80/destinations-vacances/france/ [NO_FINDING]
+- http://blog.abritel.fr:80/destinations-vacances/pays/ [NO_FINDING]
+- http://blog.abritel.fr:80/destinations-vacances/pour-un-week-end/ [NO_FINDING]
+- http://blog.abritel.fr:80/destinations-vacances/pour-un-week-end/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/destinations/belles-destinations/ [NO_FINDING]
+- http://blog.abritel.fr:80/destinations/belles-destinations/page/10/ [NO_FINDING]
+- http://blog.abritel.fr:80/destinations/page/10/ [NO_FINDING]
+- http://blog.abritel.fr:80/evenements-manifestations/ [NO_FINDING]
+- http://blog.abritel.fr:80/evenements-manifestations/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/index.php [NO_FINDING]
+- http://blog.abritel.fr:80/mille-et-une-nuits-insolites/ [NO_FINDING]
+- http://blog.abritel.fr:80/mille-et-une-nuits-insolites/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/page-cook-in/cake-aux-carambars-2/ [NO_FINDING]
+- http://blog.abritel.fr:80/page-cook-in/testcookin-3/ [NO_FINDING]
+- http://blog.abritel.fr:80/photos-voyages/ [NO_FINDING]
+- http://blog.abritel.fr:80/promo-de-la-semaine/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/proprietes-charme/ [NO_FINDING]
+- http://blog.abritel.fr:80/proprietes-de-charme/ [NO_FINDING]
+- http://blog.abritel.fr:80/proprietes/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/proprietes/promo-de-la-semaine/ [NO_FINDING]
+- http://blog.abritel.fr:80/proprietes/proprietes-charme/ [NO_FINDING]
+- http://blog.abritel.fr:80/proprietes/vacances-ecolo/ [NO_FINDING]
+- http://blog.abritel.fr:80/proprietes/vacances-ecolo/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/proprietes/vacances-insolites/ [NO_FINDING]
+- http://blog.abritel.fr:80/proprietes/vacances-insolites/page/15/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/a6/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/abritel/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/applications-mobiles/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/chutes-deau/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/frioul-venetie-julienne/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/halloween/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/les-plus-belles-plages-de-france/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/littoral/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/location-charente-maritime/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/location-derniere-minute/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/location-pas-cher/page/14/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/locations-ete/page/10/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/mer/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/recette-traditionnelle/ [NO_FINDING]
+- http://blog.abritel.fr:80/tag/tour-de-france/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/vacances-theme/gastronomie-et-culture/ [NO_FINDING]
+- http://blog.abritel.fr:80/vacances-theme/vacances-au-printemps/ [NO_FINDING]
+- http://blog.abritel.fr:80/vacances-theme/vacances-ecolo/ [NO_FINDING]
+- http://blog.abritel.fr:80/vacances-theme/vacances-en-famille/ [NO_FINDING]
+- http://blog.abritel.fr:80/vacances-theme/vacances-en-famille/page/2/ [NO_FINDING]
+- http://blog.abritel.fr:80/vacances-theme/vacances-ete/ [NO_FINDING]
+- http://blog.abritel.fr:80/vacances-theme/vacances-montagne/ [NO_FINDING]
+- http://blog.abritel.fr:80/vacances-theme/vacances-montagne/page/18/ [NO_FINDING]
+- http://blog.abritel.fr:80/vacances-theme/vacances-sportives/ [NO_FINDING]
+- http://blog.abritel.fr:80/videos-voyage/ [NO_FINDING]
+- http://blog.abritel.fr:80/videos-voyage/videos-voyage-droles/ [NO_FINDING]
+- http://expedia.aide.abritel.fr:80/ [NO_FINDING]
+- http://expedia.aide.abritel.fr:80/contact [NO_FINDING]
+- http://imagestr.abritel.fr/ [NO_FINDING]
+- http://jeux.abritel.fr:80/Bannieres_flash/banniere.html [NO_FINDING]
+- http://jeux.abritel.fr:80/Newsletters/Email_bienvenue/bienvenue/bienvenue.html [NO_FINDING]
+- http://www2.abritel.fr/case_vacanza/index.php [NO_FINDING]
+- http://jeux.abritel.fr:80/jeu_concours/jeu_concours_home2.html [NO_FINDING]
+- http://jeux.abritel.fr:80/jeu_concours/jeu_concours_home_flash.html [NO_FINDING]
+- http://jeux.abritel.fr:80/jeu_concours/jeu_concours_parrain.html [NO_FINDING]
+- http://jeux.abritel.fr:80/jeu_concours/jeu_concours_parrain2.html [NO_FINDING]
+- http://jeux.abritel.fr:80/jeu_concours/jeu_concours_quiz.html [NO_FINDING]
+- http://jeux.abritel.fr:80/jeu_concours/jeu_concours_valid2.html [NO_FINDING]
+- http://jeux.abritel.fr:80/jeu_concours/mail.php [NO_FINDING]
+- http://jeux.abritel.fr:80/parrainage/Sources/ [NO_FINDING]
+- http://jeux.abritel.fr:80/parrainage/Typo/ [NO_FINDING]
+- http://jeux.abritel.fr:80/parrainage/images/ [NO_FINDING]
+- http://jeux.abritel.fr:80/parrainage/page_coupon.html [NO_FINDING]
+- http://jeux.abritel.fr:80/parrainage/page_formulaire.html [NO_FINDING]
+- http://jeux.abritel.fr:80/parrainage/page_formulaire_courrier.html [NO_FINDING]
+- http://jeux.abritel.fr:80/parrainage/page_formulaire_mail.html [NO_FINDING]
+- http://jeux.abritel.fr:80/parrainage/page_formulaire_mail2.html [NO_FINDING]
+- http://jeux.abritel.fr:80/parrainage/page_validation2.html [NO_FINDING]
+- http://jeux.abritel.fr:80/parrainage/parrainage.html [NO_FINDING]
+- http://location.abritel.fr:80/2-pieces-grimaud-bord-de-mer.html [NO_FINDING]
+- http://location.abritel.fr:80/2-pieces-meuble-equipe-confort.html [NO_FINDING]
+- http://location.abritel.fr:80/2-pieces-meuble-gout-residence-avec-piscine.html [NO_FINDING]
+- http://location.abritel.fr:80/2-pieces-plein-sud-neuf-vacances-immeuble-standing.html [NO_FINDING]
+- http://location.abritel.fr:80/3-pieces-meuble-chalet-neuf.html [NO_FINDING]
+- http://location.abritel.fr:80/3-pieces-residence-grand-standing-paris.html [NO_FINDING]
+- http://location.abritel.fr:80/abri-de-jardin-disposition-responsabilite.html [NO_FINDING]
+- http://location.abritel.fr:80/abri-piscine.html [NO_FINDING]
+- http://location.abritel.fr:80/abri-regards-vue-piscine-terrasse.html [NO_FINDING]
+- http://location.abritel.fr:80/abri-vents-terrasse-equipee-teck.html [NO_FINDING]
+- http://location.abritel.fr:80/acces-facile-gares-metro.html [NO_FINDING]
+- http://location.abritel.fr:80/acces-facile-marches-ski-station-voiture.html [NO_FINDING]
+- http://location.abritel.fr:80/acces-facile-marches.html [NO_FINDING]
+- http://location.abritel.fr:80/acces-facile-personnes.html [NO_FINDING]
+- http://location.abritel.fr:80/acces-facile-tgv-marseille-provence.html [NO_FINDING]
+- http://location.abritel.fr:80/acces-internet-telephone-reception.html [NO_FINDING]
+- http://location.abritel.fr:80/acces-internet-wi-fi-adsl.html [NO_FINDING]
+- http://location.abritel.fr:80/accessibles-avion-train-nimes-avignon.html [NO_FINDING]
+- http://location.abritel.fr:80/accessibles-voiture.html [NO_FINDING]
+- http://location.abritel.fr:80/accessoires-table.html [NO_FINDING]
+- http://location.abritel.fr:80/achats-poissons-crustaces-port-marches.html [NO_FINDING]
+- http://location.abritel.fr:80/achats-restaurants-region-mer.html [NO_FINDING]
+- http://location.abritel.fr:80/acheter-villa.html [NO_FINDING]
+- http://location.abritel.fr:80/activites-bandol-region.html [NO_FINDING]
+- http://location.abritel.fr:80/activites-bord-de-mer.html [NO_FINDING]
+- http://location.abritel.fr:80/activites-excursions-arles.html [NO_FINDING]
+- http://location.abritel.fr:80/activites-loisir-relation-plage.html [NO_FINDING]
+- http://location.abritel.fr:80/activites-nature.html [NO_FINDING]
+- http://location.abritel.fr:80/activites-nautiques-location-bateaux-sentiers-branche.html [NO_FINDING]
+- http://location.abritel.fr:80/activites-plongee-voile-ski-nautique.html [NO_FINDING]
+- http://location.abritel.fr:80/activites-preparation-repas-traditionnels-demande.html [NO_FINDING]
+- http://location.abritel.fr:80/adresse-proprietaire-entree-etat-des-lieux.html [NO_FINDING]
+- http://location.abritel.fr:80/aeroport-barcelone.html [NO_FINDING]
+- http://location.abritel.fr:80/aeroport-bruit.html [NO_FINDING]
+- http://location.abritel.fr:80/aeroport-tanger.html [NO_FINDING]
+- http://location.abritel.fr:80/agencement-gout-confort-electromenager-vaisselle.html [NO_FINDING]
+- http://location.abritel.fr:80/agreable-familles-enfants-terrasses-beau-jardin.html [NO_FINDING]
+- http://location.abritel.fr:80/agreable-maison-de-campagne-arbres-propriete.html [NO_FINDING]
+- http://location.abritel.fr:80/agreable-tranquille-proprietaires-excellent-souvenir.html [NO_FINDING]
+- http://location.abritel.fr:80/alarme-vol.html [NO_FINDING]
+- http://location.abritel.fr:80/alpes-lac.html [NO_FINDING]
+- http://location.abritel.fr:80/amenagement-interieur-appartement-agreable-lumineux.html [NO_FINDING]
+- http://location.abritel.fr:80/amenagement-interieur-design-moderne-vacances.html [NO_FINDING]
+- http://location.abritel.fr:80/appartement-barcelone-location-appartement-dernier-etage-magnifique-terrasse.html [NO_FINDING]
+- http://location.abritel.fr:80/appartement-cannes-environnement-proximite-des-commerces.html [NO_FINDING]
+- http://location.abritel.fr:80/appartement-cannes-studio-standing-residence-fermee-piscine.html [NO_FINDING]
+- http://location.abritel.fr:80/appartement-charme-confortable-vieille-ville-historique.html [NO_FINDING]
+- http://location.abritel.fr:80/appartement-duplex-maison-coeur-cite-medievale.html [NO_FINDING]
+- http://location.abritel.fr:80/appartement-guillestre-location-saisonniere-etoiles-alpes.html [NO_FINDING]
+- http://location.abritel.fr:80/appartement-parking-privatif-rez-de-jardin-jardin-privatif.html [NO_FINDING]
+- http://location.abritel.fr:80/appartements-rez-de-chaussee-rez-de-jardin-terrasses-jardins.html [NO_FINDING]
+- http://location.abritel.fr:80/auto-public.html [NO_FINDING]
+- http://location.abritel.fr:80/bois-lac.html [NO_FINDING]
+- http://location.abritel.fr:80/bowling-bandol-casino-cinema-discotheque-villa-visites.html [NO_FINDING]
+- http://location.abritel.fr:80/buanderie-lave-linge-seche-linge-cuisine-equipee-poele-a-bois.html [NO_FINDING]
+- http://location.abritel.fr:80/eau-mer.html [NO_FINDING]
+- http://paiement.abritel.fr/index.php [NO_FINDING]
+- http://location.abritel.fr:80/interieur-mobilier-de-jardin-barbecue-chambre-rez-de-chaussee-salle-de-douche.html [NO_FINDING]
+- http://location.abritel.fr:80/location-maison-maison-de-caractere-confort-plages-debarquement.html [NO_FINDING]
+- http://location.abritel.fr:80/maison-independante-terrasse-plage-sables-d-olonne-tranche-sur-mer.html [NO_FINDING]
+- http://location.abritel.fr:80/micro-ondes-lave-linge-lave-vaisselle-cuisine-equipee-congelateur.html [NO_FINDING]
+- http://location.abritel.fr:80/salle-a-manger-veranda-cuisine-chambre-independante-terrasse-salle-de-bains.html [NO_FINDING]
+- http://location.abritel.fr:80/salles-de-bain-salle-de-bain-avec-baignoire-salle-de-bain-avec-douche.html [NO_FINDING]
+- http://location.abritel.fr:80/villa-charmante-maison-maison-recente-terrasse-couverte-jardin.html [NO_FINDING]
+- http://mobile.abritel.fr [NO_FINDING]
+- http://mobile.abritel.fr:80/feedback.html [NO_FINDING]
+- http://mobile.abritel.fr:80/landingPage.html [NO_FINDING]
+- http://mobile.abritel.fr:80/mapSearch.html [NO_FINDING]
+- http://om.abritel.fr:80/ [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/dom-tom_guadeloupe_97/appartement_le%20gosier_578762.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/dom-tom_guadeloupe_97/villa_le%20moule_544387.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/dom-tom_martinique_97/appartement_la%20trinite_599647.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/dom-tom_martinique_97/appartement_les%20trois%20ilets_561140.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/dom-tom_martinique_97/appartement_riviere%20pilote_544365.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/dom-tom_martinique_97/appartement_ste%20anne_558734.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/dom-tom_martinique_97/maison_ste%20anne_585263.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/dom-tom_martinique_97/villa_le%20francois_599911.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/dom-tom_reunion_97/pavillon_saline%20les%20bains_570984.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_aquitaine_33/appartement_lacanau%20ocean_609256.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_aquitaine_40/maison_bergouey_575041.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_aquitaine_47/villa_monflanquin_594126.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_aquitaine_64/maison_bidart_600465.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_bretagne_22/maison_guingamp_618274.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_corse_20/villa_moriani%20plage_551920.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_corse_20/villa_peri_556210.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_ile-de-france_75/appartement_paris%20ii_569818.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_limousin_87/maison_cognac%20la%20foret_539779.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_midi-pyrenees_12/maison_nant_578549.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_midi-pyrenees_31/appartement_bagneres%20de%20luchon_628337.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_midi-pyrenees_65/appartement_cauterets_601178.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_poitou-charentes_17/appartement_st%20georges%20de%20didonne_576962.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_poitou-charentes_17/maison_ile%20de%20re%20-%20le%20bois%20plage%20en%20re_601132.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_13/mas_aix%20en%20provence_589999.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_5/appartement_briancon_588652.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_5/appartement_embrun_601062.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_5/appartement_la%20salle%20les%20alpes_598896.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_5/appartement_orcieres%20merlette_595345.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_5/appartement_puy%20st%20vincent_595494.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_5/appartement_risoul%201850_589039.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_5/appartement_serre%20chevalier_579672.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_5/ferme_briancon_541875.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_83/maison_ollioules_577261.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_83/villa_carces_586086.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_provence-alpes-cote%20d'azur_84/maison_cabrieres%20d'avignon_565015.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/france_rhone-alpes_73/appartement_conjux_605643.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces-detail/senegal_petite%20cote_99/maison_mbour_561439.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/appartement.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/appartement_montagne.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/bungalow.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/chalet.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/chambre_d_hotes.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/chambres-d-hotes.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/ferme.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/gite.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-agritourisme/italie_toscane_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-alpes/france_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-appartement/espagne_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-appartement/france_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-appartement/france_ile-de-france_75_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-appartement/france_provence-alpes-cote%20d'azur_04_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-appartement/france_provence-alpes-cote%20d'azur_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-appartement/france_rhone-alpes_73_tignes_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-appartement/maroc_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-appartement/portugal_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-campagne/france_aquitaine_24_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-campagne/france_languedoc-roussillon_30_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-campagne/france_limousin_19_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-campagne/france_midi-pyrenees_lot_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-campagne/france_provence-alpes-cote%20d'azur_84_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-campagne/france_rhone-alpes_7_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-campagne/italie_toscane_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-chambredhotes/france_provence-alpes-cote%20d'azur_04_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-chambredhotes/france_provence-alpes-cote%20d'azur_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-chambredhotes/monde_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-coeur/monde_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-cote_d_azur/france_provence-alpes-cote%20d'azur_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-gite/france_provence-alpes-cote%20d'azur_04_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-gite/france_provence-alpes-cote%20d'azur_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-gite/monde_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/espagne_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/france_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/france_ile-de-france_75_paris%20x_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/france_ile-de-france_75_paris%20xi_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/france_ile-de-france_75_paris%20xii_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/france_ile-de-france_75_paris%20xviii_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/france_languedoc-roussillon_34_montpellier_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/france_provence-alpes-cote%20d'azur_13_aix%20en%20provence_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/france_provence-alpes-cote%20d'azur_13_marseille_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/maroc_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/maroc_marrakech-tensift-el%20hao_99_marrakech_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-grande_ville/portugal_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison/espagne_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison/france_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison/france_ile-de-france_75_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison/france_provence-alpes-cote%20d'azur_04_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison/france_provence-alpes-cote%20d'azur_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison/maroc_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison/portugal_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison_piscine/bresil_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison_piscine/dom-tom_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison_piscine/etats-unis_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison_piscine/maroc_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison_piscine/portugal_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison_piscine/republique%20dominicaine_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison_piscine/thailande_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison_villa/espagne_catalogne_costa%20brava_ampuriabrava_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison_villa/france_paca_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-maison_villa/france_provence-alpes-cote%20d'azur_alpes-maritimes_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/dom-tom_db0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/dom-tom_dt10.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/dom-tom_dt100.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/dom-tom_guadeloupe_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/dom-tom_martinique_97_dj0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/dom-tom_polynesie%20francaise_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/dom-tom_reunion_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/dom-tom_saint-martin_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/espagne_andalousie%20-%20costa%20de%20almeria_99_dj0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/espagne_andalousie%20-%20costa%20de%20la%20luz_99_dj0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/espagne_andalousie%20-%20interieur_99_dj0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/espagne_catalogne%20-%20costa%20brava_99_ampuriabrava_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/espagne_catalogne%20-%20costa%20dorada_99_dj0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/espagne_catalogne-costa%20brava_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/espagne_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_aquitaine_33_arcachon_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_aquitaine_33_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_aquitaine_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_basse%20normandie_14_dj0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_basse%20normandie_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_corse_20_porticcio_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_corse_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_languedoc-roussillon_34_dj0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_pays%20de%20la%20loire_44_dj0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_poitou-charentes_17_dj0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_poitou-charentes_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_provence-alpes-cote%20d'azur_06_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_provence-alpes-cote%20d'azur_6_cannes_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_provence-alpes-cote%20d'azur_6_nice_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_provence-alpes-cote%20d'azur_83_six%20fours%20les%20plages_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_provence-alpes-cote%20d'azur_83_st%20raphael_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/france_provence-alpes-cote%20d'azur_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-mer/maroc_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/espagne_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_franche-comte_39_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_lorraine_88_gerardmer_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_midi-pyrenees_65_cauterets_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_midi-pyrenees_65_st%20lary%20soulan_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_midi-pyrenees_hautes-pyrenees_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_abries_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_agnieres%20en%20devoluy_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_aiguilles_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_ancelle_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_benevent%20et%20charbillac_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_briancon_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_bruis_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_chateauroux_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_db0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_dt100.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_espinasses_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_gap_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_l'argentiere_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_la%20chapelle%20en%20valgaudemar_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_la%20salle%20les%20alpes_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_le%20monetier%20les%20bains_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_le%20sauze%20du%20lac_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_les%20vigneaux_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_molines%20en%20queyras_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_orcieres%201850_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_orcieres%20merlette_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_puy%20st%20pierre_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_puy%20st%20vincent_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_risoul%201850_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_st%20bonnet%20en%20champsaur_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_st%20firmin%20en%20valgodemard_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_st%20martin%20de%20queyrieres_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_5_villar%20d'arene_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_provence-alpes-cote%20d'azur_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_rhone-alpes_38_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/france_rhone-alpes_38_les%20deux%20alpes_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/maroc_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-montagne/portugal_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-nouveautes/monde_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-paris.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-studio/france_provence-alpes-cote%20d'azur_6_nice_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-studio/france_rhone-alpes_73_tignes_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/argentine_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/autriche_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/dom-tom_martinique_99_ste%20anne_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/espagne_andalousie%20-%20interieur_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/espagne_catalogne_costa%20brava_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/etats-unis_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/france_alsace_67_strasbourg_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/france_aquitaine_dordogne_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/france_aquitaine_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/france_bretagne_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/france_corse_corse%20du%20sud_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/france_corse_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/france_provence-alpes-cote%20d'azur_13_aix%20en%20provence_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/france_rhone-alpes_ardeche_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/ile%20maurice_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-vacances/italie_toscane_lucques_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-villa/france_provence-alpes-cote%20d'azur_04_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-villa/france_provence-alpes-cote%20d'azur_6_nice_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-villa/france_provence-alpes-cote%20d'azur_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-villa/maroc_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-villa/portugal_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/location-villa_piscine/monde_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/locations-naturisme/monde_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/locations-thalassotherapie/monde_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/mobil_home.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces/top_ville.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces-alpes-maritimes2.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_aquitaine.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_auvergne.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_bdr.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_corse.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_corse_du_sud.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_gard.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_herault.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_ile-de-france.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_languedoc-roussillon.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_lozere.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/annonces_rhone-alpes.php [NO_FINDING]
+- http://paiement.abritel.fr/annonces_france/index.php [NO_FINDING]
+- http://paiement.abritel.fr/annuaire/annuaire-tourisme.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/espagne.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/espagne/catalogne-costa%20brava/catalogne-costa%20brava.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/espagne/communaute%20valencienne-costa%20blanca/communaute%20valencienne-costa%20blanca.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/france.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/france/aquitaine.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/france/bretagne.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/france/corse.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/france/languedoc-roussillon/herault.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/france/languedoc-roussillon/pyrenees-orientales.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/france/provence-alpes-cote%20d'azur/alpes-maritimes.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/france/provence-alpes-cote%20d'azur/var.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/italie/toscane.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/italie/toscane/florence.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/maroc.php [NO_FINDING]
+- http://paiement.abritel.fr/appartement/monde/portugal/algarve.php [NO_FINDING]
+- http://paiement.abritel.fr/chalet/monde.php [NO_FINDING]
+- http://paiement.abritel.fr/chalet/monde/france/rhone-alpes/haute-savoie.php [NO_FINDING]
+- http://paiement.abritel.fr/chambre_dhotes/monde.php [NO_FINDING]
+- http://paiement.abritel.fr/chambre_dhotes/monde/italie.php [NO_FINDING]
+- http://paiement.abritel.fr/cvml/fr/alerte_email.php [NO_FINDING]
+- http://paiement.abritel.fr/cvml/fr/alerte_email_demdoc.php [NO_FINDING]
+- http://paiement.abritel.fr/cvml/fr/alerte_info.php [NO_FINDING]
+- http://paiement.abritel.fr/cvml/fr/bilan_mail.php [NO_FINDING]
+- http://paiement.abritel.fr/cvml/fr/insc.php [NO_FINDING]
+- http://paiement.abritel.fr/de/cacrit.php [NO_FINDING]
+- http://paiement.abritel.fr/de/conditions_generales.php [NO_FINDING]
+- http://paiement.abritel.fr/de/cvlisterech.php [NO_FINDING]
+- http://paiement.abritel.fr/de/email.php [NO_FINDING]
+- http://paiement.abritel.fr/de/noannonce.php [NO_FINDING]
+- http://paiement.abritel.fr/depot/fr/conditions_generales2.php [NO_FINDING]
+- http://paiement.abritel.fr/depot/fr/exemples/campagne.php [NO_FINDING]
+- http://paiement.abritel.fr/depot/fr/exemples/mer.php [NO_FINDING]
+- http://paiement.abritel.fr/depot/fr/index.php [NO_FINDING]
+- http://paiement.abritel.fr/depot/fr/tem/prop.php [NO_FINDING]
+- http://paiement.abritel.fr/depot/fr/validindex.php [NO_FINDING]
+- http://paiement.abritel.fr/espace-presse/presse.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/aluguer-ferias/espanha_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/aluguer-ferias/espanha_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/aluguer-ferias/franca_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/aluguer-ferias/franca_provenca%20alpes%20costa%20azul_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/aluguer-ferias/franca_rhone-alpes_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/aluguer-ferias/marrocos_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/aluguer-ferias/mundo_d0.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/aluguer-ferias/outros%20paises_belgica_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/aluguer-ferias/outros%20paises_grecia_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/aluguer-ferias/outros%20paises_mauricia_dt0.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/apartamento-montanha.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/chale-montanha.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/estudio-montanha.php [NO_FINDING]
+- http://paiement.abritel.fr/ferias/montanha.php [NO_FINDING]
+- http://paiement.abritel.fr/ferme/monde.php [NO_FINDING]
+- http://paiement.abritel.fr/ferme/monde/france/aquitaine/dordogne.php [NO_FINDING]
+- http://paiement.abritel.fr/ferme/monde/france/bretagne.php [NO_FINDING]
+- http://paiement.abritel.fr/ferme/monde/france/midi-pyrenees/lot.php [NO_FINDING]
+- http://paiement.abritel.fr/ferme/monde/france/rhone-alpes/ardeche.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/ami.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/chalet_en_savoie.html [NO_FINDING]
+- http://paiement.abritel.fr/fr/cvliste.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/detailphotos.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/dialcode.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/evenements/carnaval-dunkerque.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/evenements/carnaval-limoux.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/evenements/coupe-rugby.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/evenements/fantastic-arts-gerardmer.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/evenements/festiventu-calvi.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/evenements/fiac-paris.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/evenements/marche-noel-strasbourg.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/evenements/transat-jacques-vabre.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/evenements/vitrines-noel-paris.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/ismap/entete.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/ismap/index.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/ismap/menu.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/location_maison_vacances.html [NO_FINDING]
+- http://paiement.abritel.fr/fr/location_mer.html [NO_FINDING]
+- http://paiement.abritel.fr/fr/location_provence.html [NO_FINDING]
+- http://paiement.abritel.fr/fr/locations_de_chalets.html [NO_FINDING]
+- http://paiement.abritel.fr/fr/non_disponible.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/nouvelles_location_vacances.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/telechargement_doc2.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/agritourisme.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/idees-vacances.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/location-appartement.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/location-chalet.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/location-chambre-hote.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/location-chateau.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/location-maison-vacances.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/location-riad.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/noel-alsace.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/paris.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/ski_alpes.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/ski_massif_central.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/tourisme/vacances-en-famille.php [NO_FINDING]
+- http://paiement.abritel.fr/fr/vente/vtliste.php [NO_FINDING]
+- http://paiement.abritel.fr/gites/monde/france.php [NO_FINDING]
+- http://paiement.abritel.fr/gites/monde/france/midi-pyrenees.php [NO_FINDING]
+- http://paiement.abritel.fr/gites/monde/france/poitou-charentes.php [NO_FINDING]
+- http://paiement.abritel.fr/gites/monde/france/provence-alpes-cote%20d'azur/vaucluse.php [NO_FINDING]
+- http://paiement.abritel.fr/hebergement/hebergement-belgique.php [NO_FINDING]
+- http://paiement.abritel.fr/hebergement/hebergement-grece.php [NO_FINDING]
+- http://paiement.abritel.fr/hebergement/hebergement-suisse.php [NO_FINDING]
+- http://paiement.abritel.fr/hebergement/hebergement-tunisie.php [NO_FINDING]
+- http://paiement.abritel.fr/holiday_house_apartment/index.php [NO_FINDING]
+- http://paiement.abritel.fr/imgmix/situation.php [NO_FINDING]
+- http://paiement.abritel.fr/inc/tous/defilement.php [NO_FINDING]
+- http://paiement.abritel.fr/inc/tous/photosafari.php [NO_FINDING]
+- http://paiement.abritel.fr/location_maison_villa/index.php [NO_FINDING]
+- http://paiement.abritel.fr/location_maison_villa/location_aquitaine.php [NO_FINDING]
+- http://paiement.abritel.fr/location_maison_villa/location_bretagne.php [NO_FINDING]
+- http://paiement.abritel.fr/location_maison_villa/location_corse.php [NO_FINDING]
+- http://paiement.abritel.fr/location_maison_villa/location_espagne.php [NO_FINDING]
+- http://paiement.abritel.fr/location_maison_villa/location_ile-de-france.php [NO_FINDING]
+- http://paiement.abritel.fr/location_maison_villa/location_italie.php [NO_FINDING]
+- http://paiement.abritel.fr/location_maison_villa/location_martinique.php [NO_FINDING]
+- http://paiement.abritel.fr/location_maison_villa/location_paca.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_alpes_maritimes.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_aude.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_bdr.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_calvados.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_corse_du_sud.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_cotes_armor.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_espagne.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_finistere.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_italie.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_loire.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_p_atlantiques.php [NO_FINDING]
+- http://paiement.abritel.fr/location_mer/location_seine_maritime.php [NO_FINDING]
+- http://paiement.abritel.fr/location_saisonniere/index.php [NO_FINDING]
+- http://paiement.abritel.fr/location_saisonniere/languedoc-roussillon.php [NO_FINDING]
+- http://paiement.abritel.fr/location_saisonniere/saisonniere_alsace.php [NO_FINDING]
+- http://paiement.abritel.fr/location_saisonniere/saisonniere_aquitaine.php [NO_FINDING]
+- http://paiement.abritel.fr/location_saisonniere/saisonniere_corse.php [NO_FINDING]
+- http://paiement.abritel.fr/location_saisonniere/saisonniere_espagne.php [NO_FINDING]
+- http://paiement.abritel.fr/location_saisonniere/saisonniere_ile-de-france.php [NO_FINDING]
+- http://paiement.abritel.fr/location_saisonniere/saisonniere_pays_de_la_loire.php [NO_FINDING]
+- http://paiement.abritel.fr/location_saisonniere/saisonniere_rhone-alpes.php [NO_FINDING]
+- http://paiement.abritel.fr/location_ski/index.php [NO_FINDING]
+- http://paiement.abritel.fr/location_ski/location-ski-italie.php [NO_FINDING]
+- http://paiement.abritel.fr/location_ski/ski_ardeche.php [NO_FINDING]
+- http://paiement.abritel.fr/location_ski/ski_ariege.php [NO_FINDING]
+- http://paiement.abritel.fr/location_ski/ski_doubs.php [NO_FINDING]
+- http://paiement.abritel.fr/location_ski/ski_jura.php [NO_FINDING]
+- http://paiement.abritel.fr/location_stations/location_avoriaz.php [NO_FINDING]
+- http://paiement.abritel.fr/location_stations/location_chamonix.php [NO_FINDING]
+- http://paiement.abritel.fr/location_stations/location_courchevel.php [NO_FINDING]
+- http://paiement.abritel.fr/location_stations/location_la_plagne.php [NO_FINDING]
+- http://paiement.abritel.fr/location_stations/location_stations_de_ski.php [NO_FINDING]
+- http://paiement.abritel.fr/location_stations/location_tignes.php [NO_FINDING]
+- http://paiement.abritel.fr/location_stations/location_val_thorens.php [NO_FINDING]
+
+## routes with no new unique runtime parameters (21)
+
+### route 2: https://aide.abritel.fr/articles/Can-I-hide-a-negative-review
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 3: https://aide.abritel.fr/articles/Carnet-d-accueil-mobile-En-tant-que-vacancier-comment-puis-je-acceder-a-ce-service
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 4: https://aide.abritel.fr/articles/Comment-bloquer-des-dates-sur-mon-calendrier-pour-des-periodes-que-je-ne-loue-pas
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 3
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 3
+- canary-tested parameters: 3
+
+### route 5: https://aide.abritel.fr/articles/Comment-creer-une-demande-de-paiement
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 3
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 3
+- canary-tested parameters: 3
+
+### route 6: https://aide.abritel.fr/articles/Comment-la-TVA-est-elle-calculee-sur-le-site
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 7: https://aide.abritel.fr/articles/Comment-modifier-une-reservation
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 8: https://aide.abritel.fr/articles/Comment-puis-je-synchroniser-mon-calendrier-HomeAway-avec-un-autre-calendrier
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 3
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 3
+- canary-tested parameters: 3
+
+### route 9: https://aide.abritel.fr/contact
+
+- runtime live/active parameters tested: 0
+- runtime live/active parameters found: 0
+- new unique runtime parameters on this route (0):
+  - none
+- canary-tested parameters: 0
+
+### route 11: https://aide.abritel.fr/
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 12: https://aide.abritel.fr/category/Additional_Products_and_Upgrades
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 13: https://aide.abritel.fr/category/Advertise_a_Property
+
+- runtime live/active parameters tested: 0
+- runtime live/active parameters found: 0
+- new unique runtime parameters on this route (0):
+  - none
+- canary-tested parameters: 0
+
+### route 14: https://aide.abritel.fr/category/Alternative_Payment_Methods
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 3
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 3
+- canary-tested parameters: 3
+
+### route 15: https://aide.abritel.fr/category/Communicating_with_an_Owner_PM
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 16: https://aide.abritel.fr/category/Finding_and_Booking_a_Rental
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 17: https://aide.abritel.fr/category/General_Content_Management
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 18: https://aide.abritel.fr/category/HomeAway_Payments
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 19: https://aide.abritel.fr/category/Inbox
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 20: https://aide.abritel.fr/category/Mobile
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 21: https://aide.abritel.fr/category/Refunds
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 22: https://aide.abritel.fr/category/World_Wide_Internet_Security_Threats
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+
+### route 23: https://aide.abritel.fr/category/Your_Favorites_Inquiries_and_Bookings
+
+- runtime live/active parameters tested: 3
+- runtime live/active parameters found: 4
+- new unique runtime parameters on this route (0):
+  - none
+- already reported on earlier routes: 4
+- canary-tested parameters: 3
+

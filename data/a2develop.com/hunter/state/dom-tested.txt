@@ -1,0 +1,4 @@
+http://latency-try.clgroup.eu-west-1.external.t00-clgroup.a2develop.com/5uDHKPwBPQ0nMA08bBmd
+http://latency-try.clgroup.eu-west-1.external.t00-clgroup.a2develop.com/ali.html
+http://webmail.a2develop.com:80/
+http://webmail.a2develop.com:80/mod_perl/chklogin.pl
