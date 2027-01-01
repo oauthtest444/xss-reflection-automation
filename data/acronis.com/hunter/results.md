@@ -1,22 +1,22 @@
 # Scan Results
 
-- **Workflow run:** [#21](https://github.com/oauthtest444/xss-reflection-automation/actions/runs/52989165073) (run id `52989165073`)
-- **Trigger mode:** Fresh scan
-- **Workflow status:** Partial — time budget reached; 8786 URL(s) remaining and queued for automatic continuation
-- **Scan started:** 2026-12-31T15:30:07Z
-- **Scan completed:** 2026-12-31T21:12:45Z
-- **Elapsed:** 5h 42m 38s
+- **Workflow run:** [#22](https://github.com/oauthtest444/xss-reflection-automation/actions/runs/53039176654) (run id `53039176654`)
+- **Trigger mode:** Continuation (resume=true)
+- **Workflow status:** Partial — time budget reached; 8691 URL(s) remaining and queued for automatic continuation
+- **Scan started:** 2026-12-31T21:13:31Z
+- **Scan completed:** 2027-01-01T03:07:36Z
+- **Elapsed:** 5h 54m 5s
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
 | Total URLs submitted for scanning | 9120 |
-| URLs successfully tested (both scanners) | 334 |
-| URLs remaining untested | 8786 |
-| URLs permanently failed after 2 attempts | 0 |
+| URLs successfully tested (both scanners) | 429 |
+| URLs remaining untested | 8691 |
+| URLs permanently failed after 2 attempts | 626 |
 | Confirmed findings | 0 |
-| Failed / errored URLs | 2564 |
+| Failed / errored URLs | 2599 |
 | Invalid input lines | 0 |
 | Continuation scheduled | Yes |
 
@@ -24,18 +24,20 @@ A URL counts as successfully tested only when both DOM Hunter and MSG Hunter com
 
 ## DOM Hunter Results
 
-- **URLs with a result this run:** 960
-- **Status breakdown this run:** CONFIRMED 0, FLOW_ONLY 0, NO_FINDING 960, ERROR 0
-- **Submitted URLs with successful DOM Hunter coverage:** 960/9120
+- **URLs with a result this run:** 1084
+- **Status breakdown this run:** CONFIRMED 0, FLOW_ONLY 1, NO_FINDING 1083, ERROR 0
+- **Submitted URLs with successful DOM Hunter coverage:** 2044/9120
 - **Confirmed findings this run:** 0
+- **Unconfirmed flow-only URLs (not confirmed vulnerabilities):** 1
+  - `http://dl.acronis.com:80/u/storage2/html/AcronisStorage_2_admins_cmd_guide_en-US/introduction/index.html`
 
 ## MSG Hunter Results
 
-- **URLs with a result this run:** 3781
-- **Status breakdown this run:** CONFIRMED 0, SIGNAL_ONLY 0, NO_FINDING 1217, ERROR 2564
-- **Submitted URLs with successful MSG Hunter coverage:** 1217/9120
+- **URLs with a result this run:** 3905
+- **Status breakdown this run:** CONFIRMED 0, SIGNAL_ONLY 0, NO_FINDING 1305, ERROR 2600
+- **Submitted URLs with successful MSG Hunter coverage:** 2522/9120
 - **Confirmed findings this run:** 0
-- **Errors this run:** 2564
+- **Errors this run:** 2599
   - `http://abgw-eu3-ags1.acronis.com/ZDB4aW5nLWdjcC10YWtlb3Zlcgo.html` — HTTP 400: net::ERR_NAME_NOT_RESOLVED
   - `http://affiliates.acronis.com:80/affiliates/` — HTTP 400: net::ERR_NAME_NOT_RESOLVED
   - `http://affiliates.acronis.com:80/affiliates/affiliate/faq.html` — HTTP 400: net::ERR_NAME_NOT_RESOLVED
@@ -136,7 +138,7 @@ A URL counts as successfully tested only when both DOM Hunter and MSG Hunter com
   - `http://br.acronis.com/backup-recovery/deduplication-roi-calculator.html` — HTTP 400: net::ERR_NAME_NOT_RESOLVED
   - `http://br.acronis.com/backup-recovery/wizard/index.html` — HTTP 400: net::ERR_NAME_NOT_RESOLVED
   - `http://br.acronis.com/business/enterprise/index.html` — HTTP 400: net::ERR_NAME_NOT_RESOLVED
-  - … and 2464 more
+  - … and 2499 more
 
 ## Confirmed Findings
 
@@ -146,223 +148,224 @@ No confirmed findings in this run. See `confirmed-findings.md`.
 
 | URL | Scanner | Attempts | Error |
 |---|---|---:|---|
-| http://abgw-eu3-ags1.acronis.com/ZDB4aW5nLWdjcC10YWtlb3Zlcgo.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/faq.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ADDSrv/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ARSQL/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ATISLin/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/DPB/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/acropack/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/diskdirector/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/migrateeasy/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/snapdeploy/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/snapdeployserver/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/trueimage/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/corporate/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/corporate/products/ADDSrv/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/corporate/products/ARSQL/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/corporate/products/ATISLin/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/corporate/products/snapdeploy/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/corporate/products/snapdeployserver/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/homecomputing/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/homecomputing/products/diskdirector/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/homecomputing/products/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/homecomputing/products/migrateeasy/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/homecomputing/products/trueimage/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/affiliates/offers/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/company/inpress/2006/03-en-pcpro-diskdirector.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/oem/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/partners/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/partners/partnership/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/partners/resellers/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/partners/smbconnect/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/pr/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/pr/2005/pr02-01.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/pr/2007/06/pr06-21-tech-ed-award.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://affiliates.acronis.com:80/pr/2008/07/pr07-17.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://afik.adr.acronis.com/YXp1cmUgaXAgdGFrZW92ZXIK.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://asign-preview.acronis.com/ad488fd10765054e4fa99799b756cc66.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/backup-recovery/enterprise.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/backup-recovery/online/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/backup-recovery/smallbusiness.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/business/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/business/enterprise/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/business/smallbusiness/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/company/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/company/contacts/request/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/company/privacy.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/company/worldwide.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/enterprise/products/activecho/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/enterprise/products/diskdirector-server/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/enterprise/products/diskdirector-workstation/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/enterprise/products/snapdeploy/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/products/diskdirector/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/products/drive-monitor/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/products/migrateeasy/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/products/trueimage-lite/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/products/trueimage/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/support/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/support/licensing/gpl/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/support/updates/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/transfer-pc-files/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/trueimage-family/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/homecomputing/trueimage/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/legal.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/oem/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/partners/global-program.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/partners/resellers/locator.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/pr/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/promo/halloween/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/resources/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/solutions/cloud.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/solutions/enterprise/disaster-recovery.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/solutions/enterprise/virtualization.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/solutions/home/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/solutions/smallbusiness/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/solutions/smallbusiness/backup-and-recovery.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/solutions/smallbusiness/virtualization.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/support/contact-us.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/support/documentation/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/support/licensing/gpl/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/support/licensing/lgpl/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://au-test.acronis.com:80/support/updates/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://de.new-pp.acronis.com/profile/login.html | MSG Hunter | 1 | HTTP 400: net::ERR_CERT_COMMON_NAME_INVALID |
-| http://au.new-pp.acronis.com:80/registration/step1.html | MSG Hunter | 1 | HTTP 400: net::ERR_CERT_COMMON_NAME_INVALID |
-| http://au.new-pp.acronis.com:80/why-register/ | MSG Hunter | 1 | HTTP 400: net::ERR_CERT_COMMON_NAME_INVALID |
-| http://axcb.acronis.com:80/ForgotPassword.jsp | MSG Hunter | 1 | HTTP 400: Page.navigate timeout |
-| http://stat.acronis.com/first.php | MSG Hunter | 1 | HTTP 400: Page.navigate timeout |
-| http://axcb.acronis.com:80/index.html | MSG Hunter | 1 | HTTP 400: Page.navigate timeout |
-| http://azure-msp-test.acronis.com/home/random23ewdweasd23werhasdf | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://bc-azure-msp-test.acronis.com/home/random23ewdweasd23werhasdf | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://br-test.acronis.com:80/enterprise/products/snapdeployserver/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://br-test.acronis.com:80/partners/distributors/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://br-test.acronis.com:80/partners/partnership/ | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://br-test.acronis.com:80/solutions/enterprise/unified-platform.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://br-test.acronis.com:80/solutions/smallbusiness/cloud.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://br.acronis.com/backup-recovery/deduplication-roi-calculator.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://br.acronis.com/backup-recovery/wizard/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
-| http://br.acronis.com/business/enterprise/index.html | MSG Hunter | 1 | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://abgw-eu3-ags1.acronis.com/ZDB4aW5nLWdjcC10YWtlb3Zlcgo.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/faq.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ADDSrv/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ARSQL/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ATISLin/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/DPB/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/acropack/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/diskdirector/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/migrateeasy/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/snapdeploy/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/snapdeployserver/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/trueimage/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/corporate/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/corporate/products/ADDSrv/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/corporate/products/ARSQL/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/corporate/products/ATISLin/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/corporate/products/snapdeploy/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/corporate/products/snapdeployserver/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/homecomputing/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/homecomputing/products/diskdirector/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/homecomputing/products/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/homecomputing/products/migrateeasy/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/homecomputing/products/trueimage/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/affiliates/offers/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/company/inpress/2006/03-en-pcpro-diskdirector.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/oem/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/partners/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/partners/partnership/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/partners/resellers/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/partners/smbconnect/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/pr/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/pr/2005/pr02-01.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/pr/2007/06/pr06-21-tech-ed-award.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://affiliates.acronis.com:80/pr/2008/07/pr07-17.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://afik.adr.acronis.com/YXp1cmUgaXAgdGFrZW92ZXIK.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://asign-preview.acronis.com/ad488fd10765054e4fa99799b756cc66.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/backup-recovery/enterprise.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/backup-recovery/online/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/backup-recovery/smallbusiness.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/business/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/business/enterprise/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/business/smallbusiness/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/company/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/company/contacts/request/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/company/privacy.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/company/worldwide.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/enterprise/products/activecho/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/enterprise/products/diskdirector-server/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/enterprise/products/diskdirector-workstation/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/enterprise/products/snapdeploy/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/products/diskdirector/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/products/drive-monitor/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/products/migrateeasy/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/products/trueimage-lite/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/products/trueimage/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/support/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/support/licensing/gpl/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/support/updates/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/transfer-pc-files/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/trueimage-family/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/homecomputing/trueimage/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/legal.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/oem/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/partners/global-program.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/partners/resellers/locator.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/pr/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/promo/halloween/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/resources/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/solutions/cloud.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/solutions/enterprise/disaster-recovery.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/solutions/enterprise/virtualization.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/solutions/home/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/solutions/smallbusiness/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/solutions/smallbusiness/backup-and-recovery.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/solutions/smallbusiness/virtualization.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/support/contact-us.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/support/documentation/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/support/licensing/gpl/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/support/licensing/lgpl/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://au-test.acronis.com:80/support/updates/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://de.new-pp.acronis.com/profile/login.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_CERT_COMMON_NAME_INVALID |
+| http://au.new-pp.acronis.com:80/registration/step1.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_CERT_COMMON_NAME_INVALID |
+| http://au.new-pp.acronis.com:80/why-register/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_CERT_COMMON_NAME_INVALID |
+| http://axcb.acronis.com:80/ForgotPassword.jsp | MSG Hunter | 2 (terminal) | HTTP 400: Page.navigate timeout |
+| http://stat.acronis.com/first.php | MSG Hunter | 2 (terminal) | HTTP 400: Page.navigate timeout |
+| http://axcb.acronis.com:80/index.html | MSG Hunter | 2 (terminal) | HTTP 400: Page.navigate timeout |
+| http://azure-msp-test.acronis.com/home/random23ewdweasd23werhasdf | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://bc-azure-msp-test.acronis.com/home/random23ewdweasd23werhasdf | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://br-test.acronis.com:80/enterprise/products/snapdeployserver/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://br-test.acronis.com:80/partners/distributors/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://br-test.acronis.com:80/partners/partnership/ | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://br-test.acronis.com:80/solutions/enterprise/unified-platform.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://br-test.acronis.com:80/solutions/smallbusiness/cloud.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://br.acronis.com/backup-recovery/deduplication-roi-calculator.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://br.acronis.com/backup-recovery/wizard/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
+| http://br.acronis.com/business/enterprise/index.html | MSG Hunter | 2 (terminal) | HTTP 400: net::ERR_NAME_NOT_RESOLVED |
 
-… and 2464 more.
+… and 2499 more.
 
 ## Time-Budget Interrupted URLs
 
-2 scanner/URL attempt(s) stopped by the time budget; those URLs remain untested:
+3 scanner/URL attempt(s) stopped by the time budget; those URLs remain untested:
 
-- DOM Hunter: 8160 submitted URL(s) not reached before the time budget stop
-- MSG Hunter: 5339 submitted URL(s) not reached before the time budget stop
+- MSG Hunter: `https://developer.acronis.com/doc/cyberapps/versions/ui-builder/build-form/selecting-elements/content-elements/icon/dynamic-icon.html` — run time budget reached before page settled
+- DOM Hunter: 7076 submitted URL(s) not reached before the time budget stop
+- MSG Hunter: 3998 submitted URL(s) not reached before the time budget stop
 
 ## Remaining Untested URLs
 
-8786 URL(s) remain untested (see `hunter/state/remaining-urls.txt`):
+8691 URL(s) remain untested (see `hunter/state/remaining-urls.txt`):
 
-- `http://abgw-eu3-ags1.acronis.com/ZDB4aW5nLWdjcC10YWtlb3Zlcgo.html`
-- `http://affiliates.acronis.com:80/affiliates/`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/faq.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ADDSrv/index.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ARSQL/index.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ATISLin/index.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/DPB/index.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/acropack/index.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/diskdirector/index.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/index.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/migrateeasy/index.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/snapdeploy/index.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/snapdeployserver/index.html`
-- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/trueimage/index.html`
-- `http://affiliates.acronis.com:80/affiliates/corporate/index.html`
-- `http://affiliates.acronis.com:80/affiliates/corporate/products/ADDSrv/index.html`
-- `http://affiliates.acronis.com:80/affiliates/corporate/products/ARSQL/index.html`
-- `http://affiliates.acronis.com:80/affiliates/corporate/products/ATISLin/index.html`
-- `http://affiliates.acronis.com:80/affiliates/corporate/products/snapdeploy/index.html`
-- `http://affiliates.acronis.com:80/affiliates/corporate/products/snapdeployserver/index.html`
-- `http://affiliates.acronis.com:80/affiliates/homecomputing/index.html`
-- `http://affiliates.acronis.com:80/affiliates/homecomputing/products/diskdirector/index.html`
-- `http://affiliates.acronis.com:80/affiliates/homecomputing/products/index.html`
-- `http://affiliates.acronis.com:80/affiliates/homecomputing/products/migrateeasy/index.html`
-- `http://affiliates.acronis.com:80/affiliates/homecomputing/products/trueimage/index.html`
-- `http://affiliates.acronis.com:80/affiliates/index.html`
-- `http://affiliates.acronis.com:80/affiliates/offers/index.html`
-- `http://affiliates.acronis.com:80/company/inpress/2006/03-en-pcpro-diskdirector.html`
-- `http://affiliates.acronis.com:80/oem/index.html`
-- `http://affiliates.acronis.com:80/partners/`
-- `http://affiliates.acronis.com:80/partners/partnership/index.html`
-- `http://affiliates.acronis.com:80/partners/resellers/index.html`
-- `http://affiliates.acronis.com:80/partners/smbconnect/index.html`
-- `http://affiliates.acronis.com:80/pr/`
-- `http://affiliates.acronis.com:80/pr/2005/pr02-01.html`
-- `http://affiliates.acronis.com:80/pr/2007/06/pr06-21-tech-ed-award.html`
-- `http://affiliates.acronis.com:80/pr/2008/07/pr07-17.html`
-- `http://afik.adr.acronis.com/YXp1cmUgaXAgdGFrZW92ZXIK.html`
-- `http://asign-preview.acronis.com/ad488fd10765054e4fa99799b756cc66.html`
-- `http://au-test.acronis.com:80/backup-recovery/enterprise.html`
-- `http://au-test.acronis.com:80/backup-recovery/online/`
-- `http://au-test.acronis.com:80/backup-recovery/smallbusiness.html`
-- `http://au-test.acronis.com:80/business/`
-- `http://au-test.acronis.com:80/business/enterprise/`
-- `http://au-test.acronis.com:80/business/smallbusiness/`
-- `http://au-test.acronis.com:80/company/`
-- `http://au-test.acronis.com:80/company/contacts/request/`
-- `http://au-test.acronis.com:80/company/privacy.html`
-- `http://au-test.acronis.com:80/company/worldwide.html`
-- `http://au-test.acronis.com:80/enterprise/products/activecho/`
-- `http://au-test.acronis.com:80/enterprise/products/diskdirector-server/`
-- `http://au-test.acronis.com:80/enterprise/products/diskdirector-workstation/`
-- `http://au-test.acronis.com:80/enterprise/products/snapdeploy/`
-- `http://au-test.acronis.com:80/homecomputing/`
-- `http://au-test.acronis.com:80/homecomputing/products/diskdirector/`
-- `http://au-test.acronis.com:80/homecomputing/products/drive-monitor/`
-- `http://au-test.acronis.com:80/homecomputing/products/migrateeasy/`
-- `http://au-test.acronis.com:80/homecomputing/products/trueimage-lite/`
-- `http://au-test.acronis.com:80/homecomputing/products/trueimage/`
-- `http://au-test.acronis.com:80/homecomputing/support/`
-- `http://au-test.acronis.com:80/homecomputing/support/licensing/gpl/`
-- `http://au-test.acronis.com:80/homecomputing/support/updates/`
-- `http://au-test.acronis.com:80/homecomputing/transfer-pc-files/`
-- `http://au-test.acronis.com:80/homecomputing/trueimage-family/`
-- `http://au-test.acronis.com:80/homecomputing/trueimage/`
-- `http://au-test.acronis.com:80/legal.html`
-- `http://au-test.acronis.com:80/oem/`
-- `http://au-test.acronis.com:80/partners/global-program.html`
-- `http://au-test.acronis.com:80/partners/resellers/locator.html`
-- `http://au-test.acronis.com:80/pr/`
-- `http://au-test.acronis.com:80/promo/halloween/`
-- `http://au-test.acronis.com:80/resources/`
-- `http://au-test.acronis.com:80/solutions/cloud.html`
-- `http://au-test.acronis.com:80/solutions/enterprise/disaster-recovery.html`
-- `http://au-test.acronis.com:80/solutions/enterprise/virtualization.html`
-- `http://au-test.acronis.com:80/solutions/home/`
-- `http://au-test.acronis.com:80/solutions/smallbusiness/`
-- `http://au-test.acronis.com:80/solutions/smallbusiness/backup-and-recovery.html`
-- `http://au-test.acronis.com:80/solutions/smallbusiness/virtualization.html`
-- `http://au-test.acronis.com:80/support/contact-us.html`
-- `http://au-test.acronis.com:80/support/documentation/`
-- `http://au-test.acronis.com:80/support/licensing/gpl/`
-- `http://au-test.acronis.com:80/support/licensing/lgpl/`
-- `http://au-test.acronis.com:80/support/updates/`
-- `http://de.new-pp.acronis.com/profile/login.html`
-- `http://au.new-pp.acronis.com:80/registration/step1.html`
-- `http://au.new-pp.acronis.com:80/why-register/`
-- `http://axcb.acronis.com:80/ForgotPassword.jsp`
-- `http://stat.acronis.com/first.php`
-- `http://axcb.acronis.com:80/index.html`
-- `http://azure-msp-test.acronis.com/home/random23ewdweasd23werhasdf`
-- `http://bc-azure-msp-test.acronis.com/home/random23ewdweasd23werhasdf`
-- `http://br-test.acronis.com:80/enterprise/products/snapdeployserver/`
-- `http://br-test.acronis.com:80/partners/distributors/`
-- `http://br-test.acronis.com:80/partners/partnership/`
-- `http://br-test.acronis.com:80/solutions/enterprise/unified-platform.html`
-- `http://br-test.acronis.com:80/solutions/smallbusiness/cloud.html`
-- `http://br.acronis.com/backup-recovery/deduplication-roi-calculator.html`
-- `http://br.acronis.com/backup-recovery/wizard/index.html`
-- `http://br.acronis.com/business/enterprise/index.html`
-- … and 8686 more
+- `http://abgw-eu3-ags1.acronis.com/ZDB4aW5nLWdjcC10YWtlb3Zlcgo.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/faq.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ADDSrv/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ARSQL/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/ATISLin/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/DPB/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/acropack/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/diskdirector/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/migrateeasy/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/snapdeploy/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/snapdeployserver/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/affiliate/marketing-center/trueimage/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/corporate/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/corporate/products/ADDSrv/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/corporate/products/ARSQL/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/corporate/products/ATISLin/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/corporate/products/snapdeploy/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/corporate/products/snapdeployserver/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/homecomputing/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/homecomputing/products/diskdirector/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/homecomputing/products/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/homecomputing/products/migrateeasy/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/homecomputing/products/trueimage/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/affiliates/offers/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/company/inpress/2006/03-en-pcpro-diskdirector.html` — permanently failed
+- `http://affiliates.acronis.com:80/oem/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/partners/` — permanently failed
+- `http://affiliates.acronis.com:80/partners/partnership/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/partners/resellers/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/partners/smbconnect/index.html` — permanently failed
+- `http://affiliates.acronis.com:80/pr/` — permanently failed
+- `http://affiliates.acronis.com:80/pr/2005/pr02-01.html` — permanently failed
+- `http://affiliates.acronis.com:80/pr/2007/06/pr06-21-tech-ed-award.html` — permanently failed
+- `http://affiliates.acronis.com:80/pr/2008/07/pr07-17.html` — permanently failed
+- `http://afik.adr.acronis.com/YXp1cmUgaXAgdGFrZW92ZXIK.html` — permanently failed
+- `http://asign-preview.acronis.com/ad488fd10765054e4fa99799b756cc66.html` — permanently failed
+- `http://au-test.acronis.com:80/backup-recovery/enterprise.html` — permanently failed
+- `http://au-test.acronis.com:80/backup-recovery/online/` — permanently failed
+- `http://au-test.acronis.com:80/backup-recovery/smallbusiness.html` — permanently failed
+- `http://au-test.acronis.com:80/business/` — permanently failed
+- `http://au-test.acronis.com:80/business/enterprise/` — permanently failed
+- `http://au-test.acronis.com:80/business/smallbusiness/` — permanently failed
+- `http://au-test.acronis.com:80/company/` — permanently failed
+- `http://au-test.acronis.com:80/company/contacts/request/` — permanently failed
+- `http://au-test.acronis.com:80/company/privacy.html` — permanently failed
+- `http://au-test.acronis.com:80/company/worldwide.html` — permanently failed
+- `http://au-test.acronis.com:80/enterprise/products/activecho/` — permanently failed
+- `http://au-test.acronis.com:80/enterprise/products/diskdirector-server/` — permanently failed
+- `http://au-test.acronis.com:80/enterprise/products/diskdirector-workstation/` — permanently failed
+- `http://au-test.acronis.com:80/enterprise/products/snapdeploy/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/products/diskdirector/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/products/drive-monitor/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/products/migrateeasy/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/products/trueimage-lite/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/products/trueimage/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/support/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/support/licensing/gpl/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/support/updates/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/transfer-pc-files/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/trueimage-family/` — permanently failed
+- `http://au-test.acronis.com:80/homecomputing/trueimage/` — permanently failed
+- `http://au-test.acronis.com:80/legal.html` — permanently failed
+- `http://au-test.acronis.com:80/oem/` — permanently failed
+- `http://au-test.acronis.com:80/partners/global-program.html` — permanently failed
+- `http://au-test.acronis.com:80/partners/resellers/locator.html` — permanently failed
+- `http://au-test.acronis.com:80/pr/` — permanently failed
+- `http://au-test.acronis.com:80/promo/halloween/` — permanently failed
+- `http://au-test.acronis.com:80/resources/` — permanently failed
+- `http://au-test.acronis.com:80/solutions/cloud.html` — permanently failed
+- `http://au-test.acronis.com:80/solutions/enterprise/disaster-recovery.html` — permanently failed
+- `http://au-test.acronis.com:80/solutions/enterprise/virtualization.html` — permanently failed
+- `http://au-test.acronis.com:80/solutions/home/` — permanently failed
+- `http://au-test.acronis.com:80/solutions/smallbusiness/` — permanently failed
+- `http://au-test.acronis.com:80/solutions/smallbusiness/backup-and-recovery.html` — permanently failed
+- `http://au-test.acronis.com:80/solutions/smallbusiness/virtualization.html` — permanently failed
+- `http://au-test.acronis.com:80/support/contact-us.html` — permanently failed
+- `http://au-test.acronis.com:80/support/documentation/` — permanently failed
+- `http://au-test.acronis.com:80/support/licensing/gpl/` — permanently failed
+- `http://au-test.acronis.com:80/support/licensing/lgpl/` — permanently failed
+- `http://au-test.acronis.com:80/support/updates/` — permanently failed
+- `http://de.new-pp.acronis.com/profile/login.html` — permanently failed
+- `http://au.new-pp.acronis.com:80/registration/step1.html` — permanently failed
+- `http://au.new-pp.acronis.com:80/why-register/` — permanently failed
+- `http://axcb.acronis.com:80/ForgotPassword.jsp` — permanently failed
+- `http://stat.acronis.com/first.php` — permanently failed
+- `http://axcb.acronis.com:80/index.html` — permanently failed
+- `http://azure-msp-test.acronis.com/home/random23ewdweasd23werhasdf` — permanently failed
+- `http://bc-azure-msp-test.acronis.com/home/random23ewdweasd23werhasdf` — permanently failed
+- `http://br-test.acronis.com:80/enterprise/products/snapdeployserver/` — permanently failed
+- `http://br-test.acronis.com:80/partners/distributors/` — permanently failed
+- `http://br-test.acronis.com:80/partners/partnership/` — permanently failed
+- `http://br-test.acronis.com:80/solutions/enterprise/unified-platform.html` — permanently failed
+- `http://br-test.acronis.com:80/solutions/smallbusiness/cloud.html` — permanently failed
+- `http://br.acronis.com/backup-recovery/deduplication-roi-calculator.html` — permanently failed
+- `http://br.acronis.com/backup-recovery/wizard/index.html` — permanently failed
+- `http://br.acronis.com/business/enterprise/index.html` — permanently failed
+- … and 8591 more
 
 ## Continuation
 
-The 20545s time budget was reached with 8786 untested URL(s) remaining. The next scan window will resume from the remaining untested URLs.
+The 21240s time budget was reached with 8691 untested URL(s) remaining. The next scan window will resume from the remaining untested URLs.
 

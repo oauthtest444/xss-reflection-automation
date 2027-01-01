@@ -1,19 +1,13 @@
 {
-  "started_at": "2026-12-31T15:18:32Z",
-  "start_epoch": 1798730312.294826,
-  "deadline_epoch": 1798751612.294826,
+  "started_at": "2026-12-31T21:13:31Z",
+  "start_epoch": 1798751611.92785,
+  "deadline_epoch": 1798772911.92785,
   "duration_minutes": 355.0,
   "events": [
-    "2026-12-31T15:18:32Z [acesso.io] xss: start",
-    "2026-12-31T15:24:07Z [acesso.io] xss: done (111/111 URLs, 0 reflected)",
-    "2026-12-31T15:24:07Z [acronis.com] extract: start",
-    "2026-12-31T15:29:35Z [acronis.com] extract: done (731598 URLs)",
-    "2026-12-31T15:29:35Z [acronis.com] unique: start",
-    "2026-12-31T15:30:07Z [acronis.com] unique: done (9120 routes, 802 params)",
-    "2026-12-31T15:30:07Z [acronis.com] hunter: start",
-    "2026-12-31T21:12:45Z [acronis.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
-    "2026-12-31T21:12:46Z [acronis.com] hunter: done (remaining=8786, failed=2564, terminal_failed=0, retryable_failed=8786, scanner_crashed=False, confirmed=0, deadline=True)"
+    "2026-12-31T21:13:31Z [acronis.com] hunter: start",
+    "2027-01-01T03:07:36Z [acronis.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
+    "2027-01-01T03:07:36Z [acronis.com] hunter: done (remaining=8691, failed=2599, terminal_failed=626, retryable_failed=8065, scanner_crashed=False, confirmed=0, deadline=True)"
   ],
   "reason": "time_limit_reached",
-  "finished_at": "2026-12-31T21:12:46Z"
+  "finished_at": "2027-01-01T03:07:36Z"
 }
