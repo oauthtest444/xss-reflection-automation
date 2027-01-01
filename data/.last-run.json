@@ -1,13 +1,13 @@
 {
-  "started_at": "2026-12-31T21:13:31Z",
-  "start_epoch": 1798751611.92785,
-  "deadline_epoch": 1798772911.92785,
+  "started_at": "2027-01-01T03:08:09Z",
+  "start_epoch": 1798772889.0156598,
+  "deadline_epoch": 1798794189.0156598,
   "duration_minutes": 355.0,
   "events": [
-    "2026-12-31T21:13:31Z [acronis.com] hunter: start",
-    "2027-01-01T03:07:36Z [acronis.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
-    "2027-01-01T03:07:36Z [acronis.com] hunter: done (remaining=8691, failed=2599, terminal_failed=626, retryable_failed=8065, scanner_crashed=False, confirmed=0, deadline=True)"
+    "2027-01-01T03:08:09Z [acronis.com] hunter: start",
+    "2027-01-01T09:02:17Z [acronis.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
+    "2027-01-01T09:02:18Z [acronis.com] hunter: done (remaining=8079, failed=2627, terminal_failed=1615, retryable_failed=6464, scanner_crashed=False, confirmed=0, deadline=True)"
   ],
   "reason": "time_limit_reached",
-  "finished_at": "2027-01-01T03:07:36Z"
+  "finished_at": "2027-01-01T09:02:18Z"
 }
