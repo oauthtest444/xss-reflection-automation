@@ -1,13 +1,20 @@
 {
-  "started_at": "2027-01-02T02:46:47Z",
-  "start_epoch": 1798858007.0151963,
-  "deadline_epoch": 1798879307.0151963,
+  "started_at": "2027-01-02T08:41:23Z",
+  "start_epoch": 1798879283.0534697,
+  "deadline_epoch": 1798900583.0534697,
   "duration_minutes": 355.0,
   "events": [
-    "2027-01-02T02:46:47Z [acronis.com] hunter: start",
-    "2027-01-02T08:40:50Z [acronis.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
-    "2027-01-02T08:40:50Z [acronis.com] hunter: done (remaining=3677, failed=2634, terminal_failed=2627, retryable_failed=1050, scanner_crashed=False, confirmed=0, deadline=True)"
+    "2027-01-02T08:41:23Z [acronis.com] hunter: start",
+    "2027-01-02T13:38:30Z [acronis.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
+    "2027-01-02T13:38:30Z [acronis.com] hunter: done (remaining=2634, failed=2634, terminal_failed=2627, retryable_failed=7, scanner_crashed=False, confirmed=0, deadline=False)",
+    "2027-01-02T13:38:30Z [acronis.com] hunter: retrying 7 URL(s) with unresolved errors",
+    "2027-01-02T13:38:30Z [acronis.com] hunter: start",
+    "2027-01-02T14:05:25Z [acronis.com] hunter: scanners finished (dom_rc=0, msg_rc=0, timed_out=False)",
+    "2027-01-02T14:05:25Z [acronis.com] hunter: done (remaining=2634, failed=2634, terminal_failed=2634, retryable_failed=0, scanner_crashed=False, confirmed=0, deadline=False)",
+    "2027-01-02T14:05:25Z [acronis.com] hunter: advancing past 2634 terminal failed URL(s)",
+    "2027-01-02T14:05:25Z [acronis.com] xss: start",
+    "2027-01-02T14:35:23Z [acronis.com] xss: time limit reached (111/9120 URLs started)"
   ],
   "reason": "time_limit_reached",
-  "finished_at": "2027-01-02T08:40:51Z"
+  "finished_at": "2027-01-02T14:35:23Z"
 }

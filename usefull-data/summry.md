@@ -1,6 +1,6 @@
 # Scan Summary
 
-Last updated: 2027-01-02T08:40:51Z
+Last updated: 2027-01-02T14:35:23Z
 
 ## Overall
 
@@ -12,20 +12,20 @@ Last updated: 2027-01-02T08:40:51Z
 
 ## Latest Run
 
-- Started: 2027-01-02T02:46:47Z
-- Finished: 2027-01-02T08:40:51Z
-- Duration: 5h 54m 4s
+- Started: 2027-01-02T08:41:23Z
+- Finished: 2027-01-02T14:35:23Z
+- Duration: 5h 54m 0s
 - Stop reason: `time_limit_reached`
 
 ## Current Domain
 
 - Domain: `acronis.com`
-- Stage: `hunter`
+- Stage: `xss`
 - Extracted URLs: 731598
 - Unique routes: 9120
 - Unique parameters: 802
-- XSS URL progress: 0/0 (0.0%)
-- Next URL number: —
+- XSS URL progress: 111/9120 (1.2%)
+- Next URL number: 112
 - Domain reflected URLs: 0
 
 ## Pending Domains (first 10)
