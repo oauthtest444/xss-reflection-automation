@@ -6483,3 +6483,4 @@ https://us5-cloud.acronis.com/mc/app;group_id=c568aa59-fa97-40e2-a53c-b26996be4b
 https://us5-cloud.acronis.com/mc/app;group_id=c568aa59-fa97-40e2-a53c-b26996be4b92/reports-reports
 https://us5-cloud.acronis.com/mc/app;group_id=c568aa59-fa97-40e2-a53c-b26996be4b92/terms
 https://us5-cloud.acronis.com/ui/%23/backup-console/settings/settings-agents
+https://forum.acronis.com/sites/default/files/comment_attachments/2022/02/598069-309635.xlsx
